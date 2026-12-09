@@ -116,3 +116,9 @@ def test_outputs_rebuild_byte_identical():
     after = {p.name: p.read_bytes() for p in out.glob("*")}
     for k, v in before.items():
         assert after[k] == v, k
+
+
+def test_two_subheadings_from_first_pass_go_to_review():
+    x = K.check(answer(), TEXT, ["6110.20", "6106.10"])
+    assert x["route"] == "review" and "two possible subheadings" in x["reasons"][-1]
+    assert K.check(answer(), TEXT, ["6110.20"])["route"] == "auto"

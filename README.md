@@ -11,9 +11,9 @@ Demo page: https://pranavgudise.dev/tariff-classification-flow/
 | Step | What happens | Code |
 | --- | --- | --- |
 | 1. Source | Public Shopify catalogs, variants folded into one product per style, gift cards and services dropped, 150 newest styles per catalog | `scripts/fetch_catalogs.py` |
-| 2. Classify | Claude proposes a 10-digit line, the reasoning, the facts used (each quoted from the listing), the facts missing, a confidence and a question | `flow/classify.py`, `scripts/classify.py` |
+| 2. Classify | A first pass names the 6-digit subheading (or two, when it is unsure); code pulls those lines from the frozen schedule; a second pass picks the 10-digit line from that text and gives the reasoning, the facts used (each quoted from the listing), the facts missing, a confidence and a question | `flow/classify.py`, `scripts/classify.py` |
 | 3. Look up duty | Column 1 general rate from the frozen HTS release, read up the tree from the 10-digit line; chapter 99 pointers printed in the release are carried as notes | `flow/hts.py` |
-| 4. Exceptions | Code routes to a person: a code that is not a line in the release, a quote that is not in the listing, a missing fact, confidence below high, or a rate line that depends on customs value | `flow/classify.py` |
+| 4. Exceptions | Code routes to a person: a code that is not a line in the release, a quote that is not in the listing, a missing fact, confidence below high, two possible subheadings named in the first pass, or a rate line that depends on customs value | `flow/classify.py` |
 | 5. Output | Per-SKU table, per-catalog summary, exception queue, validation score, spend | `scripts/assemble.py`, `out/` |
 
 ## Data

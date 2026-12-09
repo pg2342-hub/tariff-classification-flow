@@ -97,7 +97,7 @@ def _norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-def check(answer, text):
+def check(answer, text, first_pass=None):
     """Code checks on one answer. Returns the routed record (auto or review) with reasons."""
     if not answer or "error" in answer:
         return {
@@ -129,6 +129,11 @@ def check(answer, text):
         reasons.append("rate line depends on customs value per unit, which a listing never gives")
         if not question:
             question = "What is the customs (FOB) value per pair or unit?"
+    alts = sorted({hts.digits(x)[:6] for x in (first_pass or []) if len(hts.digits(x)) >= 6})
+    if len(alts) > 1:
+        reasons.append("first pass named two possible subheadings: " + ", ".join(hts.dotted(a) for a in alts))
+        if not question:
+            question = "Which of these subheadings fits: " + " or ".join(hts.dotted(a) for a in alts) + "?"
     d = hts.duty(code) if hts.is_valid10(code) else None
     return {
         "hts10": code,

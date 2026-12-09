@@ -88,13 +88,13 @@
    "agree_10": 61.9,
    "agree_4": 79.8,
    "agree_6": 75.0,
-   "auto": 34,
-   "auto_right_10": 23,
+   "auto": 17,
+   "auto_right_10": 13,
    "cases": 84,
    "invalid_codes": 2,
    "run": 1,
    "wrong_10": 32,
-   "wrong_caught": 21
+   "wrong_caught": 28
   }
  ],
  "same_code_all_runs": 0

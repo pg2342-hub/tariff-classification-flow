@@ -41,7 +41,9 @@ def score_cross(which="cross"):
     rs = runs(which)
     per_run, rows = [], []
     for k, r in enumerate(rs, 1):
-        recs = [(c, K.check(r["results"].get(c["id"]), K.case_text(c))) for c in cases]
+        recs = [
+            (c, K.check(r["results"].get(c["id"]), K.case_text(c), r.get("first_pass", {}).get(c["id"]))) for c in cases
+        ]
         n = len(recs)
         wrong = [(c, x) for c, x in recs if not agree(x["hts10"], c["code"], 10)]
         wrong_caught = [1 for _, x in wrong if x["route"] == "review"]
@@ -125,7 +127,7 @@ def catalog():
     label = {c["id"]: c["label"] for c in C.CATALOGS}
     skus, summary = [], {}
     for p in prods:
-        x = K.check(r["results"].get(p["id"]), K.product_text(p))
+        x = K.check(r["results"].get(p["id"]), K.product_text(p), r.get("first_pass", {}).get(p["id"]))
         d = x["duty"] or {}
         skus.append(
             {
