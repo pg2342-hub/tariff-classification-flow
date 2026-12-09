@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tariff Classification Flow</title>
+<meta name="description" content="/*DESC*/">
+<style>
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:40em}
+.board{margin:32px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden;scroll-margin-top:24px}
+.bar-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 24px;border-bottom:1px solid var(--rule)}
+.seg{display:flex;flex-wrap:wrap;width:fit-content;max-width:100%;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:22px;background:var(--paper)}
+.seg button{min-height:38px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.cap{margin:0;color:var(--ink-2);font-size:15px}
+.vline{padding:22px 24px 6px}
+.vline h2{all:unset;display:block;font:300 34px/1.1 var(--serif)}
+.vline p{margin:10px 0 0;font-size:17px;max-width:46em}
+.tally{padding:18px 24px 22px}
+.stack{display:flex;gap:2px;height:22px}
+.stack i{flex:1 1 0;border-radius:2px}
+.k-auto{background:var(--green)}
+.k-review{background:var(--ink)}
+.counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.counts>div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:baseline}
+.counts b{grid-row:span 2;font:300 36px/1 var(--serif)}
+.counts .lab{display:flex;align-items:center;gap:8px;font:500 13px/1.3 var(--mono);letter-spacing:.04em}
+.counts .lab i{width:12px;height:12px;border-radius:3px;flex:none}
+.counts span:last-child{color:var(--ink-2);font-size:14px;line-height:1.35}
+.reasons{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.reasons span{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:0 10px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-size:13.5px;color:var(--ink-2)}
+.reasons b{font:500 13px/1 var(--mono);color:var(--ink)}
+.plist{border-top:1px solid var(--rule);padding:16px 24px 18px}
+.plist .seg{margin-bottom:12px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{margin:0;border-top:1px solid var(--rule-soft)}
+.rows li:first-child{border-top:0}
+button.prow{border-radius:8px;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 9.5em 5.5em;gap:4px 16px;align-items:baseline;width:100%;padding:10px 4px;border:0;background:transparent;color:var(--ink);text-align:left;font:inherit;cursor:pointer}
+button.prow:hover .pt{text-decoration:underline}
+button.prow[aria-expanded=true]{background:var(--paper)}
+.pt{font-size:15.5px}
+.pr{display:block;color:var(--ink-2);font-size:13px;margin-top:2px}
+.pc{font:400 13px/1.3 var(--mono)}
+.prate{font:400 13px/1.3 var(--mono);text-align:right;color:var(--ink-2)}
+.more{margin-top:10px;min-height:36px;padding:0 16px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font:500 14px/1 var(--sans);cursor:pointer}
+.detail{border-top:1px solid var(--rule);padding:18px 24px 20px;background:var(--paper)}
+.detail h3{margin:0 0 6px;font:300 22px/1.2 var(--serif)}
+.detail .hint{margin:0;color:var(--ink-2);font-size:15px}
+.dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 16px;margin:12px 0 0}
+.dl dt{color:var(--ink-2);font-size:14px}
+.dl dd{margin:0;font-size:15px}
+.dl .mono{font:400 13.5px/1.5 var(--mono)}
+.dl ul{margin:0;padding-left:18px}
+.q{border:1px dashed var(--ink);border-radius:10px;padding:8px 12px}
+.route{display:inline-flex;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;font:500 11.5px/1 var(--mono);letter-spacing:.04em}
+.route.auto{background:var(--green-wash);color:var(--green)}
+.route.review{background:var(--ink);color:var(--paper)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start}
+.content h2{scroll-margin-top:24px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0;white-space:pre-wrap}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.point{font-size:17px;max-width:42em}
+.ladder{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px 12px}
+.ladder svg{display:block;width:100%;height:auto}
+.ladder text{font-family:var(--sans);font-size:13px;fill:var(--ink-2)}
+.ladder .lv{font-family:var(--mono);font-size:13px;fill:var(--ink)}
+.ladder .lt{font-family:var(--serif);font-size:17px;fill:var(--ink)}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden;margin-top:16px}
+.score div{padding:18px 20px;font-size:14px;color:var(--ink-2);line-height:1.4}
+.score div+div{border-left:1px solid var(--rule)}
+.score b{display:block;font:300 34px/1.1 var(--serif);color:var(--ink);margin-bottom:6px}
+.score b small{font-size:20px;color:var(--ink-2)}
+.grid{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;margin-top:16px;overflow:hidden}
+.ggroup{padding:14px 20px 4px}
+.ggroup h3{margin:0 0 8px;font:400 13px/1.3 var(--mono);color:var(--ink-2);letter-spacing:.04em}
+.cells{display:flex;flex-wrap:wrap;gap:5px;padding-bottom:10px}
+.cell{display:block;flex:none;width:22px;height:22px;min-height:0;min-width:0;border-radius:4px;border:1.5px solid transparent;padding:0;cursor:pointer}
+.c3{background:var(--green)}
+.c12{background:repeating-linear-gradient(135deg,var(--green) 0 2px,transparent 2px 5px);border-color:var(--green)}
+.c0{background:var(--paper);border-color:var(--ink)}
+.cx{background:var(--ink)}
+.cell[aria-pressed=true]{box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:12px 20px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.cdetail{border-top:1px solid var(--rule);padding:14px 20px;background:var(--paper);font-size:15px}
+.cdetail p{margin:0}
+.cdetail .mono{font:400 13.5px/1.5 var(--mono)}
+.qlist{list-style:none;margin:0;padding:0}
+.qlist li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--rule-soft);margin:0}
+.qlist li:first-child{border-top:0}
+.qlist b{font:300 24px/1 var(--serif)}
+.qex{list-style:none;margin:12px 0 0;padding:0}
+.qex li{margin:0 0 10px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:#f7f7f5}
+.qex span{display:block;color:var(--ink-2);font-size:13px;margin-top:4px}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--rule-soft);margin:0}
+.steps li::before{content:counter(s);font:300 24px/1 var(--serif)}
+.steps b{font-weight:500}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px}
+ .score{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .score div:nth-child(3){border-left:0}
+ .score div:nth-child(n+3){border-top:1px solid var(--rule)}
+}
+@media (max-width:700px){
+ .bar-top,.vline,.tally,.plist,.detail,.legend,.ggroup,.cdetail{padding-left:16px;padding-right:16px}
+ .vline h2{font-size:28px}
+ .vline p{font-size:16px}
+ .counts{grid-template-columns:1fr;gap:10px}
+ .counts b{font-size:30px}
+ .seg button{padding:0 12px;font-size:14px}
+ button.prow{grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}
+ .prate{grid-column:2;text-align:right}
+ .pc{grid-column:1/-1;grid-row:2}
+ .dl{grid-template-columns:minmax(0,1fr)}
+ .dl dt{margin-top:6px}
+ .score b{font-size:28px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+<h1>Tariff classification flow</h1>
+<p class="lead">A brand that imports its own goods needs a 10-digit tariff code and a duty rate for every product it sells. This flow reads a real product catalog, has Claude propose each code with the listing facts behind it, checks every answer in code against the official tariff schedule, and hands a person only what it cannot stand behind, each with the one question that would settle it.</p>
+</div>
+
+<section class="board" id="board" aria-labelledby="verdict-h">
+  <div class="bar-top">
+    <div class="seg" role="radiogroup" aria-label="Which catalog" id="catseg"></div>
+    <p class="cap" id="cap"></p>
+  </div>
+  <div class="vline" aria-live="polite">
+    <h2 id="verdict-h"></h2>
+    <p id="takeaway"></p>
+  </div>
+  <div class="tally">
+    <div class="stack" id="stack" aria-hidden="true"></div>
+    <div class="counts" id="counts"></div>
+    <div class="reasons" id="reasons"></div>
+  </div>
+  <div class="plist">
+    <div class="seg" role="radiogroup" aria-label="Which products" id="routeseg"></div>
+    <ul class="rows" id="rows"></ul>
+    <button type="button" class="more" id="more"></button>
+  </div>
+  <div class="detail" id="pdetail" aria-live="polite"></div>
+</section>
+
+<div class="layout">
+<div class="content">
+
+<h2 id="validation">Checked against 84 CBP rulings</h2>
+<p class="point" id="vpoint"></p>
+<div class="ladder" id="ladder"></div>
+<div class="score" id="stats"></div>
+<div class="grid" id="cgrid"></div>
+<p class="note" id="vnote"></p>
+
+<h2 id="questions">What a person is asked</h2>
+<p class="point" id="qpoint"></p>
+<ul class="qlist" id="qlist"></ul>
+<ul class="qex" id="qex"></ul>
+
+<h2 id="rates">Duty rates found</h2>
+<div class="scroll"><table id="ratet"><thead><tr><th>Catalog</th><th>Coded</th><th>Median rate</th><th>Highest</th><th>Part per kg or pair</th><th>Chapter 99 pointer</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="rnote"></p>
+
+<h2 id="flow">The flow</h2>
+<ol class="steps">
+<li><span><b>Source.</b> Each catalog's public product feed, variants folded into one product per style, gift cards and services dropped, the 150 newest styles kept.</span></li>
+<li><span><b>Classify.</b> A first pass names the 6-digit subheading, or two when it is unsure. Code pulls those lines from the frozen schedule, and a second pass picks the 10-digit line from that text, quoting the listing facts it used and naming the facts it lacks.</span></li>
+<li><span><b>Look up duty.</b> The column 1 general rate, read up the schedule from the 10-digit line. A chapter 99 pointer printed on the line is carried as a note.</span></li>
+<li><span><b>Exceptions.</b> Code sends a product to a person when the code is not a line in the schedule, a quote is not in the listing, a fact is missing, confidence is below high, the first pass named two subheadings, or the rate depends on value per pair or unit.</span></li>
+<li><span><b>Output.</b> A per-product table, a summary per catalog, the exception queue with its questions, and this page, rebuilt from recorded answers in CI.</span></li>
+</ol>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#board">Catalog board</a><a href="#validation">Checked against CBP rulings</a><a href="#questions">What a person is asked</a><a href="#rates">Duty rates found</a><a href="#flow">The flow</a></nav>
+  <div><h3>Data</h3><p id="datanote"></p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. From the repo folder:</p><pre>pip install -r requirements.txt
+python scripts/fetch_catalogs.py
+python scripts/fetch_hts.py
+python scripts/classify.py --set cross --runs 3
+python scripts/classify.py --set catalog
+python scripts/assemble.py
+pytest -q</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/tariff-classification-flow">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const D = /*DATA*/null;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const plural = (n,w,p) => `${n} ${n==1?w:(p||w+"s")}`;
+let cat = D.catalogs[0].id, route = "review", sel = null, showAll = false;
+function segs(el, items, cur, onPick){
+  el.innerHTML = items.map(([v,l])=>`<button type="button" role="radio" aria-checked="${v==cur}" tabindex="${v==cur?0:-1}" data-v="${esc(v)}">${l}</button>`).join("");
+  const bs=[...el.querySelectorAll("button")];
+  bs.forEach((b,i)=>{
+    b.addEventListener("click",()=>onPick(b.dataset.v));
+    b.addEventListener("keydown",e=>{
+      if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key))return;
+      e.preventDefault(); const d=(e.key=="ArrowLeft"||e.key=="ArrowUp")?-1:1;
+      const n=bs[(i+d+bs.length)%bs.length]; onPick(n.dataset.v); el.querySelector(`[data-v="${n.dataset.v}"]`).focus();
+    });
+  });
+}
+function render(){
+  const C = D.catalogs.find(c=>c.id==cat);
+  segs(document.getElementById("catseg"), D.catalogs.map(c=>[c.id,esc(c.label)]), cat, v=>{cat=v;sel=null;showAll=false;render();});
+  document.getElementById("cap").textContent = `${C.products} products from one brand's public catalog`;
+  document.getElementById("verdict-h").textContent = `${C.auto} of ${C.products} coded with no person`;
+  const top = C.reasons[0];
+  document.getElementById("takeaway").innerHTML = C.review
+    ? `<b>${C.review} go to a person</b>${top?`, most often because ${esc(top[0].toLowerCase())} (${top[1]})`:""}. Median general duty rate on the lines chosen: <b>${C.median==null?"none":C.median+"%"}</b>.`
+    : `Every product passed every check.`;
+  document.getElementById("stack").innerHTML = [...Array(C.auto).fill('<i class="k-auto"></i>'),...Array(C.review).fill('<i class="k-review"></i>')].join("");
+  document.getElementById("counts").innerHTML =
+    `<div><b>${C.auto}</b><span class="lab"><i class="k-auto"></i>CODED</span><span>valid line, facts quoted from the listing, nothing missing, confidence high</span></div>`+
+    `<div><b>${C.review}</b><span class="lab"><i class="k-review"></i>TO A PERSON</span><span>with the question that settles it</span></div>`;
+  document.getElementById("reasons").innerHTML = C.reasons.map(r=>`<span><b>${r[1]}</b>${esc(r[0])}</span>`).join("");
+  segs(document.getElementById("routeseg"), [["review",`Needs a person (${C.review})`],["auto",`Coded (${C.auto})`]], route, v=>{route=v;sel=null;showAll=false;render();});
+  const list = C.skus.filter(s=>s.route==route), shown = showAll?list:list.slice(0,10);
+  document.getElementById("rows").innerHTML = shown.map(s=>`<li><button type="button" class="prow" data-id="${esc(s.id)}" aria-expanded="${sel==s.id}" aria-controls="pdetail">
+     <span><span class="pt">${esc(s.title)}</span><span class="pr">${esc(s.route=="review"?s.why:s.short)}</span></span>
+     <span class="pc">${esc(s.code||"no code")}</span><span class="prate">${esc(s.rate||"")}</span></button></li>`).join("") || `<li class="note">None.</li>`;
+  document.querySelectorAll("button.prow").forEach(b=>b.addEventListener("click",()=>{sel = sel==b.dataset.id?null:b.dataset.id; render(); const n=document.querySelector(`button.prow[data-id="${CSS.escape(b.dataset.id)}"]`); n&&n.focus();}));
+  const more=document.getElementById("more");
+  more.hidden = list.length<=10; more.textContent = showAll?"Show fewer":`Show all ${list.length}`;
+  const det=document.getElementById("pdetail"), s=C.skus.find(x=>x.id==sel);
+  if(!s){ det.innerHTML=`<p class="hint">Select a product to see the line chosen, the facts quoted from its listing, and what a person is asked.</p>`; return; }
+  det.innerHTML = `<h3>${esc(s.title)}</h3><span class="route ${s.route}">${s.route=="auto"?"CODED":"TO A PERSON"}</span>
+   <dl class="dl">
+    <dt>Line chosen</dt><dd><span class="mono">${esc(s.code||"none")}</span>${s.path?`<br><span class="note" style="margin:0;font-size:14px">${esc(s.path)}</span>`:""}</dd>
+    <dt>General rate</dt><dd>${esc(s.rate||"not looked up")}${s.ch99?` <span class="note" style="font-size:14px">(${esc(s.ch99)} printed on the line)</span>`:""}</dd>
+    <dt>Reasoning</dt><dd>${esc(s.reasoning)}</dd>
+    <dt>Facts quoted</dt><dd>${s.facts.length?`<ul>${s.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:"none"}</dd>
+    ${s.route=="review"?`<dt>Why a person</dt><dd><ul>${s.reasons.map(r=>`<li>${esc(r)}</li>`).join("")}</ul></dd><dt>Question</dt><dd class="q">${esc(s.question)}</dd>`:""}
+    ${s.options.length?`<dt>Lines to pick from</dt><dd class="mono">${s.options.map(esc).join("<br>")}</dd>`:""}
+    <dt>Listing</dt><dd><a href="${esc(s.url)}">${esc(s.url.replace(/^https?:\/\//,""))}</a></dd>
+   </dl>`;
+}
+document.getElementById("more").addEventListener("click",()=>{showAll=!showAll;render();});
+
+// validation
+const V = D.cross;
+document.getElementById("vpoint").innerHTML = V.point;
+(function ladder(){
+  const W=640, rowH=34, top=26, labelW=150, barW=W-labelW-60;
+  const rows=[["From memory",V.memory],["Reading the schedule",V.grounded]];
+  const lv=[["4","Heading (4 digits)"],["6","Subheading (6 digits)"],["10","Full code (10 digits)"]];
+  let y=top, out=`<svg viewBox="0 0 ${W} ${top+lv.length*(rows.length*rowH+18)}" role="img" aria-label="Agreement with CBP at 4, 6 and 10 digits, from memory and when reading the schedule">`;
+  for(const [k,l] of lv){
+    out+=`<text class="lt" x="0" y="${y-6}">${l}</text>`;
+    for(const [name,m] of rows){
+      const v=m[`agree_${k}`], w=barW*v/100;
+      out+=`<text x="0" y="${y+18}">${name}</text><rect x="${labelW}" y="${y+5}" width="${barW}" height="18" rx="4" fill="var(--paper)" stroke="var(--rule)"/>`+
+        `<rect x="${labelW}" y="${y+5}" width="${w.toFixed(1)}" height="18" rx="4" fill="${name=="From memory"?"var(--ink-2)":"var(--green)"}"/>`+
+        `<text class="lv" x="${(labelW+barW+8)}" y="${y+18}">${v}%</text>`;
+      y+=rowH-8;
+    }
+    y+=40;
+  }
+  document.getElementById("ladder").innerHTML = out+`</svg>`;
+})();
+document.getElementById("stats").innerHTML = V.stats.map(s=>`<div><b>${s[0]}</b>${s[1]}</div>`).join("");
+let csel=null;
+function grid(){
+  const g={}; V.cases.forEach(c=>(g[c.cat]=g[c.cat]||[]).push(c));
+  const el=document.getElementById("cgrid");
+  el.innerHTML = Object.entries(g).map(([k,cs])=>`<div class="ggroup"><h3>${esc(k.toUpperCase())} (${cs.length})</h3><div class="cells">${cs.map(c=>
+    `<button type="button" class="cell ${c.cls}" aria-pressed="${csel==c.id}" aria-label="${esc(c.item)}: ${esc(c.label)}" title="${esc(c.item)}" data-id="${esc(c.id)}"></button>`).join("")}</div></div>`).join("")+
+   `<div class="legend"><span><i class="c3"></i>full code right on all 3 runs</span><span><i class="c12"></i>right on 1 or 2 runs</span><span><i class="c0"></i>wrong on every run, always sent to a person</span><span><i class="cx"></i>wrong and coded with no person on at least one run</span></div>`+
+   `<div class="cdetail" aria-live="polite">${(()=>{const c=V.cases.find(x=>x.id==csel); if(!c) return `<p class="note" style="margin:0">Select a square to see the ruling's code and the flow's answers.</p>`;
+      return `<p><b>${esc(c.item)}</b> (${esc(c.ruling)}, ${esc(c.date)})</p><p class="mono">CBP: ${esc(c.code)}<br>${c.runs.map((r,i)=>`Run ${i+1}: ${esc(r.code||"none")} ${r.route=="auto"?"coded":"to a person"}`).join("<br>")}</p>`;})()}</div>`;
+  el.querySelectorAll(".cell").forEach(b=>b.addEventListener("click",()=>{csel=csel==b.dataset.id?null:b.dataset.id;grid();const n=el.querySelector(`.cell[data-id="${CSS.escape(b.dataset.id)}"]`);n&&n.focus();}));
+}
+grid();
+document.getElementById("vnote").innerHTML = V.note;
+
+// questions
+const Q=D.questions;
+document.getElementById("qpoint").innerHTML = Q.point;
+document.getElementById("qlist").innerHTML = Q.reasons.map(r=>`<li><b>${r[1]}</b><span>${esc(r[0])}</span></li>`).join("");
+document.getElementById("qex").innerHTML = Q.examples.map(e=>`<li>${esc(e.q)}<span>${esc(e.title)}, ${esc(e.label)}</span></li>`).join("");
+
+// rates
+document.querySelector("#ratet tbody").innerHTML = D.catalogs.map(c=>`<tr><td>${esc(c.label)}</td><td>${c.coded}</td><td>${c.median==null?"":c.median+"%"}</td><td>${c.max==null?"":c.max+"%"}</td><td>${c.specific}</td><td>${c.ch99}</td></tr>`).join("");
+document.getElementById("rnote").innerHTML = D.ratenote;
+document.getElementById("datanote").innerHTML = D.datanote;
+render();
+</script>
+</body>
+</html>
