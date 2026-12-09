@@ -1,0 +1,2447 @@
+{
+ "cost_first_pass_usd": 0.1802,
+ "cost_usd": 1.0156,
+ "effort": "low",
+ "first_pass": {
+  "N347492-1": [
+   "4203.30"
+  ],
+  "N347492-2": [
+   "6217.10"
+  ],
+  "N348144-1": [
+   "6110.20"
+  ],
+  "N348145-1": [
+   "6110.30"
+  ],
+  "N349467-1": [
+   "4202.31",
+   "4202.32"
+  ],
+  "N350749-1": [
+   "9021.10",
+   "6115.96"
+  ],
+  "N351060-1": [
+   "6110.30"
+  ],
+  "N351110-1": [
+   "6302.60"
+  ],
+  "N351214-1": [
+   "6201.40",
+   "6113.00"
+  ],
+  "N351542-1": [
+   "4202.22",
+   "4202.29"
+  ],
+  "N351827-1": [
+   "6201.40"
+  ],
+  "N351827-2": [
+   "6201.40",
+   "6101.30"
+  ],
+  "N352005-1": [
+   "6301.40"
+  ],
+  "N352005-2": [
+   "6301.40"
+  ],
+  "N352117-1": [
+   "6302.21"
+  ],
+  "N352117-2": [
+   "6302.10"
+  ],
+  "N352117-3": [
+   "6302.91"
+  ],
+  "N353868-1": [
+   "6115.96"
+  ],
+  "N354818-1": [
+   "4202.32",
+   "4202.39"
+  ],
+  "N355201-1": [
+   "6404.19",
+   "6405.20"
+  ],
+  "N355452-1": [
+   "4202.31",
+   "4202.32"
+  ],
+  "N355778-1": [
+   "6402.91",
+   "6402.19"
+  ],
+  "N355847-1": [
+   "6205.20"
+  ],
+  "N355880-1": [
+   "6204.29",
+   "6206.40"
+  ],
+  "N355880-2": [
+   "6204.29",
+   "6204.69"
+  ],
+  "N355880-3": [
+   "6204.29",
+   "6206.40"
+  ],
+  "N355880-4": [
+   "6204.44",
+   "6204.63"
+  ],
+  "N356079-1": [
+   "6110.20",
+   "6106.10"
+  ],
+  "N356079-2": [
+   "6110.20",
+   "6109.10"
+  ],
+  "N356079-3": [
+   "6106.20",
+   "6109.90"
+  ],
+  "N356534-1": [
+   "6106.10",
+   "6109.10"
+  ],
+  "N356534-2": [
+   "6204.42",
+   "6104.42"
+  ],
+  "N356615-1": [
+   "6402.99"
+  ],
+  "N356781-1": [
+   "6206.30"
+  ],
+  "N357052-1": [
+   "6204.62"
+  ],
+  "N357844-1": [
+   "6211.43",
+   "6211.33"
+  ],
+  "N357844-2": [
+   "6505.00"
+  ],
+  "N358104-1": [
+   "6404.11"
+  ],
+  "N358163-1": [
+   "6505.00",
+   "9505.90"
+  ],
+  "N358469-1": [
+   "6109.10",
+   "6106.10"
+  ],
+  "N358469-2": [
+   "6109.90",
+   "6114.30"
+  ],
+  "N358788-1": [
+   "6405.90",
+   "6402.91"
+  ],
+  "N359114-1": [
+   "6505.00",
+   "6501.00"
+  ],
+  "N359450-1": [
+   "6405.90",
+   "6402.99"
+  ],
+  "N359450-2": [
+   "6405.20",
+   "6404.19"
+  ],
+  "N359582-1": [
+   "6203.42"
+  ],
+  "N359996-1": [
+   "6402.19",
+   "6404.11"
+  ],
+  "N360338-1": [
+   "6110.20",
+   "6102.20"
+  ],
+  "N360460-1": [
+   "6104.63"
+  ],
+  "N360460-2": [
+   "6104.63"
+  ],
+  "N360460-3": [
+   "6106.20",
+   "6110.30"
+  ],
+  "N360460-4": [
+   "6109.90",
+   "6114.30"
+  ],
+  "N360460-5": [
+   "6109.90",
+   "6106.20"
+  ],
+  "N360629-1": [
+   "6404.11",
+   "6404.19"
+  ],
+  "N360755-1": [
+   "6301.40"
+  ],
+  "N360755-2": [
+   "6301.40"
+  ],
+  "N361038-1": [
+   "6110.30",
+   "6114.30"
+  ],
+  "N361038-2": [
+   "6110.20"
+  ],
+  "N361038-3": [
+   "6110.20"
+  ],
+  "N361038-4": [
+   "6110.20"
+  ],
+  "N361038-5": [
+   "6210.40",
+   "6201.30"
+  ],
+  "N361081-1": [
+   "6404.11",
+   "6404.19"
+  ],
+  "N361358-1": [
+   "6402.19"
+  ],
+  "N361396-1": [
+   "6405.20",
+   "6404.19"
+  ],
+  "N361618-1": [
+   "6204.52",
+   "6204.62"
+  ],
+  "N361742-1": [
+   "6206.40",
+   "6106.10"
+  ],
+  "N361819-1": [
+   "6101.30"
+  ],
+  "N361819-2": [
+   "6102.30",
+   "6202.40"
+  ],
+  "N361820-1": [
+   "6402.99"
+  ],
+  "N361892-1": [
+   "6402.99",
+   "6404.11"
+  ],
+  "N361892-2": [
+   "6402.99",
+   "6404.11"
+  ],
+  "N362034-1": [
+   "6105.20",
+   "6110.30"
+  ],
+  "N362034-2": [
+   "6110.30",
+   "6109.90"
+  ],
+  "N362359-1": [
+   "6302.91",
+   "6307.90"
+  ],
+  "N362503-1": [
+   "6104.33",
+   "6102.30"
+  ],
+  "N362517-1": [
+   "6109.90",
+   "6114.30"
+  ],
+  "N362517-2": [
+   "6104.63",
+   "6108.29"
+  ],
+  "N362589-1": [
+   "6201.40",
+   "6101.30"
+  ],
+  "N362902-1": [
+   "4202.32",
+   "4202.92"
+  ],
+  "N363378-1": [
+   "6302.99",
+   "6302.93"
+  ],
+  "N363378-2": [
+   "6302.99",
+   "6307.10"
+  ],
+  "N363378-3": [
+   "6307.90",
+   "5903.20"
+  ],
+  "N363384-1": [
+   "3926.20"
+  ],
+  "N363548-1": [
+   "6402.99"
+  ]
+ },
+ "model": "claude-opus-5-5",
+ "prompt": "e1abc141d3b5",
+ "results": {
+  "N347492-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a belt",
+     "quote": "A belt"
+    },
+    {
+     "fact": "Made of leather (split leather)",
+     "quote": "constructed from split leather"
+    },
+    {
+     "fact": "Has a buckle, which the line covers",
+     "quote": "removable zinc alloy box buckle"
+    }
+   ],
+   "hts10": "4203.30.00.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A belt of split leather is a clothing accessory of leather of heading 4203, and the removable zinc alloy buckle does not change that, because belts are covered with or without buckles. Subheading 4203.30.00.00 covers belts and bandoliers with or without buckles and has no further statistical split."
+  },
+  "N347492-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a belt (clothing accessory)",
+     "quote": "A belt"
+    },
+    {
+     "fact": "Fabric is woven, so Chapter 62 applies",
+     "quote": "rubber woven fabric"
+    },
+    {
+     "fact": "Man-made fiber predominates by weight",
+     "quote": "85% polyester, 15% rubber"
+    },
+    {
+     "fact": "Buckle is metal and removable, not the essential character",
+     "quote": "removable zinc alloy box buckle"
+    }
+   ],
+   "hts10": "6217.10.95.30",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A woven textile belt is a made up clothing accessory of heading 6217 (Chapter 62, not knitted); the removable zinc alloy buckle does not change its essential textile character. Polyester (man-made fiber) predominates by weight at 85%, so it falls under subheading 6217.10.95 \"Other\", statistical suffix .30 \"Of man-made fibers.\""
+  },
+  "N348144-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Knitted women's sweater",
+     "quote": "A women's knit sweater"
+    },
+    {
+     "fact": "Lab fiber content shows man-made fibers together exceed cotton",
+     "quote": "47.7 percent cotton, 31.3 percent polyester, 13.7 percent nylon, 6.6 percent elastane, and 0.7 percent metallic"
+    },
+    {
+     "fact": "Sweater style garment extending below the waist",
+     "quote": "crew neckline, long sleeves with ribbed cuffs"
+    },
+    {
+     "fact": "Stitch count noted for sweater statistical treatment",
+     "quote": "less than 9 stitches per 2 centimeters"
+    }
+   ],
+   "hts10": "6110.30.30.20",
+   "missing_facts": [
+    "10-digit statistical suffixes under 6110.30.30 were not shown in the provided schedule lines"
+   ],
+   "question": "",
+   "reasoning": "Heading 6110 covers knitted sweaters. Under Section XI rules, the man-made fibers (polyester, nylon and elastane) are counted together at 51.6 percent, which outweighs cotton at 47.7 percent, so the sweater falls in 6110.30.30 (other, man-made fibers); the women's sweaters suffix .20 is not shown in the provided lines and is my best recollection."
+  },
+  "N348145-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Knitted garment for women",
+     "quote": "A women's knit sweater"
+    },
+    {
+     "fact": "Nylon predominates by weight",
+     "quote": "82.9 percent nylon and 17.1 percent metalized"
+    },
+    {
+     "fact": "Stitch count meets the sweater threshold",
+     "quote": "nine stitches per two centimeters"
+    },
+    {
+     "fact": "Pullover-type garment with crew neck",
+     "quote": "crew neckline, short sleeves with rib knit cuffs"
+    }
+   ],
+   "hts10": "6110.30.30.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted sweater of heading 6110, and nylon (82.9%) predominates by weight over the metalized yarn, so it falls under man-made fibers in 6110.30; it has no wool, silk or leather, so it goes to 6110.30.30. The outer surface measures nine stitches per two centimeters, which meets the sweater stitch-count threshold, and the garment is stated to be women's, giving statistical suffix .20."
+  },
+  "N349467-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a card holder for cards, a pocket-type container",
+     "quote": "designed to hold up to three standard-sized cards"
+    },
+    {
+     "fact": "Outer surface is bovine leather over a plastic frame",
+     "quote": "wrapped in bovine leather"
+    },
+    {
+     "fact": "Leather is bovine, not reptile",
+     "quote": "bovine leather"
+    }
+   ],
+   "hts10": "4202.31.60.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A card holder is a wallet-type container of a kind normally carried in the pocket or handbag (heading 4202, subheadings 4202.31-.39), and its outer surface is bovine leather, so it falls under 4202.31. Bovine leather is not reptile leather, so the line is 4202.31.60.00."
+  },
+  "N350749-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Designed for a medical condition, foot drop",
+     "quote": "used for permanent and chronic foot drop"
+    },
+    {
+     "fact": "Mechanical support system that lifts the foot",
+     "quote": "when the dial is tightened, the front of the foot is lifted"
+    },
+    {
+     "fact": "Cable system of cords and anchors",
+     "quote": "polyethylene cords attached to nylon anchors and an adjustable dial"
+    },
+    {
+     "fact": "Used as an alternative to an ankle foot orthosis",
+     "quote": "requires foot drop support"
+    }
+   ],
+   "hts10": "9021.10.00.90",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The sock, with its integrated cable-and-dial system that lifts the forefoot, is an orthopedic appliance of heading 9021: it is designed to prevent or correct a bodily deformity (foot drop). Section XI Note 1(l) excludes such articles from the textile chapters, so heading 6115 does not apply, and the good falls in 9021.10.00, statistical line .90 (Other), since it is not an internal fixation device."
+  },
+  "N351060-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Knitted women's sweater",
+     "quote": "A women's knit sweater"
+    },
+    {
+     "fact": "Lab fiber content shows synthetics predominate",
+     "quote": "58.91 percent polyester, 28.32 percent cotton, 8.54 percent nylon"
+    },
+    {
+     "fact": "Coarse stitch count meets the sweater statistical definition",
+     "quote": "less than nine stitches per two centimeters"
+    },
+    {
+     "fact": "Sleeveless with rib bottom band",
+     "quote": "It is sleeveless"
+    }
+   ],
+   "hts10": "6110.30.30.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A knit sleeveless sweater falls in heading 6110, and man-made fibers (polyester plus nylon, about 67.5 percent, with metallic yarn treated as man-made under the chapter notes) predominate by weight over cotton, so subheading 6110.30 applies. With no leather, wool or silk present, it falls under 6110.30.30, and as a women's sweater (fewer than nine stitches per 2 cm, so it meets the sweater definition) the line is 6110.30.30.20."
+  },
+  "N351110-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Product is a bath towel",
+     "quote": "children's hooded bath towel"
+    },
+    {
+     "fact": "Body is cotton woven terry toweling",
+     "quote": "100 percent cotton woven terry toweling fabric"
+    },
+    {
+     "fact": "Loop pile on both sides",
+     "quote": "Both sides of the towel have uncut (loop) pile"
+    },
+    {
+     "fact": "Used to dry the body",
+     "quote": "used to dry off or cover the body"
+    }
+   ],
+   "hts10": "6302.60.00.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A hooded bath towel of cotton terry toweling is toilet linen of heading 6302; the hood does not change its character as a towel, so it falls in 6302.60.00 (toilet linen of cotton terry toweling). As a towel other than a dish towel, it takes statistical suffix .20."
+  },
+  "N351214-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "A men's sleeveless jacket"
+    },
+    {
+     "fact": "Outer shell is woven polyester",
+     "quote": "outer layer of 100% polyester woven fabric"
+    },
+    {
+     "fact": "Inner layer is knit pile, which keeps the bonded fabric out of 5903",
+     "quote": "weft knit pile"
+    },
+    {
+     "fact": "Jacket-type garment with full zip front and drawcord hem",
+     "quote": "full front opening secured by zipper closures"
+    }
+   ],
+   "hts10": "6201.40.75.11",
+   "missing_facts": [
+    "whether the garment meets the water-resistance test in the Chapter 62 note",
+    "whether it meets the recreational performance outerwear criteria",
+    "whether it is padded"
+   ],
+   "question": "Has the jacket fabric been tested to meet the HTSUS water-resistance standard (AATCC 35), and does the jacket have any padding or performance features such as taped seams?",
+   "reasoning": "The pile-knit inner layer keeps the fabric out of heading 5903, so the garment is not a 6113 garment; the woven polyester outer shell gives it its essential character as a men's woven sleeveless jacket of man-made fibers in heading 6201. It is not described as padded, down-filled, recreational performance outerwear or water resistant, so the best line is 6201.40.75.11 (other, men's)."
+  },
+  "N351542-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Article is a handbag (clutch)",
+     "quote": "Structured clutch handbags"
+    },
+    {
+     "fact": "Outer surface is a plastics coating",
+     "quote": "a coating of plastics on the outermost surface"
+    },
+    {
+     "fact": "Designed to hold daily personal effects",
+     "quote": "designed and sized to contain the small personal effects normally carried on a daily basis"
+    }
+   ],
+   "hts10": "4202.22.15.00",
+   "missing_facts": [
+    "substrate material beneath the plastics coating (textile fabric, paperboard, or other)",
+    "whether the plastics coating is visible to the naked eye"
+   ],
+   "question": "What material is beneath the plastics coating (for example woven or knit textile, paperboard, or other), and is the plastics layer visible on the outer surface?",
+   "reasoning": "Clutch handbags fall in heading 4202 under the handbag subheadings 4202.21\u20134202.29, and a plastics coating on the outer surface is treated as an outer surface of sheeting of plastics. That places them in 4202.22.15.00."
+  },
+  "N351827-1": {
+   "confidence": "low",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "A men's hip-length outer jacket"
+    },
+    {
+     "fact": "Woven man-made fiber fabric",
+     "quote": "100% polyester woven fabric"
+    },
+    {
+     "fact": "Coating visible, so fabric of heading 5903",
+     "quote": "visible polyurethane coating on the inner surface"
+    },
+    {
+     "fact": "Anorak-type jacket with hood, zipper and drawcord",
+     "quote": "removable hood"
+    }
+   ],
+   "hts10": "6210.40.5031",
+   "missing_facts": [
+    "confirmation that the coated fabric is the outer shell and imparts the essential character",
+    "exact 6210.40.50 statistical suffix in the current HTS revision"
+   ],
+   "question": "Is the polyurethane-coated polyester woven fabric the outer shell of the jacket, and is the coating visible to the naked eye on that fabric?",
+   "reasoning": "This jacket is made of woven polyester with a visible polyurethane coating, which makes it a heading 5903 coated fabric. Chapter 62 Note 5 sends garments made up of 5903 fabrics to heading 6210 rather than 6201, so the best line is 6210.40.5031 (other men's garments of man-made fibers, anorak or jacket type, men's), which is not among the lines shown and should be checked against the schedule."
+  },
+  "N351827-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "A men's hip-length inner jacket"
+    },
+    {
+     "fact": "Woven man-made fiber outer fabric",
+     "quote": "92% polyester 8% elastane woven fabric"
+    },
+    {
+     "fact": "Bonded to a knit pile fabric",
+     "quote": "bonded to a 100% polyester brushed knit fabric"
+    },
+    {
+     "fact": "Full zip jacket with collar and long sleeves",
+     "quote": "full front opening with a zipper closure"
+    }
+   ],
+   "hts10": "6201.40.75.11",
+   "missing_facts": [
+    "whether the woven or the knit layer imparts essential character (outer surface face)",
+    "water resistance test results",
+    "whether it qualifies as recreational performance outerwear"
+   ],
+   "question": "Does the jacket's woven outer fabric meet the water-resistance standard of Chapter 62 Additional U.S. Note 2, and is the jacket marketed as recreational performance outerwear (with taped seams or other performance features)?",
+   "reasoning": "The garment is a men's hip-length jacket of man-made fibers with a woven polyester/elastane outer fabric bonded to a knit pile fabric; under GRI 3(b) the woven outer fabric is usually taken to give essential character, which places it in heading 6201 rather than 6101. As an anorak-type jacket that is not stated to be recreational performance outerwear, water resistant, padded or down-filled, it falls in 6201.40.75.11 for men's."
+  },
+  "N352005-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a blanket for warmth",
+     "quote": "intended to be used in a household to protect against cold and provide warmth"
+    },
+    {
+     "fact": "Fiber is synthetic polyester",
+     "quote": "100 percent polyester fleece"
+    },
+    {
+     "fact": "Construction is knit, not woven",
+     "quote": "knit pile fabric"
+    }
+   ],
+   "hts10": "6301.40.00.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a blanket (not electric) of synthetic fibers (100% polyester), so it falls in heading 6301 under subheading 6301.40.00. Because the fleece is knit, not woven, it takes the statistical suffix for other, 6301.40.00.20."
+  },
+  "N352005-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a blanket for warmth",
+     "quote": "intended to be used in a household to protect against cold and provide warmth"
+    },
+    {
+     "fact": "Fiber content is entirely synthetic (polyester)",
+     "quote": "100 percent polyester"
+    },
+    {
+     "fact": "Construction is woven",
+     "quote": "woven fabric"
+    },
+    {
+     "fact": "Product is a blanket",
+     "quote": "A blanket"
+    }
+   ],
+   "hts10": "6301.40.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The article is a household blanket, a made-up textile article of heading 6301, and because it is 100 percent polyester (a synthetic fiber) it falls in subheading 6301.40.00. Because the fabric is woven, the statistical suffix is .10."
+  },
+  "N352117-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Cotton woven fabric",
+     "quote": "100 percent cotton woven fabric"
+    },
+    {
+     "fact": "Printed design",
+     "quote": "printed floral, bird and branch design"
+    },
+    {
+     "fact": "Not napped",
+     "quote": "The fabric is not napped."
+    },
+    {
+     "fact": "No embroidery or trimming",
+     "quote": "It does not contain any embroidery, lace, braid, edging, trimming, piping or applique work."
+    }
+   ],
+   "hts10": "6302.21.90.50",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A duvet cover is bed linen of heading 6302; it is woven (not knitted), printed, and of cotton, so it falls in 6302.21. It has no embroidery, lace, piping or similar work and is not napped, so it goes to 6302.21.90, and as it is not a pillowcase, sheet, bolster case or pillow cover it takes the 'Other' statistical suffix .50."
+  },
+  "N352117-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Product is a fitted sheet, i.e. bed linen",
+     "quote": "A fitted sheet"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "94 percent cotton and 6 percent elastane"
+    },
+    {
+     "fact": "Fabric is knitted",
+     "quote": "knit fabric"
+    }
+   ],
+   "hts10": "6302.10.00.08",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A fitted sheet is bed linen of heading 6302, and because it is made of knit fabric it falls in subheading 6302.10.00 (bed linen, knitted or crocheted). It is predominantly cotton (94%), so it takes the cotton statistical line for sheets, 6302.10.00.08."
+  },
+  "N352117-3": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Cotton woven fabric",
+     "quote": "100 percent cotton woven fabric"
+    },
+    {
+     "fact": "Jacquard figured",
+     "quote": "the towels are jacquard figured"
+    },
+    {
+     "fact": "Dish towel use",
+     "quote": "The intended use of the towel is to dry dishes"
+    }
+   ],
+   "hts10": "6302.91.0035",
+   "missing_facts": [
+    "whether the fabric is of pile, tufted or terry construction"
+   ],
+   "question": "Is the towel fabric flat-woven jacquard, or does it have any pile, loop or terry construction?",
+   "reasoning": "Woven cotton dish towels are kitchen linen of heading 6302; since nothing says they are terry, they fall under 6302.91.00, other kitchen linen of cotton. The stated jacquard figuring puts them in statistical line 6302.91.00.35, towels that are not of pile construction and are jacquard figured."
+  },
+  "N353868-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Socks are knitted",
+     "quote": "knit socks"
+    },
+    {
+     "fact": "Synthetic fiber predominates by weight",
+     "quote": "97% polyester and 3% spandex"
+    },
+    {
+     "fact": "Ordinary socks, not compression hosiery or panty hose",
+     "quote": "featuring elasticized cuffs"
+    }
+   ],
+   "hts10": "6115.96.90.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Knit socks fall in heading 6115, and with polyester (a synthetic fiber) predominating they go to 6115.96, Other hosiery of synthetic fibers. Lace or net is not described and there is no wool content, so the line is 6115.96.90.20."
+  },
+  "N354818-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a card case for cards and ID",
+     "quote": "The case will be used to contain identification, credit cards, or similarly sized articles"
+    },
+    {
+     "fact": "Outer material is reinforced plastic sheeting",
+     "quote": "composed of reinforced plastic sheeting"
+    },
+    {
+     "fact": "Card case provides the essential character over the strap",
+     "quote": "the card case is the component which provides the utilitarian function"
+    }
+   ],
+   "hts10": "4202.32.10.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A card case for identification and credit cards is an article of a kind normally carried in the pocket or handbag under heading 4202, and the card case gives the set its essential character over the beaded wrist strap (GRI 3(b)). Its outer surface is reinforced plastic sheeting, so it falls in 4202.32.10.00."
+  },
+  "N355201-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Upper is textile of synthetic fibers",
+     "quote": "Thin fabric of 85 percent polyester and 15 percent spandex wraps around the foot"
+    },
+    {
+     "fact": "Outer sole is textile fabric",
+     "quote": "thicker knitted fabric, consisting of 80 percent polyester and 20 percent spandex, constitutes an outer sole"
+    },
+    {
+     "fact": "Silicone applied only as dots, so textile likely dominates the ground-contact area",
+     "quote": "Applied silicone dots improve traction"
+    },
+    {
+     "fact": "Used for exercise, not as house slippers",
+     "quote": "physical activities such as yoga, Pilates, barre, and functional training"
+    }
+   ],
+   "hts10": "6405.20.90.80",
+   "missing_facts": [
+    "men's, women's or unisex sizing",
+    "share of the outer sole's ground-contact surface area covered by the silicone dots versus textile"
+   ],
+   "question": "Are these foot wraps sized and marketed for women, for men, or unisex, and do the silicone dots cover less than half of the outer sole's ground-contact surface?",
+   "reasoning": "These are footwear of heading 6405: the uppers are textile, and the outer sole is knitted textile fabric, assuming the textile rather than the silicone dots covers most of the surface touching the ground (chapter 64 note 4(b)). Because the uppers are polyester/spandex rather than vegetable fibers or wool felt, they fall in 6405.20.90; the gender is not stated, so the \"Other\" suffix .80 is used, and .30 (men) or .60 (women) would apply if they are sized for one gender."
+  },
+  "N355452-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a wallet for a passport",
+     "quote": "Passport wallets used to secure one passport during travel"
+    },
+    {
+     "fact": "Pocket-sized dimensions",
+     "quote": "approximately 6 x 4 inches when closed"
+    },
+    {
+     "fact": "Outer surface is reinforced plastic sheeting",
+     "quote": "The exterior of each article is made of reinforced plastic sheeting"
+    },
+    {
+     "fact": "Wallet-type interior with card slots",
+     "quote": "four slots for credit cards or identification"
+    }
+   ],
+   "hts10": "4202.32.10.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Passport wallets are wallets of heading 4202 and, at about 6 x 4 inches, are articles of a kind normally carried in the pocket or handbag (4202.32 for an outer surface of sheeting of plastics). The exterior is reinforced plastic sheeting, so the line is 4202.32.10.00, \"of reinforced or laminated plastics.\""
+  },
+  "N355778-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Covers the ankle with a rubber/plastic outer sole",
+     "quote": "An over-the-ankle, lace-up boot with a rubber or plastic outer sole"
+    },
+    {
+     "fact": "Upper is mostly rubber/plastics",
+     "quote": "with rubber/plastics covering the majority"
+    },
+    {
+     "fact": "Sole overlaps the upper like a foxing band, excluding the over-90% rubber/plastics line",
+     "quote": "overlaps the external surface area of the upper by more than 1/4 inch for the majority of the perimeter"
+    },
+    {
+     "fact": "Value band",
+     "quote": "Valued over $12 per pair."
+    }
+   ],
+   "hts10": "6402.91.90.95",
+   "missing_facts": [
+    "men's, women's or unisex sizing",
+    "whether the boot incorporates a protective metal toe-cap"
+   ],
+   "question": "Is this boot sized and marketed for men, for women, or unisex, and does it have a protective metal toe-cap?",
+   "reasoning": "The outer sole is rubber/plastics and rubber/plastics cover most of the upper, so the boot falls in heading 6402, and subheading 6402.91 because it covers the ankle. The sole overlaps the upper like a foxing band, the boot drains water rather than protecting against it, and it is valued over $12, which leads to 6402.91.90; the last four digits depend on gender, which the text does not state, so I used the 'Other' line pending confirmation."
+  },
+  "N355847-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment, shirt",
+     "quote": "A men's shirt"
+    },
+    {
+     "fact": "Cotton, woven",
+     "quote": "100% cotton, yarn dyed, woven flannel fabric"
+    },
+    {
+     "fact": "Partial front opening, so not a full-opening dress shirt",
+     "quote": "a partial front opening"
+    },
+    {
+     "fact": "Flannel fabric, ordinarily napped",
+     "quote": "flannel"
+    }
+   ],
+   "hts10": "6205.20.20.47",
+   "missing_facts": [
+    "whether the fabric has two or more colors in the warp and/or filling",
+    "whether the flannel is napped",
+    "whether it contains compact yarns"
+   ],
+   "question": "Is the yarn-dyed flannel napped, and does it have two or more colors in the warp and/or filling (for example a plaid or check), or is it a single solid color?",
+   "reasoning": "This is a men's shirt of woven 100% cotton, so it falls in heading 6205 and subheading 6205.20.20; the partial front opening means it is not a dress shirt, and it is not corduroy. Yarn-dyed flannel is normally napped and is usually multicolored, which points to 6205.20.20.47, but the text does not state that there are two or more colors in the warp or filling."
+  },
+  "N355880-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A woman's blouse"
+    },
+    {
+     "fact": "Fiber content with rayon predominating; woven construction",
+     "quote": "55% rayon, 30% cotton, and 15% linen woven fabric"
+    },
+    {
+     "fact": "Sold with a lower garment of identical fabric, forming an ensemble",
+     "quote": "sold as a set with matching shorts of the same fabric"
+    }
+   ],
+   "hts10": "6204.29.20.40",
+   "missing_facts": [
+    "whether the fabric has two or more colors in the warp and/or filling (yarn-dyed)"
+   ],
+   "question": "Is the blouse fabric yarn-dyed with two or more colors in the warp and/or filling (for example a woven stripe, check or plaid), or is it a solid or printed fabric?",
+   "reasoning": "A woman's woven blouse sold with matching shorts of the same fabric is a women's ensemble under heading 6204, and rayon (artificial fiber) predominates by weight, so it falls in 6204.29.20. The blouse is reported under the blouses-and-shirts line, 6204.29.20.40 ('Other'), assuming the fabric does not have two or more colors in the warp and/or filling; the shorts would be reported separately under 6204.29.20.25."
+  },
+  "N355880-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A woman's pair of shorts"
+    },
+    {
+     "fact": "Rayon (artificial fiber) predominates by weight",
+     "quote": "55% rayon, 30% cotton, and 15% linen"
+    },
+    {
+     "fact": "Not knitted",
+     "quote": "woven fabric"
+    },
+    {
+     "fact": "Sold with an upper-body garment of identical fabric, so it is an ensemble",
+     "quote": "sold as a set with a matching blouse of the same fabric"
+    }
+   ],
+   "hts10": "6204.29.20.25",
+   "missing_facts": [
+    "whether the shorts and blouse are put up together for retail sale in corresponding or compatible sizes and the same color and style, as the ensemble definition requires"
+   ],
+   "question": "Are the shorts and blouse packaged and sold together at retail as one set, in matching sizes and the same color and style?",
+   "reasoning": "These are women's woven shorts sold with a matching blouse of the same fabric, which fits an ensemble under heading 6204 (Chapter 62 Note 3(b)), of artificial fibers because rayon predominates at 55%. The shorts fall under the ensemble line 6204.29.20.25 (Shorts), dutiable at the rate each garment would take if entered separately."
+  },
+  "N355880-3": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A woman's top"
+    },
+    {
+     "fact": "Woven artificial fiber (rayon)",
+     "quote": "100% rayon woven fabric"
+    },
+    {
+     "fact": "Sold as a set with trousers of same fabric (ensemble)",
+     "quote": "sold as a set with matching trousers of the same fabric"
+    },
+    {
+     "fact": "Upper garment is a blouse-type top",
+     "quote": "off-the-shoulder top features an elasticized boat neckline, short sleeves"
+    }
+   ],
+   "hts10": "6204.29.20.40",
+   "missing_facts": [
+    "whether the fabric has two or more colors in the warp and/or filling",
+    "whether the top and trousers are of corresponding or compatible sizes and the same color, as required for an ensemble"
+   ],
+   "question": "Is the rayon fabric yarn-dyed with two or more colors in the warp and/or filling, and are the top and trousers the same color and of corresponding sizes?",
+   "reasoning": "The woven rayon top sold with matching trousers of the same fabric appears to be a women's ensemble of artificial fibers under heading 6204 (Chapter 62 Note 3(b)), so it goes to 6204.29.20. The top falls in the blouses-and-shirts line, and suffix .40 applies unless the fabric has two or more colors in the warp and/or filling, which would make it .30."
+  },
+  "N355880-4": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A woman's pair of trousers"
+    },
+    {
+     "fact": "Fiber is rayon, an artificial fiber, and the fabric is woven",
+     "quote": "100% rayon woven fabric"
+    },
+    {
+     "fact": "Sold with a matching top, which may make the set an ensemble under subheading 6204.29.20",
+     "quote": "sold as a set with a matching off-the-shoulder top of the same fabric"
+    }
+   ],
+   "hts10": "6204.69.28.10",
+   "missing_facts": [
+    "whether the top and trousers meet the ensemble definition (same color, size, style, and sold together for retail), which would point to 6204.29.20 at the rate of each garment",
+    "the 10-digit statistical suffix for women's trousers under 6204.69.28, which is not shown in the lines provided"
+   ],
+   "question": "Are the top and trousers the same color and size, and are they packed and sold together as one retail set, or are they also sold separately?",
+   "reasoning": "These are women's woven trousers, so they fall in heading 6204. Rayon is an artificial fiber, and the text gives no wool content, so the trousers fall in 6204.69.28 (trousers of artificial fibers, other, 28.6%); the .10 women's suffix is not in the lines shown and needs a broker check."
+  },
+  "N356079-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment, knit, cotton predominant by weight",
+     "quote": "58 percent cotton, 38 percent polyester, and 4 percent spandex knit fabric"
+    },
+    {
+     "fact": "Stitch count meets the Note 4 threshold for 6106",
+     "quote": "at least ten or more stitches per linear centimeter measured in both directions"
+    },
+    {
+     "fact": "Loose fit with a straight banded hem, not a tightening waistband",
+     "quote": "loose-fitting garment features short puff sleeves, a crew neckline, cuffed sleeves and a straight banded hem bottom"
+    },
+    {
+     "fact": "Women's",
+     "quote": "A women's short sleeve pullover garment"
+    }
+   ],
+   "hts10": "6106.10.00.10",
+   "missing_facts": [
+    "whether the banded hem tightens the garment at the bottom (Chapter 61 Note 4)",
+    "whether there are any pockets below the waist"
+   ],
+   "question": "Does the banded bottom hem draw in or tighten the garment at the bottom (like a ribbed waistband), or does it hang straight and loose, and are there any pockets below the waist?",
+   "reasoning": "This is a women's knitted pullover top of predominantly cotton with 10 or more stitches per cm in both directions and a loose fit, so it falls in heading 6106 (blouses and shirts) and not 6110 (sweaters and pullovers), provided the banded hem does not tighten the bottom under Chapter 61 Note 4. Cotton predominates at 58 percent, and the garment is women's, giving line 6106.10.00.10."
+  },
+  "N356079-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A women's long sleeve pullover garment"
+    },
+    {
+     "fact": "Cotton predominates by weight in a knit fabric",
+     "quote": "70 percent cotton and 30 percent polyester knit fabric"
+    },
+    {
+     "fact": "Stitch count rules out the sweater statistical lines",
+     "quote": "more than nine stitches per two centimeters"
+    },
+    {
+     "fact": "Pullover features: rib cuffs and hem, reaches below the waist",
+     "quote": "long sleeves with rib knit cuffs and a rib knit hem"
+    }
+   ],
+   "hts10": "6110.20.20.79",
+   "missing_facts": [
+    "whether the garment is knit to shape as described in statistical note 6 to chapter 61",
+    "whether the fabric is brushed or napped on the inside (sweatshirt)"
+   ],
+   "question": "Is this pullover cut and sewn from knit fabric, or knit to shape on the machine? Also, is the fabric brushed or fleeced on the inside like a sweatshirt?",
+   "reasoning": "A knitted long sleeve pullover with rib cuffs and hem that reaches below the waist is a pullover of heading 6110, and cotton (70%) predominates by weight, so it falls in 6110.20. Because the fabric has more than nine stitches per two centimeters it is not a sweater, and with no fleece or sweatshirt features and no knit-to-shape construction stated, it goes to the women's 'Other' line 6110.20.20.79."
+  },
+  "N356079-3": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A women's sleeveless pullover garment"
+    },
+    {
+     "fact": "Knit, man-made fiber content",
+     "quote": "53 percent polyester, 40 percent rayon, and 7 percent spandex knit fabric"
+    },
+    {
+     "fact": "Fine stitch count supports blouse treatment",
+     "quote": "at least ten or more stitches per linear centimeter measured in both directions"
+    },
+    {
+     "fact": "Styling features",
+     "quote": "v-neckline, binding at the armholes"
+    }
+   ],
+   "hts10": "6106.20.20.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a women's knitted pullover top. The fine knit of 10 or more stitches per centimeter in both directions, together with the v-neckline, the bound armholes and the length below the waist, points to a blouse or shirt of heading 6106 rather than a tank top of 6109, since the binding is not the kind of trim typical of tank tops. Polyester and rayon are both man-made fibers, so man-made fibers predominate by weight with no wool, which gives the women's line 6106.20.20.10."
+  },
+  "N356534-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "55% cotton, 41% polyester, and 4% spandex"
+    },
+    {
+     "fact": "Knit fabric with fine stitch count excludes heading 6106",
+     "quote": "at least 10 or more stitches per linear centimeter measured in both directions"
+    },
+    {
+     "fact": "Women's garment",
+     "quote": "A women's blouse"
+    },
+    {
+     "fact": "Styling is not a typical T-shirt neckline",
+     "quote": "boat neckline, short sleeves, and a hemmed bottom"
+    }
+   ],
+   "hts10": "6109.10.00.70",
+   "missing_facts": [],
+   "question": "Is this top marketed and styled as a T-shirt (plain, pullover, no blouse features), or as a dressier blouse-style top with a boat neck?",
+   "reasoning": "Chapter 61 Note 4 excludes from heading 6106 garments of fabric with 10 or more stitches per linear centimeter in each direction, so this knit women's top falls in heading 6109, and cotton predominates by weight (6109.10). The boat neckline, loose fit and 'blouse' description suggest it is a similar garment rather than a T-shirt or tank top, so the women's or girls' 'Other' line .70 fits best."
+  },
+  "N356534-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's dress",
+     "quote": "A women's dress"
+    },
+    {
+     "fact": "Mixed knit and woven construction, neither predominating, so GRI 3(c) applies",
+     "quote": "Neither the knit fabric nor the woven fabric clearly predominates in the garment's character"
+    },
+    {
+     "fact": "Woven portion is all cotton",
+     "quote": "100% cotton woven fabric"
+    },
+    {
+     "fact": "Knit portion is mostly cotton",
+     "quote": "55% cotton, 38% modal, and 7% spandex knit fabric"
+    }
+   ],
+   "hts10": "6204.42.30.50",
+   "missing_facts": [
+    "whether the woven cotton fabric is corduroy",
+    "whether the woven fabric has two or more colors in the warp and/or filling (yarn-dyed)",
+    "overall fiber content by weight of the complete garment"
+   ],
+   "question": "Is the woven cotton fabric corduroy, or is it woven with two or more colors of yarn in the warp and/or filling (for example a yarn-dyed plaid or stripe), and what is the overall fiber content by weight of the finished dress?",
+   "reasoning": "The dress has knit and woven components and neither gives it its essential character, so GRI 3(c) sends it to the heading that comes last in numerical order: 6204 (woven) rather than 6104 (knit). Cotton predominates overall, so it falls under woven cotton dresses, 6204.42.30, and the women's line is 6204.42.30.50, assuming the woven fabric is not corduroy and not yarn-dyed in two or more colors."
+  },
+  "N356615-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper over 90% plastics",
+     "quote": "over 90 percent of the external surface is made of polyurethane"
+    },
+    {
+     "fact": "Outer sole of rubber/plastics",
+     "quote": "outer sole of thermoplastic rubber (TPU)"
+    },
+    {
+     "fact": "No foxing",
+     "quote": "The shoe has no foxing or foxing-like band"
+    },
+    {
+     "fact": "Men's, does not cover ankle",
+     "quote": "A man's closed-toe, closed-heel, slip-on dress shoe which does not cover the ankle"
+    }
+   ],
+   "hts10": "6402.99.31.45",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The shoe has a polyurethane (plastics) upper and a thermoplastic rubber outer sole, so it falls in heading 6402; because it does not cover the ankle and is not sports footwear, it goes to 6402.99. With over 90 percent of the upper in plastics, no foxing and no stated protective purpose, it falls under 6402.99.31, and as an ordinary dress shoe for men the line is 6402.99.31.45 (men's other, not work footwear)."
+  },
+  "N356781-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Girls' garment",
+     "quote": "A girls' upper body garment"
+    },
+    {
+     "fact": "Woven cotton-predominant shell",
+     "quote": "96% cotton and 4% polyester woven fabric"
+    },
+    {
+     "fact": "Covers upper body to below the waist, so a blouse rather than a dress",
+     "quote": "extends from the neck to below the waist"
+    }
+   ],
+   "hts10": "6206.30.30.61",
+   "missing_facts": [
+    "whether the fabric has two or more colors in the warp and/or filling",
+    "whether it is imported as part of a playsuit",
+    "whether it contains compact yarns"
+   ],
+   "question": "Is the shell fabric woven with yarns of two or more colors (yarn-dyed, such as plaid or stripe) or is it solid or printed, and is the blouse imported as part of a playsuit set?",
+   "reasoning": "This is a woven girls' upper-body garment covering the neck to below the waist, so it falls in heading 6206 as a blouse, and its 96% cotton shell puts it in 6206.30. The line is 6206.30.30.61 (girls', other, not imported as part of a playsuit), assuming the fabric is not yarn-dyed in two or more colors and has no compact yarns."
+  },
+  "N357052-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's trousers",
+     "quote": "women's trousers"
+    },
+    {
+     "fact": "Predominantly cotton by fiber content",
+     "quote": "98% cotton and 2% spandex"
+    },
+    {
+     "fact": "Woven construction",
+     "quote": "woven fabric"
+    }
+   ],
+   "hts10": "6204.62.80.18",
+   "missing_facts": [
+    "whether the fabric is blue denim or corduroy",
+    "whether the fabric contains compact cotton yarns",
+    "whether the trousers qualify as recreational performance outerwear (water-resistant treatment, etc.)"
+   ],
+   "question": "Is the woven fabric blue denim, corduroy, or another weave, and is it made with compact-spun cotton yarns or treated for water resistance?",
+   "reasoning": "Women's woven trousers predominantly of cotton fall in heading 6204 (chapter 62, not knitted) under 6204.62 of cotton; with no indication of recreational performance outerwear, down, or hand-loomed status, they go to 6204.62.80. As women's trousers not stated to be corduroy, blue denim or hospital wear, the line is 6204.62.80.18, assuming no compact yarns."
+  },
+  "N357844-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Garment is an apron, an other garment of heading 6211",
+     "quote": "A bib apron"
+    },
+    {
+     "fact": "Fiber content by weight: polyester predominates",
+     "quote": "80% polyester and 20% cotton"
+    },
+    {
+     "fact": "Woven construction (chapter 62)",
+     "quote": "woven fabric"
+    }
+   ],
+   "hts10": "6211.43.10.92",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A woven apron is an 'other garment' of heading 6211. It is predominantly polyester (man-made fiber), and under Chapter 62 Note 9 a garment not identifiable as men's or women's is classified as women's, giving the residual 'Other' line 6211.43.10.92."
+  },
+  "N357844-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Man-made fiber predominates by weight",
+     "quote": "80% polyester and 20% cotton"
+    },
+    {
+     "fact": "Woven, not knitted",
+     "quote": "woven fabric"
+    },
+    {
+     "fact": "Covers the crown of the head",
+     "quote": "soft gathered crown forming a puff silhouette"
+    },
+    {
+     "fact": "Is headgear (a hat)",
+     "quote": "A chef-style hat"
+    }
+   ],
+   "hts10": "6505.00.80.90",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Heading 6505 covers hats made up from textile fabric in the piece; this chef hat is woven fabric that is predominantly man-made fiber (80% polyester), not knitted, and nothing indicates braid. It is not disposable nonwoven, not for babies, and it covers the crown, so it falls under 6505.00.80.90."
+  },
+  "N358104-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper is mostly textile by external surface area",
+     "quote": "textile occupies the majority of the area"
+    },
+    {
+     "fact": "Outer sole is rubber/plastic with athletic traction",
+     "quote": "provides traction for a person to use during athletic pursuits"
+    },
+    {
+     "fact": "Value over $12 per pair",
+     "quote": "The FOB value per pair is $17.45"
+    },
+    {
+     "fact": "Men's footwear",
+     "quote": "man's sneaker"
+    }
+   ],
+   "hts10": "6404.11.90.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The shoe falls in heading 6404 because its outer sole is rubber/plastic and its upper is predominantly textile by external surface area, and it is athletic-type sports footwear under 6404.11 (lug traction sole for athletic pursuits, laces). At an FOB value of $17.45 per pair it is valued over $12/pair, and as a man's shoe that is not ski or snowboard footwear it falls in 6404.11.90.20."
+  },
+  "N358163-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Body is polyester knit fabric",
+     "quote": "100 percent polyester knit fabric"
+    },
+    {
+     "fact": "Adult headgear covering the head",
+     "quote": "fully covers the wearer's head"
+    },
+    {
+     "fact": "Durable, well-made construction, which argues against heading 9505",
+     "quote": "It is made of durable material."
+    },
+    {
+     "fact": "Adult, not for babies",
+     "quote": "An adult headpiece"
+    }
+   ],
+   "hts10": "6505.00.60.90",
+   "missing_facts": [
+    "whether any braid is incorporated"
+   ],
+   "question": "Does the goldfish headpiece incorporate any braid, and is it sold as a durable costume piece rather than a flimsy, non-durable party item?",
+   "reasoning": "This durable, padded, full-head goldfish headpiece is not a flimsy festive article of heading 9505. Following CBP practice on well-made costume headpieces, it is classified in heading 6505 as headgear made up from textile fabric, and the predominant polyester knit body puts it under man-made fiber, knitted, not in part of braid, adult, crown covered: 6505.00.60.90."
+  },
+  "N358469-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A women's sleeveless blouse"
+    },
+    {
+     "fact": "Cotton predominates by weight in knit fabric",
+     "quote": "57 percent cotton, 38 percent modal, and 5 percent spandex knit fabric"
+    },
+    {
+     "fact": "Fine-gauge fabric",
+     "quote": "more than 10 stitches per linear centimeter in both the horizontal and vertical directions"
+    },
+    {
+     "fact": "Rear neckline at or above the nape",
+     "quote": "a rear neckline that does not fall below the nape of the neck"
+    }
+   ],
+   "hts10": "6106.10.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a women's knitted sleeveless top of fine-gauge fabric (more than 10 stitches per centimeter in each direction) with a rear neckline that does not drop below the nape, so it is a blouse in heading 6106 rather than a tank top in 6109. Cotton predominates by weight, so it falls in 6106.10.00, and the women's statistical line is 6106.10.00.10."
+  },
+  "N358469-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A women's upper body garment"
+    },
+    {
+     "fact": "Man-made fiber knit fabric",
+     "quote": "95 percent rayon and 5 percent spandex knit fabric"
+    },
+    {
+     "fact": "Sleeveless with tank-top neckline features",
+     "quote": "a U-shaped front neckline; a rear neckline that falls below the nape of the neck"
+    },
+    {
+     "fact": "Strap width and bottom hem",
+     "quote": "shoulder straps that measure approximately 2.5 inches in width; and a curved, hemmed bottom"
+    }
+   ],
+   "hts10": "6109.90.10.65",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a sleeveless knit women's top with a built-in shelf bra. It meets the CBP tank top criteria for heading 6109: U-shaped front neckline, rear neckline below the nape, straps about 2.5 inches wide, and a hemmed bottom. Rayon is a man-made fiber, so the 95% rayon fabric puts it in 6109.90.10, and the women's tank top line is 6109.90.10.65."
+  },
+  "N358788-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Upper is predominantly rubber/plastics by external surface area",
+     "quote": "The external surface area of the boot's upper is comprised mostly of rubber/plastic"
+    },
+    {
+     "fact": "Leather flocking covers most of the ground-contact area of the sole",
+     "quote": "a thick application of leather flocking covering most of the outer sole that contacts the ground"
+    },
+    {
+     "fact": "The flocking is visible and tactile, so it counts as the outer sole surface",
+     "quote": "The leather material is visible and tactile on the surface and completely obscures the rubber/plastics underneath"
+    },
+    {
+     "fact": "Men's boot, so not infants' footwear",
+     "quote": "A men's above-the-ankle waterproof boot"
+    }
+   ],
+   "hts10": "6405.90.90.60",
+   "missing_facts": [
+    "whether the flocking is leather or composition leather"
+   ],
+   "question": "Is the flocking on the outer sole made of genuine leather fibers or composition leather, and what is its thickness?",
+   "reasoning": "The visible, tactile leather flocking covering most of the ground-contact area makes leather the outer sole material under chapter 64 note 4(b), and with rubber/plastics uppers this excludes 6402, 6403 and 6404, so the boot falls in heading 6405. Because the uppers are neither leather nor textile and the boot is not disposable, it goes to 6405.90.90, and the men's boot is not infants' footwear, so the line is .60."
+  },
+  "N359114-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Material is wool felt, not fur felt",
+     "quote": "100 percent merino wool felt fabric"
+    },
+    {
+     "fact": "Felted directly from loose fibers, suggesting a hat body or hood",
+     "quote": "felting loose wool fibers through heat, moisture and mechanical action"
+    },
+    {
+     "fact": "Seamless finished headgear",
+     "quote": "a seamless head covering"
+    }
+   ],
+   "hts10": "6505.00.08.00",
+   "missing_facts": [
+    "whether the hat was formed as a felt hat body or hood (heading 6501) or cut and made up from felt fabric in the piece"
+   ],
+   "question": "Is the sauna hat felted directly to shape as a single hat body or hood, or is it cut and sewn from flat wool felt sheet?",
+   "reasoning": "A finished wool felt head covering falls in heading 6505, which covers headgear made up from felt. Because the hat is seamless and felted directly from loose fibers, it is most likely made from a felt hat body or hood of heading 6501; merino wool is not fur felt, so the line is 6505.00.08.00 (if instead it was cut and sewn from felt fabric in the piece, it would fall under 6505.00.40.90)."
+  },
+  "N359450-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper is mostly polyurethane (plastics), with the balance leather",
+     "quote": "upper comprised of a majority polyurethane and the balance in leather (less than fifty percent)"
+    },
+    {
+     "fact": "Outer sole is rubber or plastics with a textile flocking that covers most of the ground-contact surface",
+     "quote": "rubber or plastics with a fine coating of textile fibers covering most of the external surface in contact with the ground"
+    },
+    {
+     "fact": "The shoe has no foxing",
+     "quote": "no foxing or foxing-like band"
+    },
+    {
+     "fact": "Slip-on loafer for women",
+     "quote": "A woman's loafer"
+    }
+   ],
+   "hts10": "6402.99.41.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The upper is predominantly plastics and the outer sole is rubber or plastics, so this falls in heading 6402. The textile flocking is disregarded under additional U.S. note 5, and for a slip-on loafer without foxing whose uppers are not over 90% rubber or plastics, the line provided for this case is 6402.99.41.00."
+  },
+  "N359450-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Slip-on shoe for women",
+     "quote": "A woman's casual slip-on shoe"
+    },
+    {
+     "fact": "Cotton (vegetable fiber) upper",
+     "quote": "100 percent cotton eyelet upper"
+    },
+    {
+     "fact": "Rubber/plastics sole with a fine textile fiber coating, treated as flocking and disregarded",
+     "quote": "fine coating of textile fibers covering most of the external surface in contact with the ground"
+    },
+    {
+     "fact": "No foxing, and over 10% rubber/plastics by weight",
+     "quote": "The weight of the rubber/plastics components is more than ten percent of the total weight of the shoe"
+    }
+   ],
+   "hts10": "6404.19.39.60",
+   "missing_facts": [
+    "whether the lace is functional (holds the shoe to the foot) or decorative only",
+    "customs value per pair (needed if the shoe is not slip-on type)"
+   ],
+   "question": "Is the lace threaded through the eyelets decorative only, so the shoe is held on the foot without tightening it, or does the lace actually fasten the shoe?",
+   "reasoning": "Heading 6404 applies because the shoe has a textile (cotton) upper and a rubber/plastics outer sole; the flocked fiber coating on the sole is disregarded under additional U.S. note 5, so the sole counts as rubber/plastics. As a slip-on with no foxing and more than 10% rubber/plastics by weight, it cannot use the vegetable-fiber, textile-sole line 6404.19.36, so it falls in 6404.19.39 (Other), statistical suffix for women."
+  },
+  "N359582-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "men's shorts"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "88 percent cotton and 12 percent nylon"
+    },
+    {
+     "fact": "Woven construction",
+     "quote": "woven fabric"
+    },
+    {
+     "fact": "Shorts above the knee with belt loops, not performance outerwear",
+     "quote": "falls above the knee"
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "whether the fabric contains compact yarns of statistical numbers 5205.42.0021 etc.",
+    "whether the garment meets the recreational performance outerwear definition"
+   ],
+   "question": "Is the cotton fabric made with compact (compact-spun) yarns, and is the garment treated or designed as recreational performance outerwear (e.g., water resistant)?",
+   "reasoning": "These are men's woven shorts that are predominantly cotton by weight (88%), so they fall in heading 6203 and subheading 6203.42 (of cotton). With nothing indicating recreational performance outerwear or a down fill, they go under 'Other', 6203.42.45, at the men's shorts line 6203.42.45.51, assuming the fabric has no compact yarns of the kind described for 6203.42.45.03."
+  },
+  "N359996-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper is predominantly rubber/plastics by surface area",
+     "quote": "TPU rubber/plastic occupies the majority of the external surface area of the upper"
+    },
+    {
+     "fact": "Rubber/plastics outer sole with cleat-like protrusions, making it sports footwear",
+     "quote": "molded rubber/plastics outer sole with multi-directional protrusions"
+    },
+    {
+     "fact": "Has a foxing-like band, which excludes it from 6402.19.05",
+     "quote": "It features a foxing-like band"
+    },
+    {
+     "fact": "Value over $12 per pair and a men's shoe",
+     "quote": "FOB value exceeding $40 per pair"
+    }
+   ],
+   "hts10": "6402.19.90.31",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The upper is predominantly rubber/plastics by external surface area and the outer sole is rubber/plastics, so this is heading 6402; a golf shoe with turf-gripping protrusions is sports footwear under 6402.19. Because it has a foxing-like band, the over-90% rubber/plastics golf-shoe line 6402.19.05 is excluded, and at over $12 per pair the men's shoe falls in 6402.19.90.31."
+  },
+  "N360338-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's knit garment",
+     "quote": "A women's upper body garment constructed from knit fabric"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "96 percent cotton and 4 percent spandex"
+    },
+    {
+     "fact": "Fine stitch count excludes it from sweaters and suggests a non-outerwear article",
+     "quote": "more than nine stitches per two centimeters"
+    },
+    {
+     "fact": "Bottom band does not provide weather tightening",
+     "quote": "rib knit bottom band that does not provide tightening"
+    }
+   ],
+   "hts10": "6110.20.20.79",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Under CBP's practice, a knit garment whose outer fabric exceeds nine stitches per two centimeters and whose rib bottom band does not tighten lacks the weather-protective features of a heading 6102 jacket, so it falls in heading 6110 as a similar article, and cotton predominates by weight. It is not a sweater because of the fine stitch count, and nothing indicates it is knit to shape, so it goes to women's other, 6110.20.20.79."
+  },
+  "N360460-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "women's pants"
+    },
+    {
+     "fact": "Polyester (synthetic) predominates and elastomeric content is 5%",
+     "quote": "95 percent polyester and 5 percent spandex"
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "knit fabric"
+    },
+    {
+     "fact": "Full-length trousers, not shorts or overalls",
+     "quote": "hemmed leg openings"
+    }
+   ],
+   "hts10": "6104.63.20.06",
+   "missing_facts": [
+    "confirmation that the 5 percent spandex is measured by weight of the whole garment"
+   ],
+   "question": "Is the 5 percent spandex content measured by weight of the complete garment, or could the actual elastomeric yarn content fall below 5 percent by weight?",
+   "reasoning": "These are women's knitted trousers of synthetic fibers (polyester predominates), so they fall under heading 6104 and subheading 6104.63; they are not bib and brace overalls and contain no wool, which gives 6104.63.20. The fabric is 5 percent spandex (elastomeric), which meets the 5 percent or more threshold, so the line is 6104.63.20.06."
+  },
+  "N360460-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "women's shorts"
+    },
+    {
+     "fact": "Fiber content, synthetic predominates",
+     "quote": "95 percent polyester and 5 percent spandex"
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "knit fabric"
+    },
+    {
+     "fact": "Garment type is shorts falling above the knee",
+     "quote": "fall above the knee"
+    }
+   ],
+   "hts10": "6104.63.20.30",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "These are knitted women's shorts of predominantly synthetic fiber (95% polyester), so they fall in heading 6104, subheading 6104.63 (trousers and shorts of synthetic fibers, knitted). They are not bib and brace overalls and contain no wool, so they go under 6104.63.20, statistical line .30 for women's shorts."
+  },
+  "N360460-3": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment, knitted, predominantly man-made fiber",
+     "quote": "women's upper body garment constructed from 95 percent polyester and 5 percent spandex knit fabric"
+    },
+    {
+     "fact": "Stitch count meets the Chapter 61 Note 4 threshold that excludes the garment from 6106",
+     "quote": "10 or more stitches per linear centimeter in both the horizontal and vertical directions"
+    },
+    {
+     "fact": "Upper-body garment with a partial button front, similar to a pullover",
+     "quote": "right-over-left partial front opening with five button closures"
+    }
+   ],
+   "hts10": "6110.30.30.59",
+   "missing_facts": [
+    "whether the stitch count is exactly 10 or more than 10 per cm (exactly 10 would leave the garment in 6106)",
+    "whether the garment is knit to shape under statistical note 6"
+   ],
+   "question": "Is the outer-surface stitch count strictly more than 10 stitches per linear centimeter in each direction, and is the garment knit to shape or cut and sewn?",
+   "reasoning": "Under Chapter 61 Note 4, heading 6106 excludes garments whose outer surface has more than 10 stitches per linear centimeter in each direction, and this fabric is described as 10 or more, so the garment falls to heading 6110 as a similar knitted upper-body article of man-made fibers (95% polyester). It is not a sweater, vest or sweatshirt and is not stated to be knit to shape, so the line is women's other, 6110.30.30.59."
+  },
+  "N360460-4": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's tank top",
+     "quote": "A women's tank top"
+    },
+    {
+     "fact": "Man-made fiber predominates by weight",
+     "quote": "95 percent polyester and 5 percent spandex"
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "knit fabric"
+    },
+    {
+     "fact": "Narrow shoulder straps consistent with tank top",
+     "quote": "shoulder straps measuring 1 3/4 inches in width"
+    }
+   ],
+   "hts10": "6109.90.10.65",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted, sleeveless top with narrow straps (about 4.4 cm, under 5 cm), a below-nape rear neckline and a hemmed bottom ending below the waist, so it is a tank top of heading 6109. It is predominantly polyester (man-made fiber) and is a women's tank top, so it falls on line 6109.90.10.65."
+  },
+  "N360460-5": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A women's upper body garment"
+    },
+    {
+     "fact": "Man-made fiber knit",
+     "quote": "95 percent polyester and 5 percent spandex knit fabric"
+    },
+    {
+     "fact": "Narrow shoulder straps",
+     "quote": "5/8-inch wide shoulder straps"
+    },
+    {
+     "fact": "Limited coverage",
+     "quote": "limited upper body coverage"
+    }
+   ],
+   "hts10": "6109.90.10.65",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A loose-fitting knit women's top with 5/8-inch shoulder straps and limited upper body coverage is a tank top or similar garment of heading 6109 rather than a blouse of 6106, which customs practice treats as needing more coverage or blouse-type features. It is of man-made fibers (95% polyester), so it falls in 6109.90.10, and as a women's tank top the statistical line is 6109.90.10.65."
+  },
+  "N360629-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper is predominantly textile",
+     "quote": "external surface area consisting mostly of textile knit/mesh"
+    },
+    {
+     "fact": "Outer sole is rubber/plastic",
+     "quote": "The rubber/plastic outsole"
+    },
+    {
+     "fact": "Has provision for cleats, which makes it sports footwear",
+     "quote": "provisions for SPD cleat attachment"
+    },
+    {
+     "fact": "Women's, valued over $12 per pair",
+     "quote": "The F.O.B. value is over $12 per pair."
+    }
+   ],
+   "hts10": "6404.11.90.50",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Heading 6404 applies because the upper is predominantly textile and the outer sole is rubber/plastic. Cycling shoes with SPD cleat provisions are sports footwear under subheading note 1 (designed for a sporting activity, with provision for attaching cleats), and at over $12/pair for women this falls in 6404.11.90.50."
+  },
+  "N360755-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a blanket for warmth",
+     "quote": "designed to provide warmth"
+    },
+    {
+     "fact": "Fiber is entirely polyester (synthetic)",
+     "quote": "100 percent polyester"
+    },
+    {
+     "fact": "Fabric construction is woven",
+     "quote": "woven fabric"
+    },
+    {
+     "fact": "Product is a throw blanket",
+     "quote": "A throw blanket"
+    }
+   ],
+   "hts10": "6301.40.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a throw blanket of polyester, a synthetic fiber, so it falls in heading 6301 as a non-electric blanket and in subheading 6301.40.00 as a blanket of synthetic fibers. Because the fabric is woven, the statistical suffix is 6301.40.00.10."
+  },
+  "N360755-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a blanket",
+     "quote": "A throw blanket"
+    },
+    {
+     "fact": "Fiber is synthetic (polyester)",
+     "quote": "100 percent polyester"
+    },
+    {
+     "fact": "Construction is knitted, not woven",
+     "quote": "plush pile knitted construction"
+    },
+    {
+     "fact": "Not electric; purpose is warmth",
+     "quote": "designed to provide warmth"
+    }
+   ],
+   "hts10": "6301.40.00.20",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a blanket of synthetic fibers (100% polyester), so it falls in heading 6301 and subheading 6301.40.00, blankets of synthetic fibers. Because the fabric is knitted and not woven, it takes the statistical suffix 20 for other."
+  },
+  "N361038-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Girls' garment",
+     "quote": "A girls' rash guard"
+    },
+    {
+     "fact": "Man-made fiber content, polyester predominates",
+     "quote": "82 percent polyester and 18 percent elastane"
+    },
+    {
+     "fact": "Knitted construction",
+     "quote": "tricot knit fabric"
+    },
+    {
+     "fact": "Pullover styling suited to activities beyond swimming",
+     "quote": "its styling also suits a variety of activities unrelated to swimming"
+    }
+   ],
+   "hts10": "6110.30.30.59",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Following CBP rulings on rash guards with this styling (close fit, long hemmed sleeves, crew neck, suitable for uses beyond swimming), the garment is a knitted pullover-type upper-body garment of heading 6110 rather than swimwear (6112) or 'other garments' (6114). Of man-made fibers (polyester predominates), with no wool, silk or leather and not a sweater, vest or sweatshirt, it falls in 6110.30.30, and as a girls' garment not described as knit to shape it goes to 6110.30.30.59."
+  },
+  "N361038-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Garment is for men and is a sweatshirt",
+     "quote": "A men's sweatshirt"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "70 percent cotton and 30 percent polyester"
+    },
+    {
+     "fact": "Knit fabric with napped inner surface",
+     "quote": "knit fabric that is napped on its inner surface"
+    },
+    {
+     "fact": "Tightening bottom band",
+     "quote": "snug-fitting, rib knit bottom band that provides tightening to the bottom of the garment"
+    }
+   ],
+   "hts10": "6110.20.20.41",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted pullover-type garment of heading 6110, classified in 6110.20 because cotton (70%) predominates by weight, and in 6110.20.20 because it contains no flax. As a men's sweatshirt (knit fabric napped on the inner surface, rib-knit bottom band tightening the garment), it falls under statistical line 6110.20.20.41."
+  },
+  "N361038-3": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "82 percent cotton and 18 percent polyester"
+    },
+    {
+     "fact": "Napped inner surface, typical of a sweatshirt",
+     "quote": "napped on its inner surface"
+    },
+    {
+     "fact": "Stitch count is too fine for the sweater lines",
+     "quote": "more than nine stitches per two centimeters"
+    },
+    {
+     "fact": "Men's pullover with a bottom band that does not tighten",
+     "quote": "A men's cut and sewn pullover garment"
+    }
+   ],
+   "hts10": "6110.20.20.41",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted pullover of heading 6110. Stitch-count fabric and rib knit trim show it is knitted, cotton predominates by weight, and the hood, napped inner surface and non-tightening bottom band keep it out of jacket heading 6101. More than nine stitches per two centimeters rules out the sweater line, and the napped hooded pullover for men is a men's sweatshirt at 6110.20.20.41."
+  },
+  "N361038-4": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "A men's cut and sewn pullover garment"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "83 percent cotton and 17 percent polyester"
+    },
+    {
+     "fact": "Knitted fabric napped on the inside, consistent with a sweatshirt",
+     "quote": "knitted fabric that is napped on its inner surface"
+    },
+    {
+     "fact": "Has a hood and rib knit cuffs",
+     "quote": "It features a self-fabric hood; long sleeves with rib knit cuffs"
+    }
+   ],
+   "hts10": "6110.20.20.41",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted pullover with a hood, napped on the inside and made of mostly cotton, so it falls under heading 6110 as a cotton knit sweatshirt-type article (6110.20.20, since no flax content is stated). It is a men's sweatshirt, so the line is 6110.20.20.41."
+  },
+  "N361038-5": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Base fabric is woven and cotton predominates",
+     "quote": "59 percent cotton, 27 percent polyester, 11 percent viscose, and 3 percent elastane woven fabric"
+    },
+    {
+     "fact": "Outer surface covered with man-made flock, making it a heading 5907 fabric",
+     "quote": "covered on the outer surface with 100 percent viscose flock"
+    },
+    {
+     "fact": "Men's jacket of the heading 6201 type",
+     "quote": "A men's jacket"
+    },
+    {
+     "fact": "Full-length zip front, jacket-style garment",
+     "quote": "full front opening secured by a zippered closure"
+    }
+   ],
+   "hts10": "6210.20.90.30",
+   "missing_facts": [
+    "fiber content by weight of the complete garment including the viscose flock",
+    "10-digit statistical suffix under 6210.20.90 (not shown in the lines provided)"
+   ],
+   "question": "What is the fiber content by weight of the finished jacket fabric including the viscose flock, i.e. does cotton or man-made fiber (polyester plus viscose plus flock) predominate?",
+   "reasoning": "A woven fabric covered on its outer surface with viscose flock is a covered fabric of heading 5907, so a jacket of the heading 6201 type made from it falls in heading 6210, subheading 6210.20. Cotton appears to predominate, which points to 6210.20.90 (other than man-made fibers), but the statistical suffix shown is not in the lines given and must be verified, and the flock weight could tip the garment to man-made fibers (6210.20.50)."
+  },
+  "N361081-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Upper is textile material",
+     "quote": "The textile is processed to have a suede-like look and feel"
+    },
+    {
+     "fact": "Outer sole is rubber/plastics; the textile on it is non-durable",
+     "quote": "The rubber/plastic outer sole has non-durable textile fibers on the outer sole facing the ground"
+    },
+    {
+     "fact": "Athletic style, for a child",
+     "quote": "A child's shoe. It has an athletic style upper"
+    },
+    {
+     "fact": "Value band",
+     "quote": "It is valued between $6.50 and $12 per pair"
+    }
+   ],
+   "hts10": "6404.11.89.90",
+   "missing_facts": [
+    "confirmation that textile (not polyurethane) makes up the majority of the upper's external surface area",
+    "exact customs value per pair (to confirm it is over $6.50 and not over $12)"
+   ],
+   "question": "Can you confirm that textile, not polyurethane, makes up most of the upper's external surface area, and give the exact customs value per pair?",
+   "reasoning": "This falls under heading 6404 as footwear with a rubber/plastics outer sole and a textile upper with a suede-like finish; the non-durable textile fibers on the sole are disregarded under additional U.S. note 5, and the athletic-style closed shoe goes in 6404.11 as tennis/gym shoes and the like. For a child's shoe valued over $6.50 but not over $12 per pair with no textile outer sole, the line is 6404.11.89 'Other', statistical suffix 90 (other, not men's or women's)."
+  },
+  "N361358-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper and outer sole are rubber/plastics",
+     "quote": "The external surface area of the upper is composed of rubber/plastics"
+    },
+    {
+     "fact": "Sports footwear with cleats",
+     "quote": "outer sole with molded cleats that protrude over 1/4 inch"
+    },
+    {
+     "fact": "Foxing-like band from the overlapping midsole",
+     "quote": "The midsole overlaps the upper by more than 1/4 inch for the majority of the perimeter"
+    },
+    {
+     "fact": "Value over $12 per pair and a men's shoe",
+     "quote": "The F.O.B. value is over $20 per pair"
+    }
+   ],
+   "hts10": "6402.19.90.31",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Heading 6402 applies because the outer sole and upper are rubber/plastics, and a cleated baseball shoe is sports footwear under subheading 6402.19. The midsole overlapping the upper by more than 1/4 inch is a foxing-like band, which excludes the 90%-rubber lines, so the value over $12/pair and the men's shoe give 6402.19.90.31."
+  },
+  "N361396-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Outer sole surface contacting the ground is predominantly textile",
+     "quote": "embedded textile threads that are visible throughout most of the external surface in contact with the ground"
+    },
+    {
+     "fact": "Upper is polyester textile, not vegetable fiber",
+     "quote": "sherpa-like polyester textile upper"
+    },
+    {
+     "fact": "Product is a house slipper",
+     "quote": "unisex house slipper"
+    }
+   ],
+   "hts10": "6405.20.90.15",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The outer sole surface in contact with the ground is mostly textile (embedded threads visible over most of it), so it is not a rubber/plastics outer sole for heading 6404; with a textile upper it falls under heading 6405 as other footwear with uppers of textile materials. The polyester upper is neither vegetable fiber nor wool felt, so it goes to 6405.20.90, statistical line 15 for house slippers."
+  },
+  "N361618-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A woman's skort"
+    },
+    {
+     "fact": "Cotton, woven",
+     "quote": "100% cotton woven fabric"
+    },
+    {
+     "fact": "Skirt attached over shorts",
+     "quote": "skirt permanently attached to an under short"
+    },
+    {
+     "fact": "Skirt portion covers the back",
+     "quote": "rear patch pockets"
+    }
+   ],
+   "hts10": "6204.52.2070",
+   "missing_facts": [
+    "whether the fabric is corduroy or blue denim",
+    "whether the skirt panel fully covers the under short front and back"
+   ],
+   "question": "Does the skirt panel fully cover the under short at both front and back, and is the cotton fabric corduroy, blue denim, or another weave?",
+   "reasoning": "This is a women's woven cotton garment of heading 6204. Because the skirt portion appears to cover the shorts front and back (it has front pockets and rear patch pockets), CBP practice treats it as a skirt or divided skirt of cotton, so it falls under the women's 'other' line, 6204.52.20.70, assuming the fabric is not corduroy or blue denim."
+  },
+  "N361742-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's blouse",
+     "quote": "A women's blouse"
+    },
+    {
+     "fact": "Front panel and sleeve fronts are woven man-made fiber fabric",
+     "quote": "The front of the sleeves and the full front panel are constructed from 85% modal and 15% nylon woven fabric"
+    },
+    {
+     "fact": "Back and collar are knit cotton-blend fabric",
+     "quote": "57% cotton, 38% modal, and 5% spandex knit fabric"
+    },
+    {
+     "fact": "Pullover blouse styling",
+     "quote": "pullover style blouse"
+    }
+   ],
+   "hts10": "6206.40.30.35",
+   "missing_facts": [
+    "whether the woven fabric has two or more colors in the warp and/or filling",
+    "relative weight, surface area and value of the knit versus woven components (confirms essential character)"
+   ],
+   "question": "Is the woven front fabric yarn-dyed with two or more colors in the warp and/or filling, and what are the relative weights and surface areas of the woven and knit components?",
+   "reasoning": "The blouse combines knit and woven parts, so it is classified under GRI 3(b) by essential character; following CBP practice for such tops, the woven front panel and sleeve fronts (85% modal, 15% nylon) give it its character, placing it in heading 6206 as women's blouses of man-made fibers. That points to 6206.40.30.35 (women's, other, not hospital use), assuming the woven fabric does not have two or more colors in the warp and/or filling."
+  },
+  "N361819-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "A men's jacket"
+    },
+    {
+     "fact": "Knit body fabric of man-made fiber",
+     "quote": "100% polyester knit fleece fabric"
+    },
+    {
+     "fact": "Jacket with hood and full front zipper, anorak-type",
+     "quote": "It features a hood"
+    },
+    {
+     "fact": "Woven overlay is limited to certain areas and is also polyester-dominant",
+     "quote": "woven fabric consisting of 93% polyester and 7% spandex"
+    }
+   ],
+   "hts10": "6101.30.20.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A hooded, full-zip men's jacket of knit polyester fleece is an anorak-type article of heading 6101; the knit fleece imparts essential character over the woven overlay panels (GRI 3(b)). It is of man-made fibers with no leather or wool stated, so it falls under 6101.30.20, men's statistical suffix .10."
+  },
+  "N361819-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A women's jacket"
+    },
+    {
+     "fact": "Main body is knit polyester fleece",
+     "quote": "100% polyester knit fleece fabric"
+    },
+    {
+     "fact": "Woven fabric only on the yoke overlay panels",
+     "quote": "overlay panels made from a woven fabric composed of 93% polyester and 7% spandex"
+    },
+    {
+     "fact": "Jacket with full zipper and hood",
+     "quote": "full front zipper that extends to the top of the collar"
+    }
+   ],
+   "hts10": "6102.30.20.10",
+   "missing_facts": [
+    "confirmation that the knit fleece predominates by weight and surface area over the woven overlay panels"
+   ],
+   "question": "Can you confirm that the woven overlay panels on the front and back yoke are a minor part of the jacket by weight and surface area compared with the knit fleece body?",
+   "reasoning": "The jacket is primarily 100% polyester knit fleece, with only woven overlay panels at the yoke, so the knit fabric gives the essential character (GRI 3(b)) and it falls in heading 6102 as a women's knitted jacket of man-made fibers. With no leather or wool content stated, it goes to 6102.30.20, women's line .10."
+  },
+  "N361820-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Women's shoe that does not cover the ankle",
+     "quote": "A woman's casual flat shoe that does not cover the ankle"
+    },
+    {
+     "fact": "Upper is over 90% rubber or plastics",
+     "quote": "more than ninety percent rubber or plastics"
+    },
+    {
+     "fact": "Outer sole is rubber/plastics",
+     "quote": "The outer sole is one hundred percent rubber/plastics"
+    },
+    {
+     "fact": "No foxing",
+     "quote": "does not have a foxing or foxing-like band"
+    }
+   ],
+   "hts10": "6402.99.31.65",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The shoe has outer soles and uppers of rubber or plastics, so it falls in heading 6402. It does not cover the ankle (the lace wrapped around the leg is an accessory, not upper coverage) and is not sports footwear, so it goes to 6402.99; the upper is over 90% rubber/plastics with no foxing, it is not on a wood or cork base and not a one-piece molded sandal, and it is a women's non-work shoe, giving 6402.99.31.65."
+  },
+  "N361892-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Upper is mostly rubber/plastics overlays",
+     "quote": "makes up the majority of the external surface area of the upper"
+    },
+    {
+     "fact": "Outer sole is rubber/plastics",
+     "quote": "The rubber/plastic traction outer sole"
+    },
+    {
+     "fact": "Does not cover the ankle",
+     "quote": "A below-the-ankle, unisex, athletic shoe"
+    },
+    {
+     "fact": "Value over $12 per pair",
+     "quote": "valued at more than $12 per pair"
+    }
+   ],
+   "hts10": "6402.99.90.05",
+   "missing_facts": [
+    "whether the shoe incorporates a protective metal toe-cap",
+    "whether rubber/plastics exceed 90 percent of the upper's external surface area"
+   ],
+   "question": "Does the shoe have a protective metal toe-cap, and roughly what percentage of the upper's external surface area is rubber/plastic versus textile?",
+   "reasoning": "The upper's external surface area is predominantly rubber/plastics (the overlays and dots, with accessories and reinforcements counted under note 4(a)), and the outer sole is rubber/plastics, so the shoe falls in heading 6402. It is below the ankle, has no metal toe-cap, its upper is not over 90% rubber/plastics, and it is laced and zipped rather than slip-on, so it is 6402.99.90 (over $12/pair), statistical suffix .05 for athletic/training-type shoes."
+  },
+  "N361892-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Upper is predominantly rubber/plastics; the textile openings are negligible",
+     "quote": "exposed textile areas between the crossed rubber/plastic lines are smaller than a collar button"
+    },
+    {
+     "fact": "The sole overlaps the upper like a foxing band",
+     "quote": "covers the upper material by 1/4 inch for the majority of the perimeter"
+    },
+    {
+     "fact": "Below the ankle, athletic, lace-up",
+     "quote": "below-the-ankle athletic shoe with a lace-up closure"
+    },
+    {
+     "fact": "Value over $12 per pair",
+     "quote": "valued at more than $12 per pair"
+    }
+   ],
+   "hts10": "6402.99.90.05",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The upper is treated as rubber/plastics because the 3D-printed overlays make up most of its surface and the exposed textile areas are smaller than a collar button; with a rubber/plastics outer sole, that puts the shoe in heading 6402. A below-the-ankle athletic shoe goes to 6402.99. The 1/4-inch sole overlap acts as a foxing-like band, which rules out the over-90%-rubber/plastics lines, so a lace-up shoe valued over $12/pair falls to 6402.99.90.05 (tennis, gym and training shoes and the like)."
+  },
+  "N362034-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "A men's shirt"
+    },
+    {
+     "fact": "Fiber content is all man-made fibers",
+     "quote": "85 percent polyester and 15 percent elastane"
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "French terry knit fabric"
+    },
+    {
+     "fact": "Shirt features: collar and buttoned partial front opening",
+     "quote": "spread collar; a left-over-right, partial front opening with three button closures"
+    }
+   ],
+   "hts10": "6105.20.20.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a men's knitted shirt with a collar, a partial front opening and button closures, so it falls in heading 6105. Polyester and elastane are both man-made fibers totaling 100%, and no wool is present, so it classifies under 6105.20.20 at statistical suffix .10 (Men's)."
+  },
+  "N362034-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content, predominantly synthetic",
+     "quote": "85 percent polyester and 15 percent elastane"
+    },
+    {
+     "fact": "Knitted fabric",
+     "quote": "French terry knit fabric"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "A men's pullover garment"
+    },
+    {
+     "fact": "T-shirt features",
+     "quote": "crew neckline; short, hemmed sleeves"
+    }
+   ],
+   "hts10": "6109.90.10.07",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a men's knit short-sleeve crew-neck pullover with a hemmed bottom, which is a T-shirt-type garment of heading 6109 rather than a sweatshirt of 6110, and its fabric is predominantly polyester, a man-made fiber. That puts it in 6109.90.10, statistical line .07 for men's T-shirts."
+  },
+  "N362359-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Material is cotton cheesecloth, not terry or pile",
+     "quote": "two layers of 100 percent cotton cheesecloth fabric"
+    },
+    {
+     "fact": "Already cut to final size and sewn, so it has the essential character of the finished article",
+     "quote": "cut into 6 x 6-inch squares, and sewn together with an overlock stitch"
+    },
+    {
+     "fact": "Use is personal facial washing (toilet linen)",
+     "quote": "sold as a facial exfoliating cloth"
+    }
+   ],
+   "hts10": "6302.91.00.60",
+   "missing_facts": [
+    "confirmation that the article is used as a face or wash cloth (toilet linen) rather than as an applicator or cleaning cloth"
+   ],
+   "question": "Is the finished cloth used wet to wash and exfoliate the face, like a washcloth, or for some other purpose?",
+   "reasoning": "Under GRI 2(a), the imported squares are cut to size and sewn together, so they already have the essential character of the finished cotton facial cloth; a cloth used to wash the face is toilet linen of heading 6302 rather than a cleaning cloth or other made-up article of heading 6307. Because it is of cotton cheesecloth, not terry, pile or a towel, it falls in 6302.91.00 at statistical suffix .60 \"Other\"."
+  },
+  "N362503-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment of synthetic knit fabric",
+     "quote": "women's upper body garment constructed from 100 percent polyester knit fabric"
+    },
+    {
+     "fact": "Four lengthwise panels, a suit-type jacket feature",
+     "quote": "four panels sewn together lengthwise"
+    },
+    {
+     "fact": "Tailored back construction",
+     "quote": "a center back seam flanked by two two-inch-long vertical tack stitches"
+    },
+    {
+     "fact": "Lined body and sleeves",
+     "quote": "The body and sleeves are lined with 100 percent polyester woven fabric"
+    }
+   ],
+   "hts10": "6104.33.20.00",
+   "missing_facts": [
+    "whether the garment is designed as tailored suit-type wear or as outerwear for protection against the elements (6102)"
+   ],
+   "question": "Is this jacket marketed and designed as a tailored suit-type jacket or blazer, or as an outerwear coat meant to protect against the weather?",
+   "reasoning": "This is a women's knitted, lined jacket with four lengthwise panels, a center back seam and a tailored collar and front, which meets the suit-type jacket criteria of heading 6104 rather than the outerwear of heading 6102. Because the shell is 100 percent polyester (synthetic) with no wool, it falls under 6104.33.20.00."
+  },
+  "N362517-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content, man-made fiber predominates",
+     "quote": "90 percent modal and 10 percent elastane"
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "finely knit fabric"
+    },
+    {
+     "fact": "Women's garment",
+     "quote": "A women's upper body garment"
+    },
+    {
+     "fact": "Tank-top styling with straps, not sleepwear",
+     "quote": "its styling suits lounging at home and wear outside the home"
+    }
+   ],
+   "hts10": "6109.90.10.65",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a sleeveless knit top with a built-in shelf bra and thin adjustable straps, a tank top of heading 6109 (styled for lounging and outerwear, not sleepwear); modal is an artificial (man-made) fiber that predominates by weight, so it falls in 6109.90.10. The line is women's tank tops, 6109.90.10.65."
+  },
+  "N362517-2": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Women's garment",
+     "quote": "A pair of women's shorts"
+    },
+    {
+     "fact": "Fiber content predominantly modal, an artificial fiber",
+     "quote": "90 percent modal and 10 percent elastane"
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "finely knit fabric"
+    },
+    {
+     "fact": "Outerwear shorts style",
+     "quote": "falls above the knee"
+    }
+   ],
+   "hts10": "6104.69.20.30",
+   "missing_facts": [
+    "Confirmation of the 10-digit statistical suffix under 6104.69.20, which is not shown in the supplied lines"
+   ],
+   "question": "",
+   "reasoning": "These are women's knitted shorts, so they fall in heading 6104, and modal is an artificial fiber that predominates by weight, which places them in 6104.69.20 (artificial-fiber trousers, breeches and shorts). The 10-digit suffixes for 6104.69.20 are not shown in the schedule lines provided; women's shorts are believed to be statistical suffix .30, which a broker should confirm."
+  },
+  "N362589-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Composite knit and woven garment",
+     "quote": "constructed from both knit and woven components"
+    },
+    {
+     "fact": "Woven component is man-made fiber",
+     "quote": "100% polyamide woven fabric"
+    },
+    {
+     "fact": "No component predominates by surface area",
+     "quote": "Neither the knit fabric nor the woven fabric exceeds 60% of the garment's visible surface area"
+    },
+    {
+     "fact": "Men's jacket with hood and full zipper",
+     "quote": "A men's jacket"
+    }
+   ],
+   "hts10": "6201.40.75.11",
+   "missing_facts": [
+    "whether the garment meets the recreational performance outerwear criteria (e.g., taped seams, water-resistant treatment)",
+    "whether the woven fabric is water resistant under the HTS test"
+   ],
+   "question": "Is the woven polyamide fabric water resistant (coated or laminated so it meets the HTS water-resistance test), and does the jacket have recreational performance outerwear features such as taped or sealed seams?",
+   "reasoning": "Neither the knit nor the woven component gives the jacket its essential character, since neither exceeds 60% of the visible surface, so GRI 3(c) puts it in the last heading in numerical order: 6201, woven anorak-type jackets, with the woven fabric of man-made fibers (polyamide) under 6201.40. Among the anorak/jacket lines, I chose the men's \"other\" line 6201.40.75.11 because the text states neither recreational performance outerwear features nor water resistance."
+  },
+  "N362902-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Product is a wallet",
+     "quote": "Novelty wallets"
+    },
+    {
+     "fact": "Outer surface is man-made textile",
+     "quote": "outer surface of man-made textile material"
+    },
+    {
+     "fact": "Small, pocket-sized dimensions",
+     "quote": "7.0 inches deep x 3.75 inches wide x 1.0 inch thick"
+    },
+    {
+     "fact": "Holds cards and cash",
+     "quote": "identification cards, bank cards, business cards, cash"
+    }
+   ],
+   "hts10": "4202.32.9300",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Wallets are named in heading 4202, and a pocket-sized card and cash wallet is an article of a kind normally carried in the pocket or handbag, so it falls in 4202.32 as having an outer surface of textile materials. Because the outer surface is man-made textile, the line is 4202.32.93.00."
+  },
+  "N363378-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Product is a kitchen towel (kitchen linen)",
+     "quote": "A kitchen towel"
+    },
+    {
+     "fact": "All fibers are man-made",
+     "quote": "84 percent recycled polyester and 16 percent polyamide"
+    },
+    {
+     "fact": "Flat woven, not pile or tufted",
+     "quote": "flat woven fabric"
+    }
+   ],
+   "hts10": "6302.93.20.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A woven kitchen towel is kitchen linen of heading 6302, and since it is 100 percent man-made fiber (recycled polyester and polyamide) it falls under subheading 6302.93. The flat woven fabric is not pile or tufted, so the line is 6302.93.20.00."
+  },
+  "N363378-2": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Article is a dishcloth",
+     "quote": "three identical dishcloths"
+    },
+    {
+     "fact": "Fiber content is man-made, not cotton",
+     "quote": "84 percent recycled polyester and 16 percent polyamide"
+    },
+    {
+     "fact": "Flat woven fabric, not terry",
+     "quote": "flat woven fabric"
+    },
+    {
+     "fact": "Made up with finished edges",
+     "quote": "finished with serged edges"
+    }
+   ],
+   "hts10": "6307.10.20.28",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Dishcloths are named in heading 6307 (6307.10, floorcloths, dishcloths and similar cleaning cloths); CBP rulings treat flat woven, non-terry dishcloths as cleaning cloths of 6307 rather than kitchen linen of 6302. Being of man-made fibers, not cotton, they fall in 6307.10.20 under the dish cloths line \"Other\", 6307.10.20.28."
+  },
+  "N363378-3": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Outer surface is man-made fiber woven fabric",
+     "quote": "84 percent recycled polyester and 16 percent polyamide flat woven printed fabric"
+    },
+    {
+     "fact": "Fabric is laminated to foam",
+     "quote": "laminated to each side of a layer of polyurethane foam"
+    },
+    {
+     "fact": "Made up with finished edges and rounded shape",
+     "quote": "is finished with serged edges"
+    },
+    {
+     "fact": "Use is drying dishes and protecting countertops",
+     "quote": "used for air drying dishes and stemware"
+    }
+   ],
+   "hts10": "6307.90.98.91",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A dish-drying and countertop-protecting mat of textile fabric laminated to polyurethane foam, cut to shape with rounded, serged edges, is a made-up textile article (Section XI note 7). It is not a cleaning cloth or a towel, so it falls in heading 6307 under the residual line 6307.90.98.91."
+  },
+  "N363384-1": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Outer shell is cellular plastic",
+     "quote": "composed of cellular polyurethane plastic material"
+    },
+    {
+     "fact": "Textile backing serves only to reinforce the plastic",
+     "quote": "present merely for reinforcement purposes"
+    },
+    {
+     "fact": "Article is a jacket, not gloves, an apron or PVC rainwear",
+     "quote": "A men's faux leather jacket"
+    }
+   ],
+   "hts10": "3926.20.90.50",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "The outer shell is cellular polyurethane plastic, and the polyester fabric backing serves only as reinforcement, so the material is a plastic rather than a textile under the Chapter 59 and Chapter 39 notes; a garment of that material falls under heading 3926 as apparel of plastics. It is not gloves, not an apron and not PVC rainwear, so it falls under 3926.20.90 (Other), statistical line 3926.20.90.50."
+  },
+  "N363548-1": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Upper and outer sole are rubber/plastics",
+     "quote": "Both the upper and the outer sole are composed of molded rubber/plastics"
+    },
+    {
+     "fact": "Leather is not on the ground-contact surface",
+     "quote": "it is largely not present on the raised tread ribs that contact the ground"
+    },
+    {
+     "fact": "Has a foxing-like band and does not cover the ankle",
+     "quote": "secured with a foxing-like band"
+    },
+    {
+     "fact": "Women's footwear",
+     "quote": "A women's closed-toe, open-heel, slip-on"
+    }
+   ],
+   "hts10": "6402.99.90.65",
+   "missing_facts": [
+    "customs value per pair",
+    "material of the foxing-like band and whether it overlaps the upper"
+   ],
+   "question": "What is the customs (transaction) value per pair, and is the foxing-like band wholly of rubber/plastics and overlapping the upper?",
+   "reasoning": "Heading 6402 applies because the upper and the outer sole are rubber/plastics; the ground-contacting tread ribs are rubber/plastics, not leather, and the shoe does not cover the ankle, so it falls in 6402.99. Because it has a foxing-like band, it is excluded from the over-90%-rubber/plastics lines and from the open-heel/slip-on lines, so it falls to the value-based women's lines, shown here at the over-$12/pair line."
+  }
+ },
+ "usage": {
+  "cache_creation_input_tokens": 2706,
+  "cache_read_input_tokens": 110946,
+  "input_tokens": 223333,
+  "output_tokens": 55104
+ }
+}

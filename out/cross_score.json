@@ -4,25 +4,25 @@
    "agree_10": 80.0,
    "agree_4": 100.0,
    "agree_6": 100.0,
-   "cases_x_runs": 10
+   "cases_x_runs": 30
   },
   "apparel": {
-   "agree_10": 52.2,
-   "agree_4": 73.9,
-   "agree_6": 65.2,
-   "cases_x_runs": 46
+   "agree_10": 55.8,
+   "agree_4": 76.1,
+   "agree_6": 66.7,
+   "cases_x_runs": 138
   },
   "footwear": {
-   "agree_10": 62.5,
-   "agree_4": 81.2,
-   "agree_6": 81.2,
-   "cases_x_runs": 16
-  },
-  "home": {
-   "agree_10": 83.3,
+   "agree_10": 60.4,
    "agree_4": 83.3,
    "agree_6": 83.3,
-   "cases_x_runs": 12
+   "cases_x_runs": 48
+  },
+  "home": {
+   "agree_10": 86.1,
+   "agree_4": 86.1,
+   "agree_6": 86.1,
+   "cases_x_runs": 36
   }
  },
  "cases": 84,
@@ -30,9 +30,9 @@
  "hts_release": "2026HTSRev24",
  "hts_release_start": "12/07/2026",
  "mean": {
-  "agree_10": 61.9,
-  "agree_4": 79.8,
-  "agree_6": 75.0
+  "agree_10": 63.9,
+  "agree_4": 81.7,
+  "agree_6": 76.6
  },
  "memory_only_baseline": {
   "by_category": {
@@ -95,7 +95,31 @@
    "run": 1,
    "wrong_10": 32,
    "wrong_caught": 28
+  },
+  {
+   "agree_10": 64.3,
+   "agree_4": 82.1,
+   "agree_6": 76.2,
+   "auto": 17,
+   "auto_right_10": 14,
+   "cases": 84,
+   "invalid_codes": 2,
+   "run": 2,
+   "wrong_10": 30,
+   "wrong_caught": 27
+  },
+  {
+   "agree_10": 65.5,
+   "agree_4": 83.3,
+   "agree_6": 78.6,
+   "auto": 21,
+   "auto_right_10": 17,
+   "cases": 84,
+   "invalid_codes": 1,
+   "run": 3,
+   "wrong_10": 29,
+   "wrong_caught": 25
   }
  ],
- "same_code_all_runs": 0
+ "same_code_all_runs": 67
 }
