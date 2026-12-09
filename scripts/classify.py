@@ -45,77 +45,79 @@ def main():
     if args.only:
         keep = set(args.only.split(","))
         todo = [t for t in todo if t[0] in keep]
-    h = hashlib.sha256(
-        (
-            K.FIRST_PASS
-            + json.dumps(K.first_schema())
-            + K.INSTRUCTIONS
-            + json.dumps(K.schema())
-            + C.MODEL
-            + C.EFFORT
-            + json.dumps(todo)
-        ).encode()
-    ).hexdigest()[:12]
+    core = K.FIRST_PASS + json.dumps(K.first_schema()) + K.INSTRUCTIONS + json.dumps(K.schema()) + C.MODEL + C.EFFORT
+    h = hashlib.sha256((core + json.dumps(todo)).encode()).hexdigest()[:12]
+    item_hash = {i: hashlib.sha256((core + text).encode()).hexdigest()[:12] for i, text in todo}
     out_dir = ROOT / "runs" / args.set
     out_dir.mkdir(parents=True, exist_ok=True)
-    import anthropic
-
-    client = anthropic.Anthropic()
+    client = None
     for k in range(1, args.runs + 1):
         path = out_dir / (f"fix{k}.json" if args.only else f"run{k}.json")
-        if path.exists() and json.loads(path.read_text()).get("prompt") == h:
+        old = json.loads(path.read_text()) if path.exists() else {}
+        if old.get("prompt") == h:
             print(f"{args.set} {path.name}: reusing (prompt {h})")
             continue
-        key = {i: i.replace(":", "_").replace(".", "")[:64] for i, _ in todo}
-        back = {v: i for i, v in key.items()}
-        # Pass A: the subheading(s) to read.
-        a, usage_a, cost_a = llm.run_batch(
-            client,
-            [
-                (key[i], llm.params(C.MODEL, C.EFFORT, K.FIRST_PASS, K.first_schema(), text, max_tokens=1500))
-                for i, text in todo
-            ],
-        )
-        subs = {back[k_]: (v.get("subheadings") or []) if "error" not in v else [] for k_, v in a.items()}
-        # Pass B: pick the line from the schedule text, with the facts behind it.
-        b, usage_b, cost_b = llm.run_batch(
-            client,
-            [
-                (
-                    key[i],
-                    llm.params(
-                        C.MODEL,
-                        C.EFFORT,
-                        K.INSTRUCTIONS,
-                        K.schema(),
-                        K.with_schedule(text, subs.get(i, [])),
-                        max_tokens=4000,
-                    ),
-                )
-                for i, text in todo
-            ],
-        )
-        usage = {u: usage_a[u] + usage_b[u] for u in usage_a}
-        cost = round(cost_a + cost_b, 4)
-        res = {back[k_]: v for k_, v in b.items()}
-        path.write_text(
-            json.dumps(
-                {
-                    "prompt": h,
-                    "model": C.MODEL,
-                    "effort": C.EFFORT,
-                    "usage": usage,
-                    "cost_usd": cost,
-                    "cost_first_pass_usd": cost_a,
-                    "first_pass": subs,
-                    "results": res,
-                },
-                indent=1,
-                sort_keys=True,
+        # A product whose prompt and text are unchanged keeps its recorded answer; only the rest are paid for.
+        same = {i for i, _ in todo if old.get("item_hash", {}).get(i) == item_hash[i] and i in old.get("results", {})}
+        new = [(i, t) for i, t in todo if i not in same]
+        subs, res = {}, {}
+        usage = {u: 0 for u in llm.USAGE_KEYS}
+        cost_a = cost_b = 0.0
+        if new:
+            if client is None:
+                import anthropic
+
+                client = anthropic.Anthropic()
+            key = {i: i.replace(":", "_").replace(".", "")[:64] for i, _ in new}
+            back = {v: i for i, v in key.items()}
+            # Pass A: the subheading(s) to read.
+            a, usage_a, cost_a = llm.run_batch(
+                client,
+                [
+                    (key[i], llm.params(C.MODEL, C.EFFORT, K.FIRST_PASS, K.first_schema(), text, max_tokens=1500))
+                    for i, text in new
+                ],
             )
-            + "\n"
-        )
-        print(f"{args.set} {path.name}: {len(res)} items, ${cost:.2f} (first pass ${cost_a:.2f})")
+            subs = {back[k_]: (v.get("subheadings") or []) if "error" not in v else [] for k_, v in a.items()}
+            # Pass B: pick the line from the schedule text, with the facts behind it.
+            b, usage_b, cost_b = llm.run_batch(
+                client,
+                [
+                    (
+                        key[i],
+                        llm.params(
+                            C.MODEL,
+                            C.EFFORT,
+                            K.INSTRUCTIONS,
+                            K.schema(),
+                            K.with_schedule(text, subs.get(i, [])),
+                            max_tokens=4000,
+                        ),
+                    )
+                    for i, text in new
+                ],
+            )
+            usage = {u: usage_a[u] + usage_b[u] for u in usage_a}
+            res = {back[k_]: v for k_, v in b.items()}
+        for i in same:
+            res[i] = old["results"][i]
+            subs[i] = old.get("first_pass", {}).get(i, [])
+        paid = round(cost_a + cost_b, 4)
+        prev = old.get("usage", {}) if same else {}
+        record = {
+            "prompt": h,
+            "model": C.MODEL,
+            "effort": C.EFFORT,
+            "usage": {u: usage[u] + prev.get(u, 0) for u in usage},
+            "cost_usd": round(paid + (old.get("cost_usd", 0.0) if same else 0.0), 4),
+            "cost_first_pass_usd": round(cost_a + (old.get("cost_first_pass_usd", 0.0) if same else 0.0), 4),
+            "reused_items": len(same),
+            "item_hash": item_hash,
+            "first_pass": subs,
+            "results": res,
+        }
+        path.write_text(json.dumps(record, indent=1, sort_keys=True) + "\n")
+        print(f"{args.set} {path.name}: {len(new)} new items for ${paid:.2f}, {len(same)} reused")
 
 
 if __name__ == "__main__":

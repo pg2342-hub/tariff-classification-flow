@@ -40,6 +40,7 @@ def style(title):
     """One product per style: colour and size live in the title on some stores."""
     t = re.split(r" \| | - | in (?=[A-Z])", title.strip())[0]
     t = re.sub(r"\s*\([^)]*\)\s*", " ", t)
+    t = re.sub(r"\s+v\d+(\.\d+)*\b", "", t, flags=re.IGNORECASE)
     t = re.sub(r"\b(F/Q|K/CK|T/TXL|Twin|Queen|King|Full)\b", "", t)
     return re.sub(r"\s+", " ", t).strip().lower()
 
@@ -47,6 +48,8 @@ def style(title):
 def is_goods(p):
     t = (p["title"] + " " + (p.get("product_type") or "") + " " + " ".join(p.get("tags") or [])).lower()
     if any(w in t for w in C.NOT_GOODS + C.SKIP_TITLES):
+        return False
+    if re.search(r"\sx\s", " " + p["title"].lower() + " "):  # a collaboration carries another brand's name
         return False
     prices = [float(v["price"]) for v in p["variants"] if v.get("price")]
     return bool(prices) and max(prices) > 0
