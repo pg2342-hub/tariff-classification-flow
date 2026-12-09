@@ -146,8 +146,8 @@ def cross():
             f"of full 10-digit codes match the CBP ruling, mean of {len(R)} runs (from memory: {fmt_pct(mem['agree_10'])}%)",
         ],
         [
-            f"{inv_m} <small>to {inv_g / len(R):.2g}</small>",
-            "codes per run that are not a line in the schedule, from memory and then reading it",
+            f"{inv_m} <small>then {inv_g}</small>",
+            f"codes that are not a line in the schedule: {inv_m} in one run from memory, {inv_g} in {len(R)} runs reading it",
         ],
         [f"{caught} <small>of {wrong}</small>", f"wrong full codes sent to a person, across {len(R)} runs"],
         [f"{auto_ok} <small>of {auto}</small>", "answers coded with no person that match CBP to all 10 digits"],
@@ -190,7 +190,12 @@ def main():
     ex = []
     for lab, _ in reasons:
         for s in review:
-            if s["why"] == lab and s["question"] and len(s["question"]) < 220:
+            if (
+                s["why"] == lab
+                and s["question"]
+                and len(s["question"]) < 220
+                and "no usable answer" not in s["reasons"][0]
+            ):
                 cl = next(c["label"] for c in cats if s in c["skus"])
                 ex.append({"q": s["question"], "title": s["title"], "label": cl.lower()})
                 break
