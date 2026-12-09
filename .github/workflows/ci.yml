@@ -1,0 +1,20 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: tests
+        run: pytest -q
+      - name: format
+        run: ruff format --check .
+      - name: code-check eval (recorded answers, no API calls)
+        run: |
+          python scripts/assemble.py
+          git diff --exit-code out/

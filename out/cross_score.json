@@ -1,0 +1,16 @@
+{
+ "by_category": {},
+ "cases": 84,
+ "effort": "low",
+ "hts_release": "2026HTSRev24",
+ "hts_release_start": "12/07/2026",
+ "mean": {
+  "agree_10": 0.0,
+  "agree_4": 0.0,
+  "agree_6": 0.0
+ },
+ "model": "claude-opus-5-5",
+ "rulings": 55,
+ "runs": [],
+ "same_code_all_runs": 0
+}

@@ -1,0 +1,48 @@
+name: record
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: "cross, catalog, or none (assemble and page only)"
+        default: cross
+      runs:
+        description: "How many runs to have on disk (reused when prompt and inputs are unchanged)"
+        default: "1"
+      only:
+        description: "Comma-separated ids for the fix loop (blank for all)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: classify
+        if: inputs.set != 'none'
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            python scripts/classify.py --set ${{ inputs.set }} --runs ${{ inputs.runs }} --only "${{ inputs.only }}"
+          else
+            python scripts/classify.py --set ${{ inputs.set }} --runs ${{ inputs.runs }}
+          fi
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: assemble
+        run: python scripts/assemble.py
+      - name: demo page
+        if: hashFiles('scripts/build_demo.py') != ''
+        run: python scripts/build_demo.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs out
+          if [ -d docs ]; then git add docs; fi
+          git commit -m "Record classification runs and outputs" || echo "no change"
+          git push
