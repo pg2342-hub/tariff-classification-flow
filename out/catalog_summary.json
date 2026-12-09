@@ -3,10 +3,9 @@
   "coastal-apparel": {
    "auto": 0,
    "chapters": {
-    "": 1,
     "33": 1,
     "61": 77,
-    "62": 56,
+    "62": 57,
     "65": 15
    },
    "label": "Men's and women's apparel",
@@ -20,9 +19,9 @@
     "6203.42.45.16": 1,
     "6211.49.60.00": 1,
     "confidence low": 31,
-    "confidence medium": 118,
-    "first pass named two possible subheadings": 93,
-    "missing": 149
+    "confidence medium": 119,
+    "first pass named two possible subheadings": 94,
+    "missing": 150
    },
    "with_chapter99_note": 0,
    "with_specific_part": 7
@@ -91,30 +90,29 @@
    "with_specific_part": 0
   },
   "mens-apparel": {
-   "auto": 30,
+   "auto": 41,
    "chapters": {
-    "": 50,
-    "42": 3,
+    "42": 4,
     "58": 2,
-    "61": 40,
-    "62": 47,
-    "65": 3,
-    "71": 5
+    "61": 56,
+    "62": 78,
+    "65": 4,
+    "71": 5,
+    "90": 1
    },
    "label": "Men's apparel",
    "max_ad_valorem_pct": 28.2,
    "median_ad_valorem_pct": 16.5,
    "products": 150,
-   "review": 120,
+   "review": 109,
    "review_reasons": {
     "6201.20.29.10": 1,
     "6201.20.40.10": 1,
     "6203.42.45.16": 1,
     "confidence low": 7,
-    "confidence medium": 57,
-    "first pass named two possible subheadings": 42,
-    "missing": 64,
-    "no usable answer from the model": 50
+    "confidence medium": 95,
+    "first pass named two possible subheadings": 58,
+    "missing": 101
    },
    "with_chapter99_note": 0,
    "with_specific_part": 4

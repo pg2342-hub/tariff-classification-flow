@@ -1,6 +1,6 @@
 {
- "cost_first_pass_usd": 1.0925,
- "cost_usd": 5.7467,
+ "cost_first_pass_usd": 1.1796,
+ "cost_usd": 6.2751,
  "effort": "low",
  "first_pass": {
   "coastal-apparel:all-good-things-6-panel-hat-pitch-black": [
@@ -215,6 +215,10 @@
   ],
   "coastal-apparel:seventyseven-cord-pant-washed-marine": [
    "6203.42"
+  ],
+  "coastal-apparel:seventyseven-cord-pull-ons-kelp-bloom": [
+   "6203.42",
+   "6203.43"
   ],
   "coastal-apparel:seventyseven-cord-utility-shorts-tawny-wood": [
    "6203.42",
@@ -487,9 +491,6 @@
    "6109.10"
   ],
   "coastal-apparel:tom-blake-photo-tee-chestnut": [
-   "6109.10"
-  ],
-  "coastal-apparel:tom-blake-x-outerknown-wave-te-beachwood": [
    "6109.10"
   ],
   "coastal-apparel:twill-trail-short-deep-olive": [
@@ -1635,19 +1636,49 @@
    "7117.19",
    "8308.10"
   ],
+  "mens-apparel:airman-jacket-in-organic-khaki-foundation-twill-2605": [
+   "6201.30"
+  ],
   "mens-apparel:alta-jacket-in-montana-plaid-fleece-2610": [
    "6101.30",
    "6201.40"
   ],
+  "mens-apparel:apres-short-in-sangria-block-print-2606": [
+   "6203.42",
+   "6204.62"
+  ],
+  "mens-apparel:arlo-sweater-polo-in-oat-texture-knit-2605": [
+   "6110.20",
+   "6105.10"
+  ],
   "mens-apparel:armor-quarter-zip-in-heather-navy-cotton-hemp-2612": [
+   "6110.20"
+  ],
+  "mens-apparel:baja-pullover-in-washed-indigo-terry-2604": [
    "6110.20"
   ],
   "mens-apparel:bandana-in-faded-black-stamp-2606": [
    "6214.90",
    "6117.10"
   ],
+  "mens-apparel:boulder-short-in-mushroom-ripstop-2603": [
+   "6203.42"
+  ],
   "mens-apparel:breakwater-pant-in-black-indigo-sashiko-2610": [
    "6203.42"
+  ],
+  "mens-apparel:breakwater-short-in-brick-chambray-2603": [
+   "6203.42"
+  ],
+  "mens-apparel:brody-sweater-tee-in-espresso-stripe-2606": [
+   "6110.20",
+   "6109.10"
+  ],
+  "mens-apparel:button-down-polo-in-gulf-stream-herringbone-2604": [
+   "6105.10"
+  ],
+  "mens-apparel:bywater-polo-in-natural-knit-stripe-2604": [
+   "6105.10"
   ],
   "mens-apparel:cadet-shirt-in-rainfall-cotton-hemp-twill-2612": [
    "6205.20",
@@ -1659,15 +1690,28 @@
   "mens-apparel:camden-pant-in-washed-indigo-roped-denim-2609": [
    "6203.42"
   ],
+  "mens-apparel:canal-popover-in-rinsed-indigo-2605": [
+   "6105.10",
+   "6110.20"
+  ],
   "mens-apparel:carnegie-pant-in-fatigue-olive-washed-moleskin-2611": [
    "6203.42"
   ],
   "mens-apparel:clark-bomber-in-smoked-olive-moleskin-2608": [
    "6201.30"
   ],
+  "mens-apparel:conrad-shirt-in-navy-pigeon-foulard-pincord-2605": [
+   "6205.20"
+  ],
   "mens-apparel:corp-jacket-in-heather-olive-wool-2611": [
    "6201.31",
    "6201.40"
+  ],
+  "mens-apparel:cotton-hemp-polo-in-faded-black-2606": [
+   "6105.10"
+  ],
+  "mens-apparel:cotton-hemp-tee-in-heather-oat-2605": [
+   "6109.10"
   ],
   "mens-apparel:cpo-overshirt-in-ash-basketweave-wool-2612": [
    "6205.90",
@@ -1680,6 +1724,9 @@
   "mens-apparel:crater-shirt-in-denver-plaid-2611": [
    "6205.20"
   ],
+  "mens-apparel:crawford-beanie-in-deep-sea-twist-2601": [
+   "6505.00"
+  ],
   "mens-apparel:crawford-crew-sweater-in-burgundy-twist-2610": [
    "6110.20"
   ],
@@ -1690,11 +1737,21 @@
    "6205.20",
    "6201.30"
   ],
+  "mens-apparel:davis-shirt-in-navy-floral-embroidery-2606": [
+   "6205.20"
+  ],
+  "mens-apparel:dean-jacket-in-dark-spruce-twill-2603": [
+   "6201.30",
+   "6201.40"
+  ],
   "mens-apparel:deck-tote-in-navy-twill-2607": [
    "4202.92"
   ],
   "mens-apparel:democratic-jean-in-rinsed-black-organic-selvedge-2608": [
    "6203.42"
+  ],
+  "mens-apparel:dispatch-shirt-in-smoked-olive-broken-twill-2605": [
+   "6205.20"
   ],
   "mens-apparel:division-shirt-in-black-cherry-2610": [
    "6205.20"
@@ -1709,6 +1766,10 @@
   "mens-apparel:down-vest-in-khaki-waxed-ripstop-2610": [
    "6201.30",
    "6210.40"
+  ],
+  "mens-apparel:drift-boardshort-in-ivory-floral-2604": [
+   "6211.11",
+   "6203.43"
   ],
   "mens-apparel:drover-jacket-in-bourbon-suede-2611": [
    "4203.10"
@@ -1734,6 +1795,13 @@
   "mens-apparel:forest-cargo-pant-in-coal-broken-twill-2610": [
    "6203.42"
   ],
+  "mens-apparel:foundry-shirt-in-brick-chambray-2602": [
+   "6205.20"
+  ],
+  "mens-apparel:fremont-jacket-in-rinsed-indigo-dobby-denim-2602": [
+   "6201.30",
+   "6203.32"
+  ],
   "mens-apparel:glacier-shirt-in-topsoil-corded-denim-2610": [
    "6205.20"
   ],
@@ -1748,6 +1816,12 @@
    "5810.92",
    "5807.10"
   ],
+  "mens-apparel:gulf-shirt-in-washed-indigo-twill-2606": [
+   "6205.20"
+  ],
+  "mens-apparel:haight-jacket-in-light-wash-hemp-denim-2606": [
+   "6201.30"
+  ],
   "mens-apparel:hammered-cuff-in-brass-2611": [
    "7117.19"
   ],
@@ -1758,6 +1832,9 @@
   "mens-apparel:haven-sweater-hoodie-in-heather-grey-wool-2611": [
    "6110.11",
    "6110.20"
+  ],
+  "mens-apparel:hawthorne-shirt-in-fennel-block-print-2606": [
+   "6205.20"
   ],
   "mens-apparel:highline-pant-in-topsoil-donegal-moon-wool-2610": [
    "6203.41"
@@ -1776,6 +1853,9 @@
   "mens-apparel:ledge-shirt-in-bay-leaf-twill-2609": [
    "6205.20"
   ],
+  "mens-apparel:legend-in-grey-smoke-2601": [
+   "9004.10"
+  ],
   "mens-apparel:long-haul-jacket-in-faded-black-washed-moleskin-2610": [
    "6201.30",
    "6203.32"
@@ -1793,6 +1873,9 @@
   "mens-apparel:long-sleeve-valencia-sweater-polo-in-olive-2610": [
    "6110.20",
    "6105.10"
+  ],
+  "mens-apparel:longshore-jacket-in-tobacco-chipped-canvas-2602": [
+   "6201.30"
   ],
   "mens-apparel:magoos-pin-set-2606": [
    "7117.19",
@@ -1829,6 +1912,10 @@
    "6205.20",
    "6201.30"
   ],
+  "mens-apparel:monterey-sweater-polo-in-vintage-white-crochet-2606": [
+   "6110.20",
+   "6105.10"
+  ],
   "mens-apparel:newton-sweater-polo-in-burgundy-birdseye-merino-2608": [
    "6110.11",
    "6105.90"
@@ -1836,6 +1923,10 @@
   "mens-apparel:nichols-polo-in-nocturne-cotton-cashmere-2608": [
    "6110.20",
    "6105.10"
+  ],
+  "mens-apparel:north-shore-knit-shirt-in-heather-navy-2602": [
+   "6105.10",
+   "6110.20"
   ],
   "mens-apparel:ojai-jacket-in-rust-check-harris-tweed-wool-2611": [
    "6201.30",
@@ -1860,6 +1951,19 @@
   "mens-apparel:pacific-overshirt-in-bay-leaf-hemp-canvas-2610": [
    "6201.90",
    "6205.90"
+  ],
+  "mens-apparel:pacific-polo-in-rinsed-indigo-pique-2604": [
+   "6105.10"
+  ],
+  "mens-apparel:painter-pant-in-seeded-natural-chipped-canvas-2601": [
+   "6203.42"
+  ],
+  "mens-apparel:piston-jacket-in-coal-corduroy-2604": [
+   "6201.30",
+   "6203.32"
+  ],
+  "mens-apparel:pleated-short-in-organic-field-khaki-twill-2604": [
+   "6203.42"
   ],
   "mens-apparel:portola-sweater-jacket-in-midnight-merino-2608": [
    "6110.11",
@@ -1898,6 +2002,12 @@
    "6201.30",
    "6203.32"
   ],
+  "mens-apparel:schooner-tote-in-seeded-natural-chipped-canvas-2602": [
+   "4202.22"
+  ],
+  "mens-apparel:scout-short-in-burnt-olive-ripstop-2605": [
+   "6203.42"
+  ],
   "mens-apparel:seafarer-beanie-in-atlantic-blue-donegal-2611": [
    "6505.00"
   ],
@@ -1913,6 +2023,13 @@
   "mens-apparel:seawall-hand-knit-sweater-in-oatmeal-2611": [
    "6110.11"
   ],
+  "mens-apparel:shifter-jacket-in-dark-grey-pigment-canvas-2602": [
+   "6201.30",
+   "6201.40"
+  ],
+  "mens-apparel:shop-hoodie-in-ivy-french-terry-2602": [
+   "6110.20"
+  ],
   "mens-apparel:shore-jacket-in-navy-twill-2607": [
    "6201.40",
    "6201.30"
@@ -1924,16 +2041,53 @@
    "6205.20",
    "6105.10"
   ],
+  "mens-apparel:short-sleeve-crew-shirt-in-natural-chambray-2604": [
+   "6205.20"
+  ],
+  "mens-apparel:short-sleeve-jack-in-dried-palms-2605": [
+   "6205.90"
+  ],
+  "mens-apparel:short-sleeve-mechanic-shirt-in-khaki-ripstop-2604": [
+   "6205.20"
+  ],
   "mens-apparel:short-sleeve-newton-sweater-polo-in-navy-birdseye-merino-2612": [
    "6110.11",
    "6105.90"
+  ],
+  "mens-apparel:short-sleeve-rugby-shirt-in-port-stripe-2605": [
+   "6105.10",
+   "6109.10"
   ],
   "mens-apparel:short-sleeve-sunset-crew-in-heather-oat-terry-2607": [
    "6110.20",
    "6109.10"
   ],
+  "mens-apparel:short-sleeve-surplus-shirt-in-navy-reverse-sateen-2603": [
+   "6205.20"
+  ],
+  "mens-apparel:squall-anorak-in-navy-twill-2605": [
+   "6201.30",
+   "6201.40"
+  ],
+  "mens-apparel:stageworn-jack-in-pale-rose-oxford-2606": [
+   "6205.20"
+  ],
+  "mens-apparel:station-jacket-in-petrol-blue-broken-twill-2603": [
+   "6201.30"
+  ],
+  "mens-apparel:stevens-sportcoat-in-morel-micro-check-2604": [
+   "6203.39"
+  ],
+  "mens-apparel:stevens-trouser-in-morel-micro-check-2604": [
+   "6203.49",
+   "6203.19"
+  ],
   "mens-apparel:straight-jean-in-rinsed-nep-hemp-selvedge-2611": [
    "6203.42"
+  ],
+  "mens-apparel:stretch-braided-belt-in-natural-2604": [
+   "6217.10",
+   "4203.30"
   ],
   "mens-apparel:sunset-cardigan-in-rust-terry-2611": [
    "6110.20"
@@ -1949,208 +2103,18 @@
    "6103.42",
    "6110.20"
   ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-100-2601": [
-   "6505.00",
-   "6506.99"
+  "mens-apparel:sunset-short-in-heather-oat-terry-2606": [
+   "6103.42"
   ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-51-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-52-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-53-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-54-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-55-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-56-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-57-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-58-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-59-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-60-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-61-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-62-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-63-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-64-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-65-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-66-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-67-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-68-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-69-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-70-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-71-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-72-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-73-2601": [
-   "6505.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-74-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-75-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-76-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-77-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-78-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-79-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-80-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-81-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-82-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-83-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-84-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-85-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-86-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-87-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-88-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-89-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-90-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-91-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-92-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-93-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-94-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-95-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-96-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-97-2601": [
-   "6505.00",
-   "6504.00"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-98-2601": [
-   "6505.00",
-   "6506.99"
-  ],
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-99-2601": [
-   "6505.00",
-   "6506.99"
+  "mens-apparel:surplus-short-in-navy-reverse-sateen-2603": [
+   "6203.42"
   ],
   "mens-apparel:tiller-half-zip-in-greyscale-hemp-jaspe-2609": [
    "6205.90",
    "6201.90"
+  ],
+  "mens-apparel:topsail-sweater-in-dark-navy-2602": [
+   "6110.20"
   ],
   "mens-apparel:tour-belt-in-washed-saddle-2606": [
    "4203.30"
@@ -2164,6 +2128,10 @@
   ],
   "mens-apparel:utility-shirt-in-navy-corduroy-2611": [
    "6205.20"
+  ],
+  "mens-apparel:valencia-sweater-polo-in-heather-coal-rib-2602": [
+   "6110.20",
+   "6105.10"
   ],
   "mens-apparel:yosemite-shirt-in-buckeye-plaid-2610": [
    "6205.20"
@@ -2228,6 +2196,7 @@
   "coastal-apparel:saltwater-slub-tank-kelp-bloom": "3085fd909e7d",
   "coastal-apparel:saltwater-slub-tee-golden-state": "ed5f157d1995",
   "coastal-apparel:seventyseven-cord-pant-washed-marine": "a71c025f66a9",
+  "coastal-apparel:seventyseven-cord-pull-ons-kelp-bloom": "f64ce4f9bb91",
   "coastal-apparel:seventyseven-cord-utility-shorts-tawny-wood": "70ffe4fac0e1",
   "coastal-apparel:seventyseven-cord-volley-chestnut": "3d02aed49722",
   "coastal-apparel:smith-cord-pant-golden-state": "308cd3b72caa",
@@ -2304,7 +2273,6 @@
   "coastal-apparel:tom-blake-blueprint-charcoal": "47290f2ac5a6",
   "coastal-apparel:tom-blake-emblem-ls-tee-marine": "c5009a1e881d",
   "coastal-apparel:tom-blake-photo-tee-chestnut": "1ea4c24bcc20",
-  "coastal-apparel:tom-blake-x-outerknown-wave-te-beachwood": "3c2ae49444f9",
   "coastal-apparel:twill-trail-short-deep-olive": "33abbbf62349",
   "coastal-apparel:ty-williams-saltwater-cord-5-panel-oatmeal": "45ea4f6ebfee",
   "coastal-apparel:voyage-cord-overalls-golden-state": "41cf9fcdf91f",
@@ -2622,28 +2590,46 @@
   "home-textiles:womens-linen-top-final-sale-bone": "6d8c400a3c5d",
   "mens-apparel:6-panel-trucker-cap-in-emerald-mesh-2606": "34424de40b07",
   "mens-apparel:acid-test-pin-set-2606": "1c1337df0299",
+  "mens-apparel:airman-jacket-in-organic-khaki-foundation-twill-2605": "92c0eb263865",
   "mens-apparel:alta-jacket-in-montana-plaid-fleece-2610": "c78b207a57ae",
+  "mens-apparel:apres-short-in-sangria-block-print-2606": "5d86220b4e6b",
+  "mens-apparel:arlo-sweater-polo-in-oat-texture-knit-2605": "06d2072881e6",
   "mens-apparel:armor-quarter-zip-in-heather-navy-cotton-hemp-2612": "f6a68f18700b",
+  "mens-apparel:baja-pullover-in-washed-indigo-terry-2604": "bbd04ef2d447",
   "mens-apparel:bandana-in-faded-black-stamp-2606": "1c216d4dd435",
+  "mens-apparel:boulder-short-in-mushroom-ripstop-2603": "6ffbe9f67f44",
   "mens-apparel:breakwater-pant-in-black-indigo-sashiko-2610": "c62cc870c2fe",
+  "mens-apparel:breakwater-short-in-brick-chambray-2603": "549c3f844aba",
+  "mens-apparel:brody-sweater-tee-in-espresso-stripe-2606": "abe0ce237cbd",
+  "mens-apparel:button-down-polo-in-gulf-stream-herringbone-2604": "9a66d861fad3",
+  "mens-apparel:bywater-polo-in-natural-knit-stripe-2604": "42a1857f2110",
   "mens-apparel:cadet-shirt-in-rainfall-cotton-hemp-twill-2612": "216b21311ee5",
   "mens-apparel:california-shirt-in-black-cherry-gingham-2607": "7843fa19af2e",
   "mens-apparel:camden-pant-in-washed-indigo-roped-denim-2609": "726e4bcc0519",
+  "mens-apparel:canal-popover-in-rinsed-indigo-2605": "f070f6f2d641",
   "mens-apparel:carnegie-pant-in-fatigue-olive-washed-moleskin-2611": "107dbed23d13",
   "mens-apparel:clark-bomber-in-smoked-olive-moleskin-2608": "c826b40b9494",
+  "mens-apparel:conrad-shirt-in-navy-pigeon-foulard-pincord-2605": "d1c560bf8de2",
   "mens-apparel:corp-jacket-in-heather-olive-wool-2611": "0cf7a7d834fc",
+  "mens-apparel:cotton-hemp-polo-in-faded-black-2606": "83392e89dbe1",
+  "mens-apparel:cotton-hemp-tee-in-heather-oat-2605": "d38c79222ede",
   "mens-apparel:cpo-overshirt-in-ash-basketweave-wool-2612": "ae669f55544f",
   "mens-apparel:craftsman-shirt-in-soil-check-linen-2612": "33370c160167",
   "mens-apparel:crater-shirt-in-denver-plaid-2611": "96f84e5fbaa6",
+  "mens-apparel:crawford-beanie-in-deep-sea-twist-2601": "888dc7d57a61",
   "mens-apparel:crawford-crew-sweater-in-burgundy-twist-2610": "1185b9ccf827",
   "mens-apparel:crawford-sweater-in-dark-forest-twist-2610": "5b89e9c9e52e",
   "mens-apparel:cutter-overshirt-in-beachwood-check-2611": "752cba4ed721",
+  "mens-apparel:davis-shirt-in-navy-floral-embroidery-2606": "caeb36bbbf8d",
+  "mens-apparel:dean-jacket-in-dark-spruce-twill-2603": "8b45a0c6ea5e",
   "mens-apparel:deck-tote-in-navy-twill-2607": "82bf6012685d",
   "mens-apparel:democratic-jean-in-rinsed-black-organic-selvedge-2608": "6fb35569b41d",
+  "mens-apparel:dispatch-shirt-in-smoked-olive-broken-twill-2605": "8b0ad4c8d457",
   "mens-apparel:division-shirt-in-black-cherry-2610": "b3407bc111e5",
   "mens-apparel:dory-crew-sweater-in-washed-indigo-2607": "88730c578579",
   "mens-apparel:down-sweater-jacket-in-brick-red-waxed-ripstop-2610": "f940909dad85",
   "mens-apparel:down-vest-in-khaki-waxed-ripstop-2610": "18070b326cea",
+  "mens-apparel:drift-boardshort-in-ivory-floral-2604": "51be67922115",
   "mens-apparel:drover-jacket-in-bourbon-suede-2611": "12e4f3926534",
   "mens-apparel:eastmoor-cardigan-in-oatmeal-wool-2609": "de7248dd7b61",
   "mens-apparel:eastmoor-sweater-in-coal-stripe-wool-2609": "ca742722239f",
@@ -2652,23 +2638,30 @@
   "mens-apparel:fireside-scarf-in-eddy-plaid-2610": "f4383a79c71d",
   "mens-apparel:fisherman-sweater-in-heather-coal-merino-2611": "29db1c9cc099",
   "mens-apparel:forest-cargo-pant-in-coal-broken-twill-2610": "49d159e73560",
+  "mens-apparel:foundry-shirt-in-brick-chambray-2602": "5929cb11193d",
+  "mens-apparel:fremont-jacket-in-rinsed-indigo-dobby-denim-2602": "bcf5c355d9fb",
   "mens-apparel:glacier-shirt-in-topsoil-corded-denim-2610": "d5d3aca07888",
   "mens-apparel:good-acre-chore-pant-in-coffee-canvas-2609": "733fb8a72cc1",
   "mens-apparel:grateful-dead-65-patch-set-2606": "fcb7ea707cc7",
   "mens-apparel:grateful-dead-bolt-patch-set-2606": "1fca76d0618b",
+  "mens-apparel:gulf-shirt-in-washed-indigo-twill-2606": "5acd6f2afe39",
+  "mens-apparel:haight-jacket-in-light-wash-hemp-denim-2606": "c5c3a7e3549b",
   "mens-apparel:hammered-cuff-in-brass-2611": "079b5322cb0e",
   "mens-apparel:hatteras-anorak-in-fatigue-olive-dry-wax-canvas-2609": "3a63bd8b12ba",
   "mens-apparel:haven-sweater-hoodie-in-heather-grey-wool-2611": "ef1f82e0feb5",
+  "mens-apparel:hawthorne-shirt-in-fennel-block-print-2606": "ba6967e35a5d",
   "mens-apparel:highline-pant-in-topsoil-donegal-moon-wool-2610": "c0e0d243dc23",
   "mens-apparel:jack-in-wheat-glenn-check-twill-2611": "99792567e30a",
   "mens-apparel:jackson-jacket-in-rinsed-nep-hemp-selvedge-2611": "7167afbed49b",
   "mens-apparel:kenne-shirt-jacket-in-canyon-cotton-wool-crepe-2607": "fbbca8ef4b08",
   "mens-apparel:ledge-shirt-in-bay-leaf-twill-2609": "62da7dd6a23f",
+  "mens-apparel:legend-in-grey-smoke-2601": "54eef936b472",
   "mens-apparel:long-haul-jacket-in-faded-black-washed-moleskin-2610": "59d122826e16",
   "mens-apparel:long-sleeve-polo-in-vintage-white-knit-stripe-2607": "fe430bde62be",
   "mens-apparel:long-sleeve-shop-polo-in-plum-twist-2612": "4deaad765f5e",
   "mens-apparel:long-sleeve-shop-tee-in-navy-twist-2607": "33d18337b087",
   "mens-apparel:long-sleeve-valencia-sweater-polo-in-olive-2610": "b3c22e8cdc2d",
+  "mens-apparel:longshore-jacket-in-tobacco-chipped-canvas-2602": "c10032bbce49",
   "mens-apparel:magoos-pin-set-2606": "27add10ce754",
   "mens-apparel:mariner-crew-sweater-in-slate-stripe-cotton-2611": "05b71b8340ab",
   "mens-apparel:mariner-jean-in-acorn-selvedge-denim-2611": "bf439e11b317",
@@ -2679,8 +2672,10 @@
   "mens-apparel:meridian-polo-in-faded-pine-2607": "9ab47c76b766",
   "mens-apparel:miles-sweater-polo-in-espresso-merino-2610": "b32e03de0a21",
   "mens-apparel:milton-overshirt-in-burgundy-slub-denim-2608": "ca92f15c271e",
+  "mens-apparel:monterey-sweater-polo-in-vintage-white-crochet-2606": "2c414f4f942e",
   "mens-apparel:newton-sweater-polo-in-burgundy-birdseye-merino-2608": "ddb020836eda",
   "mens-apparel:nichols-polo-in-nocturne-cotton-cashmere-2608": "0fa4de6f8c96",
+  "mens-apparel:north-shore-knit-shirt-in-heather-navy-2602": "5ab33d4af964",
   "mens-apparel:ojai-jacket-in-rust-check-harris-tweed-wool-2611": "e8cf9b3103f4",
   "mens-apparel:organic-cotton-crew-in-vintage-white-stripe-waffle-2610": "b9f72c09e0f2",
   "mens-apparel:organic-cotton-shop-tee-in-port-twist-2610": "44b8727a4576",
@@ -2688,6 +2683,10 @@
   "mens-apparel:organic-cotton-tee-in-team-dead-2606": "827b7aa45e8b",
   "mens-apparel:outpost-jacket-in-coal-chipped-canvas-2611": "1626aa890620",
   "mens-apparel:pacific-overshirt-in-bay-leaf-hemp-canvas-2610": "ece204cd8c6f",
+  "mens-apparel:pacific-polo-in-rinsed-indigo-pique-2604": "038f274c710d",
+  "mens-apparel:painter-pant-in-seeded-natural-chipped-canvas-2601": "81a24cff94ee",
+  "mens-apparel:piston-jacket-in-coal-corduroy-2604": "39c831a038e4",
+  "mens-apparel:pleated-short-in-organic-field-khaki-twill-2604": "63ac99cc4aad",
   "mens-apparel:portola-sweater-jacket-in-midnight-merino-2608": "e91c5c276a15",
   "mens-apparel:quincy-shirt-in-vintage-white-slub-2607": "9a766d7c1e12",
   "mens-apparel:redding-shirt-in-drizzle-check-hemp-2610": "af1a87f1929b",
@@ -2699,80 +2698,49 @@
   "mens-apparel:rugby-shirt-in-navy-stripe-2610": "1818f7ce3cba",
   "mens-apparel:rugby-sweater-in-heather-seaside-stripe-merino-2611": "e65d15b67a60",
   "mens-apparel:ryder-jacket-in-rinsed-black-organic-selvedge-2608": "c794a48efb64",
+  "mens-apparel:schooner-tote-in-seeded-natural-chipped-canvas-2602": "e30ad0edd787",
+  "mens-apparel:scout-short-in-burnt-olive-ripstop-2605": "34cf37187917",
   "mens-apparel:seafarer-beanie-in-atlantic-blue-donegal-2611": "ecbfda894c80",
   "mens-apparel:seafarer-crew-sweater-in-atlantic-blue-donegal-2610": "0b68f8026cad",
   "mens-apparel:seafarer-rollneck-sweater-in-olive-donegal-2610": "dab96060bdf4",
   "mens-apparel:seaport-crew-sweater-in-smoke-space-dye-wool-2612": "58939f1fb834",
   "mens-apparel:seawall-hand-knit-sweater-in-oatmeal-2611": "a12f8de45821",
+  "mens-apparel:shifter-jacket-in-dark-grey-pigment-canvas-2602": "e0912f9dc593",
+  "mens-apparel:shop-hoodie-in-ivy-french-terry-2602": "4af7a5ed73c2",
   "mens-apparel:shore-jacket-in-navy-twill-2607": "badd29be0e70",
   "mens-apparel:shore-shirt-in-midnight-check-wool-2610": "d5cbd70cbfc8",
   "mens-apparel:short-sleeve-california-in-redwood-hacci-2607": "46559744f701",
+  "mens-apparel:short-sleeve-crew-shirt-in-natural-chambray-2604": "dfbc86b9bfb1",
+  "mens-apparel:short-sleeve-jack-in-dried-palms-2605": "cb67d66b6c82",
+  "mens-apparel:short-sleeve-mechanic-shirt-in-khaki-ripstop-2604": "770b064559e3",
   "mens-apparel:short-sleeve-newton-sweater-polo-in-navy-birdseye-merino-2612": "649073f57db7",
+  "mens-apparel:short-sleeve-rugby-shirt-in-port-stripe-2605": "8ebe44154b9f",
   "mens-apparel:short-sleeve-sunset-crew-in-heather-oat-terry-2607": "68255aa202ce",
+  "mens-apparel:short-sleeve-surplus-shirt-in-navy-reverse-sateen-2603": "4e27f557be56",
+  "mens-apparel:squall-anorak-in-navy-twill-2605": "90dc95f15d1c",
+  "mens-apparel:stageworn-jack-in-pale-rose-oxford-2606": "cc83e01007cf",
+  "mens-apparel:station-jacket-in-petrol-blue-broken-twill-2603": "607bb8cfd5e9",
+  "mens-apparel:stevens-sportcoat-in-morel-micro-check-2604": "122f3d78cdd7",
+  "mens-apparel:stevens-trouser-in-morel-micro-check-2604": "a6d1dec67505",
   "mens-apparel:straight-jean-in-rinsed-nep-hemp-selvedge-2611": "a91d987651a6",
+  "mens-apparel:stretch-braided-belt-in-natural-2604": "96bde33c6a7a",
   "mens-apparel:sunset-cardigan-in-rust-terry-2611": "0c426d44f015",
   "mens-apparel:sunset-crew-in-heather-oat-terry-2611": "a109b2b420d3",
   "mens-apparel:sunset-henley-in-washed-goldfinch-terry-2607": "299939c22f7c",
   "mens-apparel:sunset-pant-in-washed-indigo-terry-2607": "a1720c254c15",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-100-2601": "2ad29a58fe48",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-51-2601": "8f1ea1e2f650",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-52-2601": "57572384f50c",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-53-2601": "69e76dfe36e4",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-54-2601": "d2942047c15e",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-55-2601": "0718dece13f5",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-56-2601": "cb6fc7aa34a8",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-57-2601": "c299c6263b8f",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-58-2601": "a814adc29092",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-59-2601": "9308d912b485",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-60-2601": "46315333cbae",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-61-2601": "779df22d53ef",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-62-2601": "646bab6f7eb4",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-63-2601": "9ec9c7837be3",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-64-2601": "41bc952f9bd3",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-65-2601": "e11f78e5e8e7",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-66-2601": "a9f9a2f1cb17",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-67-2601": "f64fd1c63999",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-68-2601": "6b7050089a33",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-69-2601": "3260d21e5933",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-70-2601": "509a955cd976",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-71-2601": "dda2efd2a89e",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-72-2601": "8bfac4c98817",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-73-2601": "a253dcf2c098",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-74-2601": "36623d7f9a70",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-75-2601": "289a22c1d7d2",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-76-2601": "da0d6efea5c1",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-77-2601": "d585e7158d6b",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-78-2601": "6da19d7f0b1a",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-79-2601": "1032cf384aa9",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-80-2601": "c71f030279e5",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-81-2601": "2c43e8e33abf",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-82-2601": "ae0c41f7ed01",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-83-2601": "b25c7083b5a6",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-84-2601": "ee07bb12a683",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-85-2601": "52d4f778e2ba",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-86-2601": "f8a69828cc95",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-87-2601": "d6586ceda8b2",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-88-2601": "c98f27f0b63b",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-89-2601": "69e1e878be00",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-90-2601": "1a90c3b534c4",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-91-2601": "f5be850e6620",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-92-2601": "91a71422c12b",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-93-2601": "2273ca9f91c7",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-94-2601": "6df74cca1da1",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-95-2601": "a368759accf8",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-96-2601": "ef6f41d07f01",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-97-2601": "036943457968",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-98-2601": "7de7f128fd7c",
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-99-2601": "8ed4cc05acfe",
+  "mens-apparel:sunset-short-in-heather-oat-terry-2606": "6e6b0b67def8",
+  "mens-apparel:surplus-short-in-navy-reverse-sateen-2603": "a12ecb10c4c5",
   "mens-apparel:tiller-half-zip-in-greyscale-hemp-jaspe-2609": "0fedc196734c",
+  "mens-apparel:topsail-sweater-in-dark-navy-2602": "780b9760bcff",
   "mens-apparel:tour-belt-in-washed-saddle-2606": "1cbc20d8a228",
   "mens-apparel:trench-cardigan-in-dark-forest-rib-linen-2608": "8b66c678565c",
   "mens-apparel:twisted-cuff-in-copper-2701": "316138f57c5e",
   "mens-apparel:utility-shirt-in-navy-corduroy-2611": "e269a104f594",
+  "mens-apparel:valencia-sweater-polo-in-heather-coal-rib-2602": "889069cc2198",
   "mens-apparel:yosemite-shirt-in-buckeye-plaid-2610": "90c791f74936"
  },
  "model": "claude-opus-5-5",
- "prompt": "71f8bca7b2ea",
+ "prompt": "3c93fb49bb04",
  "results": {
   "coastal-apparel:all-good-things-6-panel-hat-pitch-black": {
    "confidence": "low",
@@ -4308,6 +4276,32 @@
    ],
    "question": "Is the Seventyseven Cord fabric a woven corduroy (not a knit cord), and does it contain compact cotton yarns?",
    "reasoning": "Men's corduroy pants of 100% cotton fall in heading 6203 as men's trousers, under subheading 6203.42 for cotton. Corduroy is a woven pile fabric, and the pants are not described as recreational performance outerwear, so the line is 6203.42.45.06 for men's corduroy trousers."
+  },
+  "coastal-apparel:seventyseven-cord-pull-ons-kelp-bloom": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "gender:mens"
+    },
+    {
+     "fact": "Shorts",
+     "quote": "style:Shorts"
+    },
+    {
+     "fact": "Corduroy fabric (woven pile)",
+     "quote": "stretch 12-wale corduroy"
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "fiber content by weight",
+    "confirmation that the corduroy is woven (not knit)",
+    "whether it qualifies as recreational performance outerwear",
+    "whether the cotton yarns are compact yarns"
+   ],
+   "question": "What is the fiber content of the stretch corduroy by weight (e.g., % cotton / % elastane), and is the fabric woven?",
+   "reasoning": "Corduroy is a woven pile fabric, so these men's shorts fall in heading 6203 (men's woven trousers and shorts), and the subheading follows the fiber that predominates by weight. The fiber content is not stated; assuming cotton corduroy that is not recreational performance outerwear, the line is 6203.42.45.51 (men's shorts), but the line becomes 6203.43.90.30 if synthetic fiber predominates."
   },
   "coastal-apparel:seventyseven-cord-utility-shorts-tawny-wood": {
    "confidence": "medium",
@@ -6407,34 +6401,6 @@
    ],
    "question": "Can you confirm the Tom Blake Photo Tee is made of knit (jersey) fabric, and what is its exact fiber content by weight?",
    "reasoning": "A crew neck tee is a T-shirt of heading 6109; the text states cotton and the knit construction is presumed but not stated, and the tag says men's, so it falls under cotton other T-shirts for men. The line is 6109.10.00.12 (brown, so not the all-white line), assuming the fabric is knitted and cotton predominates by weight."
-  },
-  "coastal-apparel:tom-blake-x-outerknown-wave-te-beachwood": {
-   "confidence": "medium",
-   "facts_used": [
-    {
-     "fact": "Cotton fiber",
-     "quote": "Regenerative Organic Certified\u00ae cotton"
-    },
-    {
-     "fact": "Crew neck T-shirt",
-     "quote": "crew neck tee"
-    },
-    {
-     "fact": "Men's garment",
-     "quote": "gender:mens"
-    },
-    {
-     "fact": "Has a printed graphic, so it is not all white",
-     "quote": "seam-to-seam graphic"
-    }
-   ],
-   "hts10": "6109.10.00.12",
-   "missing_facts": [
-    "knit or woven construction",
-    "whether the cotton is 100% or blended (fiber content by weight)"
-   ],
-   "question": "Is this tee knitted (e.g., jersey), and is the fabric 100% cotton by weight?",
-   "reasoning": "A crew neck tee is a T-shirt of heading 6109, which covers knitted garments; the text does not state knit construction, though tees are normally jersey knit. It is made of cotton and tagged men's, and the seam-to-seam graphic means it is not all white, so it falls under 6109.10.00.12, other T-shirts, men's."
   },
   "coastal-apparel:twill-trail-short-deep-olive": {
    "confidence": "medium",
@@ -14763,6 +14729,34 @@
    "question": "What are the pins made of (e.g., enamel on zinc alloy/brass, plastic), and are they plated with any precious metal?",
    "reasoning": "A set of lapel/enamel pins worn as personal adornment is imitation jewelry of heading 7117, and pins of base metal would fall under 7117.19 rather than 7117.90 (other materials). Not chain, religious, or toy jewelry, so the line is 7117.19.90.00, but the pin material is not stated."
   },
+  "mens-apparel:airman-jacket-in-organic-khaki-foundation-twill-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven twill fabric, 100% cotton",
+     "quote": "9-oz. 100% organic cotton twill."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Jacket, unlined, not padded",
+     "quote": "Unlined."
+    },
+    {
+     "fact": "Khaki color, not blue denim or corduroy",
+     "quote": "Organic Khaki Foundation Twill"
+    }
+   ],
+   "hts10": "6201.30.80.51",
+   "missing_facts": [
+    "whether the fabric has a water-resistant treatment meeting the subheading note",
+    "whether it qualifies as recreational performance outerwear"
+   ],
+   "question": "Does the shell fabric have any water-resistant finish or coating, or any features (e.g., taped seams) that would qualify it as recreational performance outerwear?",
+   "reasoning": "A men's unlined cotton twill jacket is woven outerwear of heading 6201 (twill is a woven weave), of cotton in 6201.30. As a non-padded, non-recreational-performance jacket of the anorak/windbreaker/similar type, not corduroy or blue denim, it falls in 6201.30.80.51 (men's, other), assuming it is not water resistant and is not recreational performance outerwear."
+  },
   "mens-apparel:alta-jacket-in-montana-plaid-fleece-2610": {
    "confidence": "medium",
    "facts_used": [
@@ -14790,6 +14784,61 @@
    "question": "Can you confirm the 100% recycled polyester sherpa fleece shell fabric is a knitted (not woven) construction?",
    "reasoning": "A men's jacket of polyester sherpa fleece falls in heading 6101 (men's anoraks/jackets, knitted), because sherpa fleece is normally a knit pile fabric and man-made fiber predominates. Subheading 6101.30.20.10 is the line for men's jackets of man-made fibers containing no leather or wool."
   },
+  "mens-apparel:apres-short-in-sangria-block-print-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Shorts",
+     "quote": "Category: Shorts"
+    },
+    {
+     "fact": "All cotton",
+     "quote": "100% organic cotton"
+    },
+    {
+     "fact": "Made in India",
+     "quote": "Made in India."
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "knit or woven",
+    "whether yarns are compact yarns of 5205 statistical numbers"
+   ],
+   "question": "Is the 6.5-oz organic cotton fabric of the Apres Short woven or knitted?",
+   "reasoning": "Men's shorts of 100% cotton fall in heading 6203 (men's trousers and shorts, not knitted), assuming the 6.5-oz block-printed fabric is woven, which the text does not state; a knit would go to chapter 61 (6103.42). As ordinary non-performance cotton men's shorts without compact yarns, the line is 6203.42.45.51."
+  },
+  "mens-apparel:arlo-sweater-polo-in-oat-texture-knit-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fiber content, cotton predominates",
+     "quote": "85% organic cotton, 15% alpaca."
+    },
+    {
+     "fact": "Coarse gauge indicates fewer than 10 stitches per cm",
+     "quote": "12 gauge yarns."
+    },
+    {
+     "fact": "Knitted construction",
+     "quote": "Texture knit construction on the body and sleeves."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    }
+   ],
+   "hts10": "6110.20.20.10",
+   "missing_facts": [
+    "stitch count per cm in each direction (confirms the 6105 exclusion)"
+   ],
+   "question": "Can you confirm the stitch count per centimeter, horizontally and vertically, for the body fabric of the Arlo Sweater Polo?",
+   "reasoning": "This is a knitted men's polo with a 12-gauge sweater knit. That gauge points to fewer than 10 stitches per cm, so Chapter 61 Note 4 excludes it from heading 6105 and it falls in heading 6110, with cotton (85%) as the predominant fiber. As a men's sweater of cotton, not containing 36% flax, it goes to 6110.20.20.10."
+  },
   "mens-apparel:armor-quarter-zip-in-heather-navy-cotton-hemp-2612": {
    "confidence": "high",
    "facts_used": [
@@ -14815,6 +14864,31 @@
    "question": "",
    "reasoning": "This is a fleece quarter-zip sweatshirt. Fleece is a knit fabric, so it falls in heading 6110, and at 65% cotton it is classified under 6110.20. It contains hemp, not flax, so the flax line does not apply; it goes under 6110.20.20 as a men's sweatshirt, statistical line 6110.20.20.41."
   },
+  "mens-apparel:baja-pullover-in-washed-indigo-terry-2604": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Shell fabric is knit cotton terry",
+     "quote": "14-oz. 100% organic cotton french terry"
+    },
+    {
+     "fact": "Hood lining is knit cotton jersey",
+     "quote": "100% organic cotton slub jersey lined hood"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Sweatshirt category",
+     "quote": "Category: Sweatshirts"
+    }
+   ],
+   "hts10": "6110.20.20.41",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "French terry and slub jersey are knitted fabrics, so this 100% cotton hooded pullover sweatshirt falls in heading 6110, subheading 6110.20 (of cotton), and 6110.20.20 because it has no flax. It is tagged men's and categorized as a sweatshirt, which points to statistical line 6110.20.20.41 (men's sweatshirts)."
+  },
   "mens-apparel:bandana-in-faded-black-stamp-2606": {
    "confidence": "medium",
    "facts_used": [
@@ -14837,6 +14911,34 @@
    ],
    "question": "Is the bandana fabric woven or knitted?",
    "reasoning": "A 20\" x 20\" square bandana is a scarf of the 'shawls, scarves... and the like' type. That is heading 6214 if woven or 6117 if knitted. Bandanas are typically woven cotton, and on that basis it falls under 6214.90.00.10, other textile materials, of cotton. The text does not state the construction, so this needs confirming."
+  },
+  "mens-apparel:boulder-short-in-mushroom-ripstop-2603": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Garment is shorts",
+     "quote": "Category: Shorts"
+    },
+    {
+     "fact": "Shell fabric is predominantly cotton by weight",
+     "quote": "97% organic cotton, 3% spandex"
+    },
+    {
+     "fact": "Ripstop fabric, normally woven",
+     "quote": "Mushroom Ripstop"
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "knit or woven (ripstop implies woven but is not stated)",
+    "whether the yarns are compact yarns of the listed 5205 statistical numbers"
+   ],
+   "question": "Can you confirm the 97% cotton / 3% spandex ripstop shell fabric is woven (not knit), and whether it uses compact cotton yarns?",
+   "reasoning": "Men's shorts of predominantly cotton (97% organic cotton) fall in heading 6203 under subheading 6203.42, assuming ripstop is a woven fabric. With no recreational performance outerwear features stated, they go under 'Other' to 6203.42.45.51, Men's shorts."
   },
   "mens-apparel:breakwater-pant-in-black-indigo-sashiko-2610": {
    "confidence": "medium",
@@ -14865,6 +14967,108 @@
    ],
    "question": "Can you confirm the sashiko fabric is woven (not knit) and whether the cotton yarns are compact-spun yarns?",
    "reasoning": "Heading 6203 covers men's trousers of non-knit fabric; sashiko is a woven cotton fabric and the pant is tagged MENS, 100% cotton, so it falls in 6203.42. It is not recreational performance outerwear, not corduroy or blue denim (black/indigo sashiko), so it goes to 6203.42.45.18, men's trousers, other."
+  },
+  "mens-apparel:breakwater-short-in-brick-chambray-2603": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fabric is 100% cotton chambray (a woven fabric)",
+     "quote": "9.5-oz. 100% organic cotton chambray."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Garment is shorts",
+     "quote": "Category: Shorts"
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "whether the fabric contains compact yarns of the 5205 statistical numbers listed"
+   ],
+   "question": "Is the chambray fabric made with compact (compact-spun) cotton yarns?",
+   "reasoning": "Chambray is a woven cotton fabric, so these men's shorts fall under heading 6203 (men's woven trousers and shorts), subheading 6203.42 for cotton. Nothing suggests recreational performance outerwear or down content, so the line is 6203.42.45.51, men's shorts, assuming the yarns are not the compact yarns listed in 6203.42.45.03."
+  },
+  "mens-apparel:brody-sweater-tee-in-espresso-stripe-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Knitted construction, sweater-type yarn gauge",
+     "quote": "14 gauge yarns"
+    },
+    {
+     "fact": "Ribbed bottom opening, not a hemmed T-shirt bottom",
+     "quote": "1x1 rib on neck, sleeve and bottom opening"
+    },
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    }
+   ],
+   "hts10": "6110.20.20.69",
+   "missing_facts": [
+    "stitch count per 2 cm in the horizontal and vertical directions",
+    "whether the panels are knit to shape (statistical note 6)",
+    "sleeve length"
+   ],
+   "question": "What is the stitch count per 2 cm (horizontal and vertical) on the Brody Sweater Tee body fabric, and are its panels knit to shape or cut from knit fabric?",
+   "reasoning": "This is a knitted cotton top with a 1x1 rib at the bottom opening rather than a hemmed bottom, which points to heading 6110 (sweaters, pullovers and similar) over the T-shirts of 6109; 100% cotton places it in 6110.20.20. At 14 gauge it likely exceeds the coarse-stitch threshold for the statistical 'sweaters' lines, so the men's 'other' line 6110.20.20.69 applies unless the panels are knit to shape under statistical note 6 (which would give .67)."
+  },
+  "mens-apparel:button-down-polo-in-gulf-stream-herringbone-2604": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton."
+    },
+    {
+     "fact": "Knit construction",
+     "quote": "Herringbone knit construction on the body and sleeves."
+    },
+    {
+     "fact": "Has a collar (shirt, not T-shirt)",
+     "quote": "Flat rib knit collar."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted polo shirt for men with a collar, so it falls under heading 6105 (men's or boys' shirts, knitted or crocheted) rather than 6109 T-shirts. Being 100% cotton and men's sized, it goes on line 6105.10.00.10."
+  },
+  "mens-apparel:bywater-polo-in-natural-knit-stripe-2604": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Knitted pique construction",
+     "quote": "7-oz. 100% organic cotton pique."
+    },
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Polo shirt with collar, short sleeves",
+     "quote": "1x1 flat knit rib on collar and sleeve opening."
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a knitted cotton polo shirt for men, so it falls in heading 6105 (men's or boys' shirts, knitted or crocheted) under 6105.10 because it is of cotton. The men's sizing (XS-36 through XXL-46) and the MENS tag place it on the men's statistical line, 6105.10.00.10."
   },
   "mens-apparel:cadet-shirt-in-rainfall-cotton-hemp-twill-2612": {
    "confidence": "medium",
@@ -14951,6 +15155,31 @@
    "question": "Is the denim woven from compact (compact-spun) cotton yarns of the kind classified in 5205.4x.0021?",
    "reasoning": "Denim is a woven fabric, and the trousers are tagged MENS and made of 100% organic cotton, so they fall in heading 6203 as men's woven trousers of cotton (6203.42). They are not recreational performance outerwear and are made of indigo blue denim, which points to the other/men's trousers/blue denim line 6203.42.45.11; this assumes the yarns are not the compact yarns listed in .03."
   },
+  "mens-apparel:canal-popover-in-rinsed-indigo-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Knitted fabric, all cotton",
+     "quote": "10-oz. 100% cotton textured stripe knit."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Shirt features: placket and collar stand",
+     "quote": "Three button half placket with collar stand."
+    },
+    {
+     "fact": "Button cuffs",
+     "quote": "Adjustable button cuff."
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [],
+   "question": "Is the 10-oz cotton knit the main outer fabric of the shirt, with the woven chambray used only as interior trim?",
+   "reasoning": "This is a men's knitted shirt with a collar stand, a half button placket, button cuffs and patch pockets, so it falls in heading 6105 as a knitted men's shirt rather than a pullover of 6110. Its outer knit fabric is 100% cotton, which gives 6105.10.00, and the men's statistical suffix gives .10."
+  },
   "mens-apparel:carnegie-pant-in-fatigue-olive-washed-moleskin-2611": {
    "confidence": "medium",
    "facts_used": [
@@ -15006,6 +15235,33 @@
    "question": "Is the cotton moleskin shell a woven fabric, and has it been given any water-resistant coating or treatment?",
    "reasoning": "Heading 6201 covers this men's bomber jacket, a windbreaker-type article made of woven cotton moleskin (moleskin is a woven fabric, and the rib trim is only trim), so subheading 6201.30 for cotton applies. As a men's non-down, non-corduroy, non-denim jacket in the 'Other' anorak/windbreaker group, it falls under 6201.30.80.51; this assumes it is not water resistant and not recreational performance outerwear."
   },
+  "mens-apparel:conrad-shirt-in-navy-pigeon-foulard-pincord-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Fabric is 100% cotton corduroy",
+     "quote": "4.5-oz. 100% organic cotton corduroy"
+    },
+    {
+     "fact": "Camp collar shirt, not a dress shirt",
+     "quote": "Camp collar (no collar stand) meant to be worn open"
+    }
+   ],
+   "hts10": "6205.20.20.36",
+   "missing_facts": [
+    "whether the fabric contains compact yarns (statistical line 6205.20.20.03)"
+   ],
+   "question": "Is the cotton corduroy fabric made with compact (compact-spun) yarns?",
+   "reasoning": "The garment is a men's shirt of woven 100% cotton corduroy, so it falls in heading 6205 (men's or boys' shirts, not knitted) and subheading 6205.20 (of cotton). It is a camp-collar casual shirt, not a dress shirt, so it takes the Other > Corduroy > Men's line, 6205.20.20.36; this assumes the fabric does not contain compact yarns, which would move it to 6205.20.20.03."
+  },
   "mens-apparel:corp-jacket-in-heather-olive-wool-2611": {
    "confidence": "low",
    "facts_used": [
@@ -15034,6 +15290,58 @@
    ],
    "question": "Is the shell fabric woven, and does the jacket have any recreational-performance features such as taped seams, water-resistant treatment, or adjustable hood/cuffs?",
    "reasoning": "The shell is a woven herringbone (chapter 62) men's padded jacket whose outer fabric is predominantly wool (70% wool, 30% nylon), so it falls in heading 6201 and subheading 6201.20. As a padded, rib-trimmed jacket rather than an overcoat, it likely goes under the anorak/windbreaker-type 'other' line 6201.20.29, but the 10-digit suffix was not shown and should be verified against the full schedule."
+  },
+  "mens-apparel:cotton-hemp-polo-in-faded-black-2606": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Knit construction",
+     "quote": "Product type: Knits"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "70% organic cotton, 30% hemp"
+    },
+    {
+     "fact": "Polo shirt with placket",
+     "quote": "Two button placket."
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A men's polo shirt sold under the \"Knits\" product type with a two-button placket falls in heading 6105 as a men's knitted shirt, and cotton predominates by weight (70% organic cotton, 30% hemp). It is therefore classified as a men's cotton shirt, 6105.10.00.10."
+  },
+  "mens-apparel:cotton-hemp-tee-in-heather-oat-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Knitted construction",
+     "quote": "Product type: Knits"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "70% organic cotton, 30% hemp"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Colorway is heather oat, not all white",
+     "quote": "The Cotton Hemp Tee in Heather Oat"
+    }
+   ],
+   "hts10": "6109.10.00.12",
+   "missing_facts": [
+    "confirmation that the garment is not all white (tags say \"Color:White\" but the colorway is Heather Oat)"
+   ],
+   "question": "Is the Heather Oat tee an all-white garment, or is it a heathered oat color?",
+   "reasoning": "This is a knitted T-shirt under heading 6109, and cotton predominates by weight (70% cotton, 30% hemp), so it falls in 6109.10.00. It is tagged men's and the Heather Oat colorway is not all white, so it goes to the other men's T-shirts line, 6109.10.00.12."
   },
   "mens-apparel:cpo-overshirt-in-ash-basketweave-wool-2612": {
    "confidence": "medium",
@@ -15119,6 +15427,31 @@
    "question": "Is the Denver Plaid flannel yarn-dyed with two or more colors in the warp and/or filling (not printed), and is the fabric napped (brushed)?",
    "reasoning": "A men's long-sleeve shirt of woven 100% cotton flannel falls in heading 6205, subheading 6205.20 (of cotton), other than certified hand-loomed. As a plaid flannel with a button-flap chest pocket rather than a dress shirt, it is not corduroy and has two or more colors in the warp and/or filling, and flannel is napped, giving 6205.20.20.47."
   },
+  "mens-apparel:crawford-beanie-in-deep-sea-twist-2601": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content is entirely cotton",
+     "quote": "100% organic cotton."
+    },
+    {
+     "fact": "Knitted construction indicated by gauge and stitch",
+     "quote": "5 gauge."
+    },
+    {
+     "fact": "Seed stitch knit with rib edge",
+     "quote": "1x1 rib at bottom opening"
+    },
+    {
+     "fact": "Product is a beanie (covers crown), adult men's",
+     "quote": "beanie"
+    }
+   ],
+   "hts10": "6505.00.15.40",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A beanie is headgear of heading 6505. Its knit construction (5 gauge, seed stitch, rib) and 100% cotton content place it in 6505.00.15 knitted cotton, and as adult headgear covering the crown it falls under statistical line 6505.00.15.40 Other."
+  },
   "mens-apparel:crawford-crew-sweater-in-burgundy-twist-2610": {
    "confidence": "high",
    "facts_used": [
@@ -15198,6 +15531,62 @@
    "question": "Is the Beachwood Check pattern woven from different-colored yarns (yarn-dyed) rather than printed, and is the twill brushed or napped on either face?",
    "reasoning": "Heading 6205 fits: this is a men's woven, 100% cotton long-sleeve overshirt with a collar, button front and chest pockets, a shirt rather than a jacket of heading 6201. A \"check\" pattern implies two or more colors in the warp and/or filling, it is not a dress shirt, and nothing says it is napped, so the line is 6205.20.20.51 (men's, other)."
   },
+  "mens-apparel:davis-shirt-in-navy-floral-embroidery-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Fiber content",
+     "quote": "100% organic cotton"
+    },
+    {
+     "fact": "Camp collar shirt, not a dress shirt",
+     "quote": "Camp collar (no collar stand) meant to be worn open."
+    }
+   ],
+   "hts10": "6205.20.20.67",
+   "missing_facts": [
+    "whether the ground fabric is yarn-dyed with two or more colors in warp and/or filling",
+    "whether the fabric contains compact yarns"
+   ],
+   "question": "Is the base fabric a solid-color (piece-dyed) navy cotton with the floral embroidered on top, or is it woven from two or more colors of yarn in the warp or filling, and does it use compact-spun yarns?",
+   "reasoning": "Heading 6205 applies because this is a men's woven shirt (product type \"Wovens\", tagged MENS) of 100% cotton, so it falls in 6205.20.20; a camp-collar shirt meant to be worn open is not a dress shirt. The 6205.20.20.67 line (men's, other, not yarn-dyed) assumes a solid navy ground fabric with surface embroidery, not two or more colors in the warp or filling, and no compact yarns."
+  },
+  "mens-apparel:dean-jacket-in-dark-spruce-twill-2603": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Shell is a cotton-predominant twill (woven)",
+     "quote": "74% organic cotton, 26% recycled nylon twill"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Jacket with zip front and elastic cuffs and hem, windbreaker-type",
+     "quote": "Encased elastic at cuff and bottom opening."
+    },
+    {
+     "fact": "Full separating zipper",
+     "quote": "YKK two way separating zipper."
+    }
+   ],
+   "hts10": "6201.30.80.51",
+   "missing_facts": [
+    "whether the fabric meets the water-resistance standard of additional U.S. note 2 to chapter 62",
+    "whether it qualifies as recreational performance outerwear (sealed seams, etc.)"
+   ],
+   "question": "Has the shell fabric been tested as water resistant (AATCC 35), or does the jacket have any treatment or features that would qualify it as water-resistant or recreational performance outerwear?",
+   "reasoning": "A men's twill jacket with a zip front and elasticated cuffs and hem is a windbreaker-type jacket of heading 6201. Twill is a woven construction, and the shell is 74% cotton, so it falls in 6201.30. With no claim of recreational performance outerwear, water resistance, or down, it goes to 'Other' and then men's other, 6201.30.80.51."
+  },
   "mens-apparel:deck-tote-in-navy-twill-2607": {
    "confidence": "medium",
    "facts_used": [
@@ -15252,6 +15641,33 @@
    ],
    "question": "Is the denim woven from compact (compact-spun) cotton yarns, and is the warp dyed blue indigo or black?",
    "reasoning": "Men's denim jeans of 100% cotton are men's trousers of cotton in heading 6203 (denim is a woven fabric), subheading 6203.42.45 (not recreational performance outerwear). The shown lines list 6203.42.45.18 as \"Other\" men's trousers rather than .16, but because this is black denim rather than blue denim, the best fit among the lines shown is 6203.42.45.18; the hts10 field should read 6203.42.45.18."
+  },
+  "mens-apparel:dispatch-shirt-in-smoked-olive-broken-twill-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "All-cotton fabric",
+     "quote": "100% organic cotton broken twill"
+    },
+    {
+     "fact": "Piece-dyed after sewing, so it is a single color rather than multiple yarn colors",
+     "quote": "Garment dyed and washed"
+    }
+   ],
+   "hts10": "6205.20.20.67",
+   "missing_facts": [
+    "whether the fabric contains compact yarns of the type listed in statistical reporting number 5205.4x.0021"
+   ],
+   "question": "Does the cotton broken twill fabric for this shirt use compact (compact-spun) yarns?",
+   "reasoning": "This is a men's woven shirt of 100% cotton, so it falls in heading 6205, subheading 6205.20 (other than hand-loomed). It is a garment-dyed single-color work-style shirt with chest pockets, not a dress shirt, not corduroy and not yarn-dyed in multiple colors, so it goes to men's other, 6205.20.20.67."
   },
   "mens-apparel:division-shirt-in-black-cherry-2610": {
    "confidence": "medium",
@@ -15365,6 +15781,34 @@
    ],
    "question": "What is the total weight of the finished vest and the weight of the down fill, and is the cotton fabric wax-impregnated to the point of being a coated/impregnated fabric (heading 5907)?",
    "reasoning": "This men's down vest has a woven cotton ripstop shell, so it falls in heading 6201 as a padded, sleeveless jacket of cotton. On the stated weights (5 oz of goose down against roughly 3.5 oz of cotton, 3 oz of leather and a nylon lining), down is very likely 10 percent or more of the garment by weight, which gives 6201.30.60.00; this assumes it is not recreational performance outerwear (6201.30.30.00) and that the waxed fabric is not a heading 5907 fabric, which would move it to 6210."
+  },
+  "mens-apparel:drift-boardshort-in-ivory-floral-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Garment is a board short (swim short) with drainage eyelets",
+     "quote": "Side seam pockets with stitched eyelets for drainage."
+    },
+    {
+     "fact": "Fiber is 100% synthetic polyester",
+     "quote": "5-oz. 100% recycled polyester."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Category is shorts",
+     "quote": "Category: Shorts"
+    }
+   ],
+   "hts10": "6211.11.10.10",
+   "missing_facts": [
+    "knit or woven",
+    "whether marketed/designed as swimwear (e.g., brief liner) vs. general walk shorts"
+   ],
+   "question": "Is the Drift Board Short fabric woven or knit, and is it designed and marketed as swimwear for use in water?",
+   "reasoning": "Board shorts are men's swimwear; swimwear is excluded from heading 6203 and falls in heading 6211 if woven, or 6112 if knit. Being 100% recycled polyester (man-made fiber) and men's, they go to 6211.11.10.10, assuming a woven construction, which the text does not state."
   },
   "mens-apparel:drover-jacket-in-bourbon-suede-2611": {
    "confidence": "high",
@@ -15570,6 +16014,62 @@
    "question": "Is the cotton broken twill fabric made from compact (compact-spun) yarns?",
    "reasoning": "These are men's cotton trousers made of twill, a woven fabric, so they fall under heading 6203 and subheading 6203.42 (of cotton). They are not recreational performance outerwear and are neither corduroy nor blue denim, so the line is 6203.42.45.18, men's trousers, other, unless the yarns are compact yarns (which would give .03)."
   },
+  "mens-apparel:foundry-shirt-in-brick-chambray-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton chambray"
+    },
+    {
+     "fact": "Chambray weave, typically different-colored warp and filling yarns",
+     "quote": "Construction: Chambray"
+    }
+   ],
+   "hts10": "6205.20.20.51",
+   "missing_facts": [
+    "whether the warp and filling yarns are different colors (yarn-dyed chambray) or the fabric is piece-dyed",
+    "whether the shirt meets the dress-shirt statistical definition (collar with collar band, tailored cuffs, tail)",
+    "whether the fabric is napped"
+   ],
+   "question": "Is this chambray woven with differently colored warp and filling yarns, and does the shirt have a collar attached to a collar band (dress-shirt style)?",
+   "reasoning": "Heading 6205 covers men's woven shirts, and subheading 6205.20 applies because the shirt is 100% cotton (the woven chambray rules out chapter 61). Chambray is normally woven with a colored warp and a white filling, which points to the 'two or more colors' branch, and the 'Other' (non-dress, non-corduroy, non-napped) men's line is 6205.20.20.51."
+  },
+  "mens-apparel:fremont-jacket-in-rinsed-indigo-dobby-denim-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fabric is denim (woven)",
+     "quote": "Rinsed Indigo Dobby Denim"
+    },
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "14-oz. 100% organic cotton."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Unlined, not padded",
+     "quote": "Unlined."
+    }
+   ],
+   "hts10": "6201.30.80.31",
+   "missing_facts": [
+    "confirmation the garment is not treated or marketed as water resistant or recreational performance outerwear"
+   ],
+   "question": "Can you confirm that the Fremont Jacket has no water-resistant treatment and is not designed as recreational performance outerwear?",
+   "reasoning": "A men's denim jacket is woven outerwear (denim is a woven twill/dobby fabric) of 100% cotton, so it falls in heading 6201 (men's anoraks, windbreakers and similar jackets) as a cotton jacket rather than a tailored suit-type jacket of 6203. It is an unlined, non-padded jacket that is not shown to be water resistant or recreational performance outerwear, so it goes to 6201.30.80, and as blue denim for men to 6201.30.80.31."
+  },
   "mens-apparel:glacier-shirt-in-topsoil-corded-denim-2610": {
    "confidence": "medium",
    "facts_used": [
@@ -15664,6 +16164,61 @@
    "question": "What are the Bolt patches made of: are they embroidered on a fabric backing (and if so, what fiber, such as cotton or polyester), woven, printed, or made of PVC or leather?",
    "reasoning": "Patches of this kind are usually embroidered textile motifs/badges of heading 5810, but the text does not state that they are embroidered, what fiber they are made of, or even that they are textile. Assuming embroidered man-made fiber badges, the line is 5810.92.10.00; cotton embroidery would go to 5810.91.00, and woven non-embroidered patches to 5807.10."
   },
+  "mens-apparel:gulf-shirt-in-washed-indigo-twill-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Woven construction",
+     "quote": "Product type: Wovens"
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "60% cotton, 40% lyocell twill"
+    },
+    {
+     "fact": "Short-sleeve camp shirt, not a dress shirt",
+     "quote": "camp shirt"
+    }
+   ],
+   "hts10": "6205.20.20.51",
+   "missing_facts": [
+    "whether the warp and filling yarns are different colors (yarn-dyed indigo warp) or the fabric is piece-dyed",
+    "whether the fabric contains compact yarns"
+   ],
+   "question": "Is the indigo twill woven with indigo-dyed warp yarns and undyed or differently colored filling yarns (like denim), or is the fabric piece-dyed a single color, and does it contain compact-spun yarns?",
+   "reasoning": "This is a men's woven short-sleeve camp shirt of 60% cotton and 40% lyocell, so cotton predominates and it falls in heading 6205, subheading 6205.20.20 (not a dress shirt, not corduroy). I chose .51 on the assumption that the indigo twill is woven like denim, with an indigo warp and an undyed filling (two colors); if the fabric is piece-dyed in a single color, the line is 6205.20.20.67."
+  },
+  "mens-apparel:haight-jacket-in-light-wash-hemp-denim-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fiber content, cotton predominates",
+     "quote": "89% organic cotton, 11% hemp denim"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Blue color denim",
+     "quote": "Light Wash Hemp Denim"
+    },
+    {
+     "fact": "Outerwear jacket",
+     "quote": "Product type: Outerwear"
+    }
+   ],
+   "hts10": "6201.30.50.31",
+   "missing_facts": [
+    "whether the jacket meets the recreational performance outerwear criteria (6201.30.50 vs 6201.30.80)"
+   ],
+   "question": "Does the Haight Jacket have any recreational performance outerwear features (e.g., taped seams, articulated elbows, storm flaps, weather-resistant treatments), or is it a plain fashion denim jacket?",
+   "reasoning": "A men's jacket of woven denim (89% cotton predominating) falls in heading 6201 as a men's windbreaker-type jacket of cotton, subheading 6201.30. As a non-water-resistant, unpadded blue denim jacket it goes to 6201.30.50.31 (recreational performance outerwear lines are unlikely to apply), though some broker review is warranted on whether it falls under 6201.30.50 versus 6201.30.80."
+  },
   "mens-apparel:hammered-cuff-in-brass-2611": {
    "confidence": "medium",
    "facts_used": [
@@ -15742,6 +16297,34 @@
    ],
    "question": "What is the overall fiber content by weight of the complete garment, as percentages of wool and cotton?",
    "reasoning": "This is a knitted (double jersey, 5 gauge) men's sweater hoodie, so it falls in heading 6110. The fiber statement is ambiguous: a 100% wool face and a 70% organic cotton interior could make cotton predominate by weight overall, which would move it to 6110.20.20.10. Pending the overall fiber breakdown, the best line is the wool men's sweater line 6110.11.00.15."
+  },
+  "mens-apparel:hawthorne-shirt-in-fennel-block-print-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Fiber content",
+     "quote": "100% organic cotton"
+    },
+    {
+     "fact": "Not a dress shirt; color comes from printing, not multicolored yarns",
+     "quote": "Camp collar (no collar stand) meant to be worn open"
+    }
+   ],
+   "hts10": "6205.20.20.67",
+   "missing_facts": [
+    "whether the fabric is certified hand-loomed (6205.20.10.00)",
+    "whether the fabric contains compact yarns (6205.20.20.03)"
+   ],
+   "question": "Is the fabric of the Hawthorne Shirt woven on a hand loom with an India hand-loomed certification, and does it use compact-spun yarns?",
+   "reasoning": "This is a men's woven (not knitted) shirt of 100% cotton, so it falls in heading 6205 and subheading 6205.20. It is a camp-collar shirt rather than a dress shirt, and it is block-printed rather than yarn-dyed or corduroy, so the line is Other, Men's, Other: 6205.20.20.67."
   },
   "mens-apparel:highline-pant-in-topsoil-donegal-moon-wool-2610": {
    "confidence": "medium",
@@ -15881,6 +16464,27 @@
    "question": "Is the cotton twill fabric for the Ledge Shirt made with compact (compact-spun) yarns?",
    "reasoning": "Heading 6205 covers men's woven (not knitted) shirts, and the shirt is 100% cotton twill, so it falls under 6205.20.20. It is a garment-dyed, single-color, non-corduroy work-style shirt with chest pockets rather than a dress shirt, which points to the line for other men's shirts, 6205.20.20.67."
   },
+  "mens-apparel:legend-in-grey-smoke-2601": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Product is sunglasses",
+     "quote": "sunglasses"
+    },
+    {
+     "fact": "Lenses are tinted UV glass",
+     "quote": "Tempered mineral glass UV lenses."
+    },
+    {
+     "fact": "Frame material is acetate",
+     "quote": "Crafted with hand polished acetate."
+    }
+   ],
+   "hts10": "9004.10.00.00",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "Heading 9004 covers spectacles, goggles and the like, and these are sunglasses with tinted UV mineral glass lenses in acetate frames. They fall in subheading 9004.10.00.00, sunglasses, which has no further statistical breakout."
+  },
   "mens-apparel:long-haul-jacket-in-faded-black-washed-moleskin-2610": {
    "confidence": "medium",
    "facts_used": [
@@ -16011,6 +16615,34 @@
    ],
    "question": "What is the stitch count of the body fabric, in stitches per 2 cm horizontally and stitches per cm in each direction, and are the body panels knit to shape (fully fashioned) or cut and sewn?",
    "reasoning": "This is a men's knitted cotton top. At 12 gauge it likely has fewer than 10 stitches per cm, which Chapter 61 note 4 excludes from shirt heading 6105, so it falls under heading 6110, of cotton (6110.20.20). The men's sweater line (.10) applies only if the stitch count is 9 or fewer per 2 cm horizontally; otherwise it is men's \"other\" (.67 knit to shape or .69)."
+  },
+  "mens-apparel:longshore-jacket-in-tobacco-chipped-canvas-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fiber content is 100% cotton",
+     "quote": "12.5-oz. 100% organic cotton canvas."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Outerwear jacket",
+     "quote": "Product type: Outerwear"
+    },
+    {
+     "fact": "Unlined and not padded",
+     "quote": "Unlined."
+    }
+   ],
+   "hts10": "6201.30.80.51",
+   "missing_facts": [
+    "whether the fabric is water resistant per Additional U.S. Note 2 to chapter 62",
+    "whether the jacket qualifies as recreational performance outerwear"
+   ],
+   "question": "Has the canvas been given any water-resistant treatment or coating, and does the jacket have any recreational performance features such as taped seams or water-resistant zippers?",
+   "reasoning": "This is a men's woven (canvas) outerwear jacket of 100% cotton, so it falls in heading 6201, subheading 6201.30, as a jacket similar to a windbreaker rather than an overcoat or a 6203 suit-type jacket. Nothing indicates recreational performance features, water resistance, padding, corduroy or blue denim, so it goes to men's other, 6201.30.80.51."
   },
   "mens-apparel:magoos-pin-set-2606": {
    "confidence": "medium",
@@ -16266,6 +16898,33 @@
    "question": "Is the Milton Overshirt cut and sized to be worn over a shirt or sweater as a jacket, or is it a shirt worn next to the body? Please also confirm whether the denim was woven with different-colored warp and filling yarns before garment dyeing.",
    "reasoning": "This is a men's woven cotton garment (denim is a woven fabric) marketed as outerwear. Heavyweight shirt-jackets with outerwear features fall under heading 6201 instead of 6205 shirts, which gives 6201.30.80.51 (men's, other than blue denim, not water resistant). The heading is uncertain because CBP's shirt-jacket factors could point to 6205.20.20 instead."
   },
+  "mens-apparel:monterey-sweater-polo-in-vintage-white-crochet-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton."
+    },
+    {
+     "fact": "Coarse gauge, fewer than 10 stitches per cm",
+     "quote": "5 gauge yarns."
+    },
+    {
+     "fact": "Ribbed bottom band, which excludes heading 6105",
+     "quote": "1x1 rib on sleeve and bottom opening."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    }
+   ],
+   "hts10": "6110.20.20.10",
+   "missing_facts": [
+    "actual stitch count per 2 cm, to confirm the sweater statistical line"
+   ],
+   "question": "Can you confirm the stitch count of the crochet body fabric (stitches per 2 cm, horizontally and vertically)?",
+   "reasoning": "This is a men's knitted/crocheted top of 100% cotton, but it falls in heading 6110 rather than 6105: Chapter 61 Note 4 excludes from 6105 garments with a ribbed bottom band or fewer than 10 stitches per linear cm, and a 5-gauge crochet is far coarser than that. The very coarse stitch count also meets the statistical definition of a sweater, so the line is 6110.20.20.10, men's cotton sweaters."
+  },
   "mens-apparel:newton-sweater-polo-in-burgundy-birdseye-merino-2608": {
    "confidence": "medium",
    "facts_used": [
@@ -16319,6 +16978,33 @@
    ],
    "question": "What is the stitch count per centimeter, measured horizontally and vertically, on the body fabric of the Nichols Polo? We need this to confirm whether it is classified as a sweater or as a knit shirt.",
    "reasoning": "A men's knit polo sold as a sweater (12 gauge, jersey body, ribbed cuffs and bottom) is a sweater-type garment of heading 6110 rather than a shirt of 6105, and at 95% cotton it falls in 6110.20, Other (no flax). The statistical line for men's sweaters is 6110.20.20.10, though a lightweight 12-gauge polo could be treated as a knit shirt (6105.10.00.10) if it does not meet the sweater criteria in the chapter 61 statistical notes."
+  },
+  "mens-apparel:north-shore-knit-shirt-in-heather-navy-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Sold as a knit garment",
+     "quote": "The North Shore Knit Shirt"
+    },
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Shirt features: chest pockets and buttoned cuffs",
+     "quote": "Adjustable button cuff."
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [
+    "knit or woven (herringbone is usually a woven twill structure, which would move this to chapter 62)"
+   ],
+   "question": "Is the double-faced herringbone fabric of this shirt actually knitted (e.g., a jacquard or double knit), or is it a woven fabric?",
+   "reasoning": "Heading 6105 covers men's knitted shirts; this is a men's button-cuff shirt with chest pockets, sold as a knit, of 100% cotton, so it falls under 6105.10. The men's statistical line is 6105.10.00.10."
   },
   "mens-apparel:ojai-jacket-in-rust-check-harris-tweed-wool-2611": {
    "confidence": "medium",
@@ -16508,6 +17194,109 @@
    ],
    "question": "Is the overshirt cut and sized to be worn as outerwear over another shirt, and do the two front pockets sit at or below the waist?",
    "reasoning": "This is a woven men's garment of hemp-predominant fabric (55% hemp), so it falls under 'other textile materials' in chapter 62. The heavy 12-oz canvas, snap front and oversized pockets point toward a shirt-jacket under heading 6201 (6201.90.69.60, not subject to cotton restraints because hemp predominates), but if it is treated as a shirt the line would be 6205.90.40.40."
+  },
+  "mens-apparel:pacific-polo-in-rinsed-indigo-pique-2604": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% organic cotton pique"
+    },
+    {
+     "fact": "Knitted construction",
+     "quote": "Product type: Knits"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Polo shirt with placket and collar",
+     "quote": "Three button placket."
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A knitted cotton pique polo with a three-button placket and rib collar is a men's knitted shirt of heading 6105, and being 100% cotton it falls in 6105.10.00. The product is tagged MENS and sized in men's chest sizes (36-46), so the statistical line is 6105.10.00.10, Men's."
+  },
+  "mens-apparel:painter-pant-in-seeded-natural-chipped-canvas-2601": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven cotton canvas shell, 100% cotton",
+     "quote": "12.5-oz. 100% organic cotton canvas."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Trousers",
+     "quote": "Category: Pants"
+    },
+    {
+     "fact": "Natural canvas, not denim or corduroy",
+     "quote": "Seeded Natural Chipped Canvas"
+    }
+   ],
+   "hts10": "6203.42.45.18",
+   "missing_facts": [
+    "whether the yarn is compact yarn of the kinds described in 5205.42\u20135205.47 .0021"
+   ],
+   "question": "Is the cotton canvas woven from compact (compact-spun) yarns?",
+   "reasoning": "Canvas is a woven fabric and the pant is tagged MENS and made of 100% cotton, so it falls in heading 6203 as men's woven cotton trousers in subheading 6203.42. It is not recreational performance outerwear, contains no down, and is plain canvas rather than corduroy or blue denim, which gives 6203.42.45.18, men's other trousers."
+  },
+  "mens-apparel:piston-jacket-in-coal-corduroy-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fabric is cotton corduroy, a woven pile fabric",
+     "quote": "8.5-oz. 100% organic cotton corduroy."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Zip-front outerwear jacket",
+     "quote": "YKK two way separating zipper"
+    },
+    {
+     "fact": "Unlined, no down",
+     "quote": "Unlined."
+    }
+   ],
+   "hts10": "6201.30.80.21",
+   "missing_facts": [
+    "whether the garment meets the recreational performance outerwear criteria (would move it to 6201.30.50.21)",
+    "whether the fabric is water resistant per Additional U.S. Note"
+   ],
+   "question": "Does this jacket have any water-resistant treatment or performance features such as taped seams or elasticized cuffs that would qualify it as recreational performance outerwear?",
+   "reasoning": "A men's unlined cotton corduroy zip jacket is a woven (corduroy) men's jacket of heading 6201, not a suit-type jacket of 6203, and 100% cotton puts it in 6201.30. As a jacket of the windbreaker type that is neither down-filled nor shown to be water resistant or recreational performance outerwear, it falls under 'Other' 6201.30.80, corduroy line 6201.30.80.21."
+  },
+  "mens-apparel:pleated-short-in-organic-field-khaki-twill-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Fabric is 100% cotton twill, a woven construction",
+     "quote": "9-oz. 100% organic cotton twill."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Garment is shorts",
+     "quote": "Category: Shorts"
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "whether the fabric contains compact yarns of the listed 5205 statistical numbers"
+   ],
+   "question": "Is the cotton twill woven from compact (compact-spun) yarns of the type described in statistical reporting numbers 5205.42.0021\u20135205.47.0021?",
+   "reasoning": "The shorts are men's cotton twill shorts; twill is a woven fabric, so they fall in heading 6203 (men's woven shorts) under 6203.42 (of cotton). With no indication of recreational performance outerwear, down, or compact yarns, the line is 6203.42.45.51, men's shorts."
   },
   "mens-apparel:portola-sweater-jacket-in-midnight-merino-2608": {
    "confidence": "medium",
@@ -16786,6 +17575,57 @@
    "question": "Is the denim dyed black throughout, with no indigo or blue warp yarns, and does the fabric have any water-resistant treatment?",
    "reasoning": "A men's unlined woven cotton denim jacket with a tack-button front is a jacket of the windbreaker/similar-articles type under heading 6201. It is not a suit-type jacket of 6203, so it falls in 6201.30 (cotton), other than recreational performance outerwear. Because the denim is black rather than blue, it goes to Other, men's, 6201.30.80.51."
   },
+  "mens-apparel:schooner-tote-in-seeded-natural-chipped-canvas-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Product is a tote bag",
+     "quote": "The Schooner Tote"
+    },
+    {
+     "fact": "Outer surface is entirely cotton canvas",
+     "quote": "12.5-oz. 100% organic cotton canvas."
+    },
+    {
+     "fact": "Handbag-style construction with handles, a zipper and pockets",
+     "quote": "Double layer handles with \"X\" stitch reinforcement."
+    }
+   ],
+   "hts10": "4202.22.45.00",
+   "missing_facts": [
+    "bag dimensions and intended use (handbag vs. travel, shopping or sports bag)"
+   ],
+   "question": "What are the tote's dimensions, and is it marketed as an everyday handbag/tote or as a travel, gym or shopping bag?",
+   "reasoning": "A tote of 100% cotton canvas falls in heading 4202 as a handbag-type container with an outer surface of textile material. Cotton is a vegetable fiber and the canvas is not pile, tufted or braid, so the line is 4202.22.45.00."
+  },
+  "mens-apparel:scout-short-in-burnt-olive-ripstop-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Garment type is shorts",
+     "quote": "Category: Shorts"
+    },
+    {
+     "fact": "Cotton predominates by weight in the shell",
+     "quote": "97% organic cotton, 3% spandex"
+    },
+    {
+     "fact": "Ripstop fabric, which is ordinarily woven",
+     "quote": "Burnt Olive Ripstop"
+    }
+   ],
+   "hts10": "6203.42.45.51",
+   "missing_facts": [
+    "knit or woven construction of the shell fabric (ripstop implies woven but it is not stated)",
+    "whether the fabric contains compact yarns of the kind listed in statistical line 6203.42.45.03"
+   ],
+   "question": "Is the 97% cotton/3% spandex ripstop shell fabric woven or knit, and is it made with compact-spun cotton yarns?",
+   "reasoning": "These are men's shorts of a cotton-predominant ripstop fabric, so they fall in heading 6203, subheading 6203.42 (of cotton); ripstop is ordinarily a woven fabric, but the text does not state knit or woven. As ordinary shorts, not recreational performance outerwear, they fall under 'Other' at 6203.42.45, statistical line .51 for men's shorts."
+  },
   "mens-apparel:seafarer-beanie-in-atlantic-blue-donegal-2611": {
    "confidence": "high",
    "facts_used": [
@@ -16907,6 +17747,59 @@
    "question": "",
    "reasoning": "A hand-knitted, 100% wool zip-front sweater with a shawl collar is a knitted sweater of heading 6110, and wool puts it in 6110.11.00. It is tagged MENS and sized as men's chest sizes, so the line is the men's sweaters statistical line, 6110.11.00.15."
   },
+  "mens-apparel:shifter-jacket-in-dark-grey-pigment-canvas-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven canvas fabric, 100% cotton",
+     "quote": "10.5-oz. 100% organic cotton canvas."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Jacket with full zipper, unlined",
+     "quote": "YKK two way separating zipper"
+    },
+    {
+     "fact": "Not padded or lined",
+     "quote": "Unlined."
+    }
+   ],
+   "hts10": "6201.30.80.51",
+   "missing_facts": [
+    "whether the fabric has a water-resistant treatment",
+    "whether the jacket is designed as recreational performance outerwear (likely not)"
+   ],
+   "question": "Does the canvas shell carry any water-resistant finish or coating, and is the jacket marketed or designed as recreational performance outerwear?",
+   "reasoning": "Heading 6201 covers men's woven jackets (windbreaker-type articles), and canvas is a woven fabric of 100% cotton, so the jacket falls under 6201.30. As an unlined zip jacket that is not recreational performance outerwear, not water resistant, not padded and not denim or corduroy, it goes to 6201.30.80.51 (other, men's)."
+  },
+  "mens-apparel:shop-hoodie-in-ivy-french-terry-2602": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content is 100% cotton",
+     "quote": "100% organic cotton french terry"
+    },
+    {
+     "fact": "Knit construction (french terry is a knit fabric)",
+     "quote": "Product type: Knits"
+    },
+    {
+     "fact": "Garment is a sweatshirt",
+     "quote": "Category: Sweatshirts"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    }
+   ],
+   "hts10": "6110.20.20.41",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "French terry is a knitted pile-type fabric, so this cotton hooded sweatshirt falls in heading 6110 (sweatshirts, knitted) under chapter 61. It is 100% cotton with no flax, a sweatshirt, and tagged men's with men's chest sizes, so it goes to 6110.20.20.41."
+  },
   "mens-apparel:shore-jacket-in-navy-twill-2607": {
    "confidence": "medium",
    "facts_used": [
@@ -16994,6 +17887,86 @@
    "question": "Is the Redwood Hacci fabric knitted or woven, and is it made with two or more colors of yarn (yarn-dyed or heathered) and brushed or napped?",
    "reasoning": "The shirt is a men's shirt of 100% cotton, listed by the seller as a woven top, so it falls under heading 6205, subheading 6205.20.20. Because a camp-collar shirt is not a dress shirt and no multi-color yarn-dyed construction is stated, the line is men's other, 6205.20.20.67; however, \"Hacci\" usually names a knit fabric, which would move it to 6105.10.00.10."
   },
+  "mens-apparel:short-sleeve-crew-shirt-in-natural-chambray-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Product type: Wovens"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Wholly cotton",
+     "quote": "100% organic cotton chambray"
+    },
+    {
+     "fact": "Short sleeves, so not a dress shirt",
+     "quote": "Category: Short Sleeves"
+    }
+   ],
+   "hts10": "6205.20.20.51",
+   "missing_facts": [
+    "whether the warp and filling yarns are of two or more colors or a single undyed/natural color",
+    "whether the fabric contains compact yarns"
+   ],
+   "question": "Is the Natural Chambray fabric woven with differently colored warp and filling yarns, or are all yarns the same natural/white color, and does it use compact-spun yarns?",
+   "reasoning": "This is a men's woven shirt of 100% cotton, so it falls in heading 6205 and subheading 6205.20.20 (other), and as a short-sleeve shirt it is not a dress shirt. Chambray is normally woven with a colored warp and a white filling, which points to the line for other men's shirts with two or more colors in the warp and/or filling (6205.20.20.51), but the \"Natural\" white colorway may use a single color, which would make it 6205.20.20.67."
+  },
+  "mens-apparel:short-sleeve-jack-in-dried-palms-2605": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Woven (not knit) construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Fiber content, linen predominant",
+     "quote": "55% linen, 45% organic cotton"
+    },
+    {
+     "fact": "Shirt with button down collar",
+     "quote": "Features our signature Jack button down collar."
+    }
+   ],
+   "hts10": "6205.90.40.40",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "This is a men's woven shirt, so it falls in heading 6205. Linen (55%) predominates by weight, which puts it in 6205.90 (other textile materials), 6205.90.40; cotton at 45% stays under the 50% threshold for cotton restraints, so the statistical suffix is .40 (Other, 840)."
+  },
+  "mens-apparel:short-sleeve-mechanic-shirt-in-khaki-ripstop-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "All cotton",
+     "quote": "100% organic cotton ripstop"
+    },
+    {
+     "fact": "Piece dyed, so likely a single color rather than yarns of two or more colors",
+     "quote": "Pigment dyed and stone washed"
+    }
+   ],
+   "hts10": "6205.20.20.67",
+   "missing_facts": [
+    "whether the fabric contains compact yarns of the type described in 5205.4x.0021"
+   ],
+   "question": "Is the cotton ripstop fabric made from compact (compact-spun) yarns?",
+   "reasoning": "This is a men's woven shirt of 100% cotton ripstop, so it falls in heading 6205 and subheading 6205.20 (of cotton). It is a casual work shirt that is pigment dyed, so presumably a single color, which points to 6205.20.20.67 (other, men's, other); the dress-shirt, multi-color yarn and compact-yarn breakouts appear not to apply."
+  },
   "mens-apparel:short-sleeve-newton-sweater-polo-in-navy-birdseye-merino-2612": {
    "confidence": "medium",
    "facts_used": [
@@ -17022,6 +17995,31 @@
    "question": "What is the exact fiber content by weight, and what is the stitch count per 2 cm (horizontal) of the knit fabric for the Newton Sweater Polo?",
    "reasoning": "A knitted sweater-style polo in merino wool belongs in heading 6110 (sweaters, pullovers, knitted) rather than 6105 shirts, since it is a sweater-knit garment; as wool for men it falls under 6110.11.00. The statistical line is 6110.11.00.15 (men's sweaters), assuming wool predominates by weight and the stitch density supports sweater treatment rather than a knit shirt."
   },
+  "mens-apparel:short-sleeve-rugby-shirt-in-port-stripe-2605": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Body is knit cotton",
+     "quote": "100% organic cotton knit jersey body"
+    },
+    {
+     "fact": "Collar and placket",
+     "quote": "Three button half placket with collar stand"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Collar is cotton twill",
+     "quote": "8-oz. 100% organic cotton twill collar"
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A knit jersey rugby shirt with a collar and a three-button half placket is a men's knitted shirt of heading 6105, not a T-shirt of 6109, because it has a collar and a placket opening; the body is 100% cotton. It is tagged MENS and sized 36-46, so it falls in 6105.10.00.10, men's shirts of cotton."
+  },
   "mens-apparel:short-sleeve-sunset-crew-in-heather-oat-terry-2607": {
    "confidence": "medium",
    "facts_used": [
@@ -17048,6 +18046,174 @@
    ],
    "question": "Is the inside of this short-sleeve French terry crew a looped or brushed terry face, and does the bottom finish in a rib waistband rather than a hem? This confirms whether it is classified as a sweatshirt or a T-shirt.",
    "reasoning": "This is a knitted cotton garment (heading 6110): heavyweight 14-oz French terry with ribbing at the sleeve, neck and bottom opening has the features of a sweatshirt, so it goes to heading 6110 rather than to T-shirts under heading 6109. Since it is 100% cotton and tagged men's, the line is 6110.20.20.41, men's sweatshirts of cotton."
+  },
+  "mens-apparel:short-sleeve-surplus-shirt-in-navy-reverse-sateen-2603": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% BCI cotton reverse sateen"
+    },
+    {
+     "fact": "Single solid color, casual short-sleeve shirt",
+     "quote": "Navy Reverse Sateen"
+    }
+   ],
+   "hts10": "6205.20.20.67",
+   "missing_facts": [
+    "whether the fabric has two or more colors in the warp and/or filling (yarn-dyed)",
+    "whether the cotton contains compact yarns"
+   ],
+   "question": "Is the navy reverse sateen woven from a single color of yarn (piece-dyed), or does it have different colored warp and filling yarns, and does it use compact-spun cotton yarns?",
+   "reasoning": "Heading 6205 covers men's woven shirts; this is a men's woven shirt of 100% cotton, so it falls in 6205.20.20. As a non-dress, non-corduroy, solid navy shirt not for hospital use, the line is 6205.20.20.67, assuming it is not yarn-dyed with two or more colors and contains no compact yarns."
+  },
+  "mens-apparel:squall-anorak-in-navy-twill-2605": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "74% organic cotton, 26% recycled nylon"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Anorak-type garment with hood and drawcords",
+     "quote": "Drawcord at hood and hem."
+    },
+    {
+     "fact": "Twill fabric, indicating woven construction",
+     "quote": "Navy Twill"
+    }
+   ],
+   "hts10": "6201.30.80.51",
+   "missing_facts": [
+    "knit or woven confirmation",
+    "whether the garment passes the AATCC 35 water-resistance test (Additional U.S. Note 2 to chapter 62)",
+    "whether it qualifies as recreational performance outerwear under Additional U.S. Note 2 to chapter 62"
+   ],
+   "question": "Is the shell fabric woven, and has the finished anorak been tested to AATCC 35 water resistance (no more than 1.0 g of water penetration at 600 mm head) or certified as recreational performance outerwear?",
+   "reasoning": "A men's anorak with a hood, drawcords and a kangaroo pocket falls in heading 6201, and in 6201.30 because cotton predominates by weight (74% organic cotton). The twill is presumed woven, and with no recreational-performance claim and no proof that the jacket meets the 'water resistant' standard of Additional U.S. Note 2 (a DWR coating alone is not enough), the line is 6201.30.80.51, other, men's."
+  },
+  "mens-apparel:stageworn-jack-in-pale-rose-oxford-2606": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Woven construction",
+     "quote": "Woven Tops"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Fiber content all cotton",
+     "quote": "100% organic cotton oxford"
+    },
+    {
+     "fact": "Collarless and dyed after making, so not a dress shirt and likely one color",
+     "quote": "Removed collar"
+    }
+   ],
+   "hts10": "6205.20.20.67",
+   "missing_facts": [
+    "whether the oxford fabric has two or more colors in the warp and/or filling (yarn-dyed) before garment dyeing",
+    "whether the fabric contains compact yarns"
+   ],
+   "question": "Is the oxford fabric woven from undyed or single-color yarn before garment dyeing, or does it have different colored warp and filling yarns? Is it made with compact (compact-spun) yarns?",
+   "reasoning": "This is a men's woven shirt of 100% cotton, so it falls in heading 6205 and subheading 6205.20. It has no collar, so it is not a dress shirt, and being garment dyed suggests a single color, which points to the men's 'Other' line 6205.20.20.67."
+  },
+  "mens-apparel:station-jacket-in-petrol-blue-broken-twill-2603": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "100% cotton fabric",
+     "quote": "9.5-oz. 100% organic cotton broken twill."
+    },
+    {
+     "fact": "Woven twill construction",
+     "quote": "Construction: Twill"
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Jacket with zipper, unlined",
+     "quote": "YKK two way separating zipper."
+    }
+   ],
+   "hts10": "6201.30.50.51",
+   "missing_facts": [
+    "whether the jacket meets the recreational performance outerwear criteria (Ch. 62 statistical/additional note), which decides 6201.30.50 vs 6201.30.80",
+    "whether the fabric is treated to be water resistant"
+   ],
+   "question": "Does this jacket meet the recreational performance outerwear criteria, for example taped seams, a water-resistant treatment, or other performance features? Or is it a plain garment-dyed cotton twill work jacket with no such features?",
+   "reasoning": "A men's unlined woven (twill) cotton jacket with a zipper front falls in heading 6201 (men's anoraks, windbreakers and similar articles), subheading 6201.30 of cotton. It is not down-filled, not stated water resistant, and not corduroy or blue denim, so it takes the 'Other' men's line; 6201.30.50 is used if it qualifies as recreational performance outerwear, otherwise 6201.30.80.51."
+  },
+  "mens-apparel:stevens-sportcoat-in-morel-micro-check-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Shell fabric is 100% linen",
+     "quote": "6-oz. 100% linen puppytooth."
+    },
+    {
+     "fact": "Tailored blazer-type jacket",
+     "quote": "2.5\" notch lapel"
+    },
+    {
+     "fact": "Product is a sportcoat/blazer",
+     "quote": "blazer"
+    }
+   ],
+   "hts10": "6203.39.90.60",
+   "missing_facts": [
+    "knit or woven construction of the linen shell fabric"
+   ],
+   "question": "Is the 100% linen puppytooth shell fabric of the Stevens Sportcoat woven or knitted?",
+   "reasoning": "A men's tailored sportcoat (blazer) with notch lapel and lining is a suit-type jacket or blazer of heading 6203; its outer shell is 100% linen (flax), so it falls under 'of other textile materials' in 6203.39.90. Linen is not subject to cotton, wool or man-made fiber restraint categories, so the statistical line is 6203.39.90.60 (category 833), assuming woven construction as is typical of a linen puppytooth sportcoat."
+  },
+  "mens-apparel:stevens-trouser-in-morel-micro-check-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Shell fabric is 100% linen",
+     "quote": "6-oz. 100% linen puppytooth."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Garment is trousers",
+     "quote": "Zipper fly with button tab closure."
+    },
+    {
+     "fact": "Lining is polyester but only in the front legs; the shell decides",
+     "quote": "2-oz. 100% polyester front leg lining."
+    }
+   ],
+   "hts10": "6203.49.90.45",
+   "missing_facts": [
+    "confirmation the linen puppytooth fabric is woven, not knit",
+    "whether imported as part of a suit with a matching jacket (tag 'suit')"
+   ],
+   "question": "Is the Stevens Trouser imported as a separate garment, or as part of a suit with a matching jacket of the same fabric? Please also confirm the linen puppytooth is a woven fabric.",
+   "reasoning": "Men's trousers of 100% linen shell fall in heading 6203, and linen is an \"other textile material\" under 6203.49; puppytooth is a woven twill weave, which supports chapter 62 rather than knit chapter 61. Absent recreational performance outerwear features, this is the 'Other' trousers line 6203.49.90.45 (847, not subject to cotton, wool or MMF restraints)."
   },
   "mens-apparel:straight-jean-in-rinsed-nep-hemp-selvedge-2611": {
    "confidence": "medium",
@@ -17076,6 +18242,30 @@
    ],
    "question": "Is the shell fabric a woven indigo (blue) denim, and are its cotton yarns compact-spun?",
    "reasoning": "Heading 6203 covers men's woven trousers; selvedge denim is a woven fabric, and with 78% cotton the jeans are of cotton under 6203.42. The line is 6203.42.45.11, men's blue denim trousers, assuming the jeans are not recreational performance outerwear and contain no compact yarns."
+  },
+  "mens-apparel:stretch-braided-belt-in-natural-2604": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Leather is only trimming",
+     "quote": "100% cowhide leather trimming."
+    },
+    {
+     "fact": "Belt body is a braided textile, polyester predominant",
+     "quote": "53% polyester, 47% cotton stretch braid."
+    },
+    {
+     "fact": "Product is a belt",
+     "quote": "Belts"
+    }
+   ],
+   "hts10": "6217.10.95.30",
+   "missing_facts": [
+    "relative weight, value and surface area of leather trim versus textile braid",
+    "whether the braid is knitted rather than braided or woven (a knit would move it to 6117)"
+   ],
+   "question": "Could you confirm the weight or value of the leather trim relative to the braided strap, and whether the stretch strap is braided or woven rather than knitted?",
+   "reasoning": "The belt body is a stretch textile braid with leather only as trimming, so under GRI 3(b) the textile braid likely gives the essential character, placing it in heading 6217 as a made-up textile clothing accessory, not the leather belts of 4203.30. Polyester predominates by weight (53% vs 47% cotton), so it falls under the man-made fiber line 6217.10.95.30."
   },
   "mens-apparel:sunset-cardigan-in-rust-terry-2611": {
    "confidence": "medium",
@@ -17180,1333 +18370,53 @@
    "question": "",
    "reasoning": "French terry is a knitted fabric, so these men's cotton sweatpants are classified in heading 6103 as men's knitted trousers of cotton (6103.42.10). The tags mark them as men's, and adult sizes XS\u2013XXL give the men's trousers line 6103.42.10.20."
   },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-100-2601": {
-   "confidence": "low",
+  "mens-apparel:sunset-short-in-heather-oat-terry-2606": {
+   "confidence": "high",
    "facts_used": [
     {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.50"
+     "fact": "Fabric is 100% cotton french terry, which is a knit construction",
+     "quote": "100% organic cotton french terry"
     },
     {
-     "fact": "Made from upcycled textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
+     "fact": "Garment is shorts",
+     "quote": "Category: Shorts"
     },
     {
-     "fact": "Has leather adjustment strap (trim only)",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult size, not for babies",
-     "quote": "Size: One Size"
+     "fact": "Men's garment",
+     "quote": "MENS"
     }
    ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric construction",
-    "whether the cap covers the crown (not a visor)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival garments) falls in heading 6505 as headgear made up from textile fabric; the subheading depends on fiber content and knit/woven construction, neither of which is stated. Assuming a woven cotton cap covering the crown (common for Taylor Stitch chino/canvas garments), the line would be 6505.00.20.60, but this is unconfirmed."
+   "hts10": "6103.42.10.50",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "French terry is a knitted fabric, so these men's shorts of 100% cotton fall in heading 6103 as men's knitted shorts of cotton under subheading 6103.42.10. The statistical line for men's shorts is 6103.42.10.50."
   },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-51-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.01"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather adjustment strap is a trim only",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown of the head"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric woven or knit?",
-   "reasoning": "A cap made from upcycled textile garment fabric is headgear made up from textile fabric under heading 6505. The text gives no fiber content or construction, so the cotton, not-knitted line 6505.00.20.60 is a best guess: Taylor Stitch garments are often woven cotton, but the text does not say so."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-52-2601": {
+  "mens-apparel:surplus-short-in-navy-reverse-sateen-2603": {
    "confidence": "medium",
    "facts_used": [
     {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.02"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e., textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's one-size cap, not for babies",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric construction",
-    "whether the cap covers the crown (full cap vs visor)"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., 100% cotton), and is that fabric woven or knit?",
-   "reasoning": "A cap made up from textile fabric (upcycled from Taylor Stitch garments) falls in heading 6505 as headgear made up from textile fabric. Taylor Stitch garments are typically cotton chino/canvas woven, so the likely line is 6505.00.20.60 (not knitted, of cotton, other), but the fiber content and the knit or woven construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-53-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.03"
-    },
-    {
-     "fact": "Made up from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's one-size cap, not for babies",
-     "quote": "Size: One Size"
-    },
-    {
-     "fact": "Leather trim only on the adjuster, so it does not decide the material",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap is a crown-covering style or a visor"
-   ],
-   "question": "What is the fiber content by weight of the fabric used for this cap (for example cotton, wool or synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile garment fabric falls in heading 6505 as headgear made up from textile fabric. Assuming it is a cotton, not-knitted cap (typical of chino or canvas garment fabric, but not stated), the line would be 6505.00.20.60; the fiber and construction are unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-54-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Article is a cap (headgear)",
-     "quote": "Cap v2.04"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e., textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment trim",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's size, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether any part is of braid",
-    "whether the cap covers the crown of the head"
-   ],
-   "question": "What is the fiber content by weight of the fabric used to make this cap (e.g., cotton canvas, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505 as headgear made up from textile fabric, whether or not trimmed (the leather slide is trim). Assuming woven cotton fabric from archival chino-type garments gives 6505.00.20.60, but the fiber and construction are not stated, so a different 6505.00 line could apply."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-55-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.05"
-    },
-    {
-     "fact": "Made from upcycled textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim only on adjustment strap",
-     "quote": "Leather slide adjustment on back."
-    },
-    {
-     "fact": "Country of origin is the USA",
-     "quote": "Made in the USA."
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether the cap is wholly or in part of braid (if man-made fiber)",
-    "whether the goods are actually imported, given US origin"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric, and is that fabric knit or woven (e.g., woven cotton chino)?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505, though the text states no fiber content or knit/woven construction. Assuming woven cotton chino fabric (the tag only hints at chino), the line would be 6505.00.20.60, but this is not confirmed. Note that the cap is made in the USA, so import classification may not even apply."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-56-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Article is a cap (headgear)",
-     "quote": "Cap v2.06"
-    },
-    {
-     "fact": "Made up from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only a trim/adjuster",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is made up from fabric pieces versus other materials"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric, and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric falls in heading 6505 (headgear made up from textile fabric in the piece), but the text gives neither the fabric's fiber content nor whether it is knit or woven. Assuming woven cotton from upcycled shirt and pant fabric, the line would be 6505.00.20.60 (not knitted, of cotton, other)."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-57-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.07"
-    },
-    {
-     "fact": "Made from fabric of upcycled garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment fitting",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown of the head"
-   ],
-   "question": "What fabric is this cap made from: what is the fiber content by weight (for example cotton, wool or synthetic), and is the fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505, which covers headgear made up from textile fabric; the leather slide adjustment is only trim. The fiber and the construction are not stated, so 6505.00.20.60 (not knitted, of cotton, other) is a provisional line that assumes woven cotton (chino) fabric."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-58-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.08"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e. textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's one-size product, not for babies",
-     "quote": "Size: One Size"
-    },
-    {
-     "fact": "Has leather trim only as adjustment strap",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap covers the crown (full cap vs visor)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headgear made up from textile fabric, assuming the upcycled garment fabric is textile, though fiber content and construction are not stated. Assuming woven cotton chino-type fabric, the line would be 6505.00.20.60 (not knitted, headwear of cotton, other); this is unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-59-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear, chapter 65)",
-     "quote": "Hypeadelic Cap v2.09"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult size, covers crown",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric"
-   ],
-   "question": "What is the fiber content by weight (e.g., cotton, wool, synthetic) of the upcycled fabric used in this cap, and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headgear made up from textile fabric in the piece. Assuming the upcycled garment fabric is woven cotton, as is typical of chino-type material but not stated, the line would be 6505.00.20.60 (not knitted, headwear of cotton, other); fiber and construction are unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-60-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap",
-     "quote": "Cap v2.10"
-    },
-    {
-     "fact": "Made from upcycled garment materials (textile fabric)",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather adjuster only as a trim",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown (not a visor)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garments) falls in heading 6505, but the text never states fiber content or whether the fabric is knit or woven. Assuming woven cotton from archival chino-type garments, the line would be 6505.00.20.60 (other headwear of cotton, not knitted), but this is unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-61-2601": {
-   "confidence": "medium",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.11"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e., textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only a trim/adjuster, not the body",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the cap fabric"
-   ],
-   "question": "What fabric is the cap body made from (fiber content by weight), and is that fabric woven or knitted?",
-   "reasoning": "A cap made from upcycled textile garment fabric falls in heading 6505 as headgear made up from textile fabric. The fiber content and construction are not stated; assuming a woven cotton (chino-type) fabric, it goes to 6505.00.20.60, but the line changes if the fabric is knitted or of wool or man-made fibers."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-62-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.12"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e. textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather adjuster, which is trimming only",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is wholly or in part of braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric, and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment materials) falls in heading 6505 as headgear made up from textile fabric. Assuming cotton woven fabric from chino-type garments, it falls to 6505.00.20.60, but the fiber and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-63-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.13"
-    },
-    {
-     "fact": "Made from textile materials taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment trim",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's product, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap is made up from textile fabric or from other materials such as leather predominating"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knitted or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment materials) falls in heading 6505 as headgear made up from textile fabric, with the leather slide adjustment being trim only. Assuming the upcycled fabric is woven cotton (typical of chino and shirting garments, though not stated), the line is 6505.00.20.60 for other non-knitted cotton headwear, not for babies."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-64-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.14"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e., textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's sizing, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether fabric is in part of braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., cotton, linen, wool, synthetic), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment materials) falls in heading 6505 as headgear made up from textile fabric; the fiber and construction are not stated. As a best guess, assuming woven fabric from archival garments that is not of cotton (e.g., cotton/linen blend or other), 6505.00.25.90 is a placeholder; if cotton woven it would be 6505.00.20.60, and if man-made fiber, 6505.00.80.90."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-65-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Item is a cap (headgear covering the crown)",
-     "quote": "Cap v2.15"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather trim component, which does not change the heading",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether any part is of braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., cotton, wool, synthetic), and is the fabric woven or knit?",
-   "reasoning": "A cap made from textile fabric taken from upcycled garments is headgear made up from textile fabric of heading 6505. Taylor Stitch garments are often cotton, but the text gives no fiber content or construction, so the not-knitted cotton line 6505.00.20.60 is only a provisional pick."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-66-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.16"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e., textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment trim",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's product, one size",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown (full cap vs visor)"
-   ],
-   "question": "What is the fiber content by weight of the fabric used in this cap (e.g., cotton, wool, polyester), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from upcycled textile garments falls in heading 6505 as headgear made up from textile fabric (the leather slide is trim). Assuming the archival Taylor Stitch fabric is woven cotton (not stated), the line is 6505.00.20.60, not-knitted cotton headwear, other."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-67-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap",
-     "quote": "Hypeadelic Cap"
-    },
-    {
-     "fact": "Made up from textile fabric of upcycled garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has leather adjustment strap, a trimming only",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether wholly or in part of braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made from upcycled garment fabric is headgear made up from textile fabric, so it falls in heading 6505. Assuming the reused Taylor Stitch fabric is woven cotton and covers the crown, the line is 6505.00.20.60, but neither the fiber nor the construction is stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-68-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap",
-     "quote": "Hypeadelic Cap v2.18"
-    },
-    {
-     "fact": "Made from upcycled garment materials (textile fabric)",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim only on adjustment",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether any part is of braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headwear made up from textile fabric in the piece. Assuming the upcycled Taylor Stitch garment fabric is woven cotton (e.g., chino), the line would be 6505.00.20.60, but fiber content and knit/woven construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-69-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.19"
-    },
-    {
-     "fact": "Made from textile material from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only a trim on the adjustment strap",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap includes braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (for example cotton, wool or synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from upcycled textile garments with a leather slide adjuster is headwear of heading 6505, made up from textile fabric. The upcycled fabric is probably woven cotton (chino stock), so the likely line is 6505.00.20.60, but the fiber and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-70-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.20"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e., textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has leather trim on adjustment strap, not the main material",
-     "quote": "Leather slide adjustment on back."
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether made from fabric pieces or from strips/braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., 100% cotton), and is it woven or knit fabric?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505 (headgear made up from textile fabric in the piece). Taylor Stitch garments (e.g., chinos) are often woven cotton, which would put it in 6505.00.20.60, but fiber and knit/woven construction are not stated, so the line shown is a placeholder and the fiber content must be confirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-71-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Article is a cap (headgear) of one size",
-     "quote": "Cap v2.21"
-    },
-    {
-     "fact": "Made from upcycled textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather adjustment strap is trim only",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether made in the USA means U.S.-origin goods (possible non-import)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505, but the text gives neither the fiber content nor whether the fabric is knit or woven, so the subheading is unsettled. If the fabric is woven cotton, as is typical of Taylor Stitch chino and shirt fabrics, the line would be 6505.00.20.60; 6505.00.25.90 is shown only as a placeholder pending fiber and construction."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-72-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.22"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim only on adjustment strap",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight (cotton, wool, man-made, other)",
-    "knit or woven fabric",
-    "whether any braid is incorporated",
-    "whether the cap covers the crown of the head"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., cotton, wool, polyester), and is the fabric knitted or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival Taylor Stitch garments) falls in heading 6505 as headgear made up from textile fabric. The fiber and knit/woven construction are not stated, so the line shown, for woven headgear of cotton or other vegetable fiber not covering-free, is only a guess and may need to move to a cotton, wool or man-made fiber line."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-73-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.23"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather adjustment strap (trim only)",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap has a peak/visor and crown (it is assumed to cover the crown)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., 100% cotton), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505, but the fiber content and knit/woven construction are not stated, so the subheading cannot be settled. As a placeholder I chose 6505.00.25.90, which assumes a woven cotton-blend, not \"headwear of cotton\". If the fabric is predominantly cotton, check 6505.00.20.60 instead; if knit or man-made fiber, check the 6505.00.15 or 6505.00.80 lines."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-74-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.24"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment strap (trim)",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown (not a visor)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric, and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled from garments) falls in heading 6505, since a leather slide strap is only trim. Fiber content and construction are not stated; assuming woven cotton fabric (typical of Taylor Stitch garments), the line is 6505.00.20.60, but man-made, wool or knit fabric would change it."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-75-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.25"
-    },
-    {
-     "fact": "Made from fabric of upcycled garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather adjustment strap, a trim only",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is wholly cotton or contains flax"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., 100% cotton, cotton/linen, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap sewn from pieces of textile garment fabric falls in heading 6505 as headgear made up from textile fabric in the piece. The fabric's fiber content and construction are not stated, so I used a woven cotton/linen line as a placeholder: 6505.00.20.60 if it is all cotton, or 6505.00.25.90 if it contains flax."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-76-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.26"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e. textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only a trim/adjuster",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap has a crown (vs. visor only)"
-   ],
-   "question": "What is the fiber content by weight (e.g., cotton, wool, polyester) of the fabric used in this cap, and is that fabric woven or knit?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headgear made up from textile fabric, the leather slide being trim. Assuming the upcycled fabric is woven cotton (typical of Taylor Stitch garments, but not stated), the line would be 6505.00.20.60, other cotton headwear not knitted; fiber and construction are unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-77-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.27"
-    },
-    {
-     "fact": "Made from upcycled garment materials, i.e. textile fabric",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment trim",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's sizing, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap is made in the USA (U.S.-origin goods may not be a dutiable import)"
-   ],
-   "question": "What is the fiber content by weight of the fabric used in this cap (e.g., 100% cotton canvas, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from upcycled garment fabric falls in heading 6505 as headgear made up from textile fabric; the leather slide adjuster is only trimming. Assuming the archival Taylor Stitch fabric is woven cotton (not stated), the line would be 6505.00.20.60 (not knitted, of cotton, other), but the fiber content and construction are unknown."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-78-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.28"
-    },
-    {
-     "fact": "Made from textile materials taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult sizing, men's",
+     "fact": "Men's garment",
      "quote": "MENS"
     },
     {
-     "fact": "Leather trim on back does not change classification as a textile cap",
-     "quote": "Leather slide adjustment on back"
+     "fact": "Shorts",
+     "quote": "Category: Shorts"
+    },
+    {
+     "fact": "All-cotton fabric",
+     "quote": "9.5-oz. 100% BCI cotton reverse sateen"
+    },
+    {
+     "fact": "Sateen weave fabric",
+     "quote": "reverse sateen"
     }
    ],
-   "hts10": "6505.00.20.60",
+   "hts10": "6203.42.45.51",
    "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric construction",
-    "whether the crown is covered (full cap vs visor)"
+    "whether fabric contains compact yarns (statistical 5205 numbers)"
    ],
-   "question": "What is the fiber content by weight of the cap's outer fabric, and is that fabric knit or woven (e.g., cotton twill/canvas vs. jersey)?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival garments) falls in heading 6505, and Taylor Stitch garments are commonly cotton, but the text states no fiber content or knit/woven construction. Assuming a woven cotton cap for an adult, the line is 6505.00.20.60; if the fabric is knit, synthetic or wool, a different 6505 line applies."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-79-2601": {
-   "confidence": "medium",
-   "facts_used": [
-    {
-     "fact": "Product is a cap",
-     "quote": "Cap v2.29"
-    },
-    {
-     "fact": "Made from textile materials taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only a trim (adjuster), not the body",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's one-size, not for babies",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether the cap has a full crown (vs. visor only)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knitted or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival garments) falls in heading 6505 as headgear made up from textile fabric in the piece. Taylor Stitch garments are commonly cotton woven, so the best guess is 6505.00.20.60 (not knitted, of cotton, other), but the fiber content and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-80-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.30"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Not for babies; adult men's item",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether the cap has a covering for the crown (assumed yes)"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505, and with fiber and construction unstated the most likely case is woven (chino-type) cotton, which gives 6505.00.20.60. Fiber content and knit/woven construction are not stated, so the line is provisional."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-81-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Article is a cap (headgear)",
-     "quote": "Cap v2.31"
-    },
-    {
-     "fact": "Made from textile material of old garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim does not change textile headgear classification",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap has a full crown (not a visor)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric, and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505, and with fiber and construction unstated the line cannot be confirmed. If the fabric is woven cotton (likely for archival chino or garment fabric), it would fall in 6505.00.20.60 instead. 6505.00.25.90 is shown only as a placeholder pending fiber content and knit/woven construction."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-82-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.32"
-    },
-    {
-     "fact": "Made from textile materials taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's one-size, not for babies",
-     "quote": "MENS"
-    },
-    {
-     "fact": "Leather is only a trim component",
-     "quote": "Leather slide adjustment on back."
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap is made in the USA (U.S.-origin goods may not be an import entry)"
-   ],
-   "question": "What is the fiber content by weight of the fabric used to make this cap, and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival garments, likely chino/cotton twill) falls in heading 6505 as headgear made up from textile fabric. Assuming the fabric is woven cotton, which the text does not state, the line is 6505.00.20.60 (not knitted, headwear of cotton, other); a knit or different fiber would change the line."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-83-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.33"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim is only an adjuster, not the body",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether made from fabric in the piece versus strips/braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505. Assuming the fabric is woven cotton (typical for archival Taylor Stitch shirting and chino material), the line is 6505.00.20.60, but the fiber and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-84-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.34"
-    },
-    {
-     "fact": "Made up from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's sizing, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap has a crown covering (versus visor only)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, polyester), and is that fabric knitted or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival garments) falls in heading 6505 as headgear made up from textile fabric; the fiber and knit/woven construction are not stated. Assuming a woven cotton fabric, typical of chino/garment fabric, the line would be 6505.00.20.60 (cotton headwear, not knitted, other than for babies), but this is unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-85-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.35"
-    },
-    {
-     "fact": "Made from upcycled garment textiles",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim only on the adjustment, not the body",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is made up from textile fabric or is of another material",
-    "country of origin/import status (stated Made in the USA)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric, and is it a knit or a woven fabric (e.g., cotton twill, denim, wool flannel)? Also, since it is made in the USA, is this cap actually being imported?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headgear made up from textile fabric, assuming the fabric is not knitted. Taylor Stitch garments are commonly cotton woven, which would give 6505.00.20.60, but the fiber content and construction of the upcycled fabric are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-86-2601": {
-   "confidence": "medium",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.36"
-    },
-    {
-     "fact": "Made up from textile material taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather trim component, which does not change the heading",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown of the head (not a visor)"
-   ],
-   "question": "What is the fiber content by weight of the fabric used in this cap (e.g., cotton, wool, synthetic), and is that fabric knitted or woven?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505 as headgear made up from textile fabric. The fiber is not stated, so 6505.00.20.60 (not knitted, of cotton, other) is a provisional line that assumes woven cotton chino fabric."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-87-2601": {
-   "confidence": "medium",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.37"
-    },
-    {
-     "fact": "Made up from fabric of upcycled garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's sizing, not for babies",
-     "quote": "MENS"
-    },
-    {
-     "fact": "Has a leather adjuster, which is trim only",
-     "quote": "Leather slide adjustment on back."
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric construction"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric, and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505 as headgear made up from textile fabric in the piece. Taylor Stitch garments are often woven cotton, so the best line is 6505.00.20.60 (not knitted, of cotton, other than for babies), but the fiber content and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-88-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap",
-     "quote": "Cap v2.38"
-    },
-    {
-     "fact": "Made from upcycled garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather only as adjustment trim",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's product, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the main body is textile rather than leather"
-   ],
-   "question": "What fabric is this cap made from: its fiber content by weight (e.g., cotton, wool, synthetic), and is the fabric knitted or woven?",
-   "reasoning": "A cap made up from textile garment fabric falls in heading 6505 as headgear made up from textile fabric, assuming the upcycled garments are textile (leather slide is trim). Fiber content and knit/woven are not stated; if not knitted cotton, it would go to 6505.00.20.60 (other, not for babies), but this is a guess."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-89-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.39"
-    },
-    {
-     "fact": "Made from textile materials taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Not for babies; adult one size",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the leather strap or other components affect essential character",
-    "country of origin of the materials versus the U.S. assembly (the cap is made in the USA, so check whether it is an import at all)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., cotton, wool, synthetic), and is that fabric knitted or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505; fiber content and knit/woven construction are not stated. Assuming woven cotton from the archival garments (Taylor Stitch is largely woven cotton), the best line is 6505.00.20.60, but this is unconfirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-90-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.40"
-    },
-    {
-     "fact": "Made up from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Tagged mens, so not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap covers the crown of the head"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric, and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile garment fabric falls in heading 6505 as headgear made up from textile fabric. Assuming cotton woven fabric (likely, given Taylor Stitch chino and canvas garments), it falls under 6505.00.20.60, but the fiber content and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-91-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.41"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only an adjustment strap, i.e. trimming",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult men's one-size product, not for babies",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap includes any braid",
-    "country of origin confirmation (stated USA; if domestic, no import classification needed)"
-   ],
-   "question": "What is the fiber content by weight of the cap's outer fabric (e.g., cotton, wool, synthetic), and is the fabric woven or knit?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headgear made up from textile fabric, with a leather strap as trimming only. Assuming the reused garment fabric is woven cotton (Taylor Stitch chino/shirting), the line would be 6505.00.20.60 (not knitted, headwear of cotton, other than for babies), but fiber content and construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-92-2601": {
-   "confidence": "medium",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.42"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather is only the adjustment strap",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Adult size, not for babies",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric"
-   ],
-   "question": "What is the fiber content by weight of the fabric used in this cap (e.g., cotton, wool, synthetic), and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric (upcycled from archival garments) falls in heading 6505 as headgear made up from textile fabric in the piece; the leather slide strap is a trim and does not change the heading. Assuming the upcycled fabric is woven cotton (typical of chino and shirting stock), the line would be 6505.00.20.60 (not knitted, of cotton, other than for babies), but the fiber and the construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-93-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap"
-    },
-    {
-     "fact": "Made from textile garment material",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's product, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is wholly or in part of braid"
-   ],
-   "question": "What is the fiber content by weight of this cap's main fabric (e.g., cotton, wool, polyester), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headgear made up from textile fabric in the piece, but the fiber content and whether the fabric is knitted are not stated. Assuming woven cotton from archival garments (e.g., chino twill), the line would be 6505.00.20.60, headwear of cotton, not knitted, other than for babies."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-94-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.44"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather used only as trim/adjuster",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Not a baby item; adult one size",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is made up from textile fabric (vs. leather or other material predominating)"
-   ],
-   "question": "What is the fiber content by weight of the cap's main fabric (e.g., 100% cotton), and is that fabric woven or knit?",
-   "reasoning": "A cap made up from textile fabric upcycled from garments falls in heading 6505 as headgear made up from textile fabric; the leather slide is only trimming. Assuming the upcycled garment fabric is woven cotton (typical for Taylor Stitch chinos), the line is 6505.00.20.60, but the fiber content and knit/woven construction are not stated."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-95-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Hypeadelic Cap v2.45"
-    },
-    {
-     "fact": "Made from fabric of existing garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather adjustment trim, not the body material",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.25.90",
-   "missing_facts": [
-    "fiber content by weight of the cap body",
-    "knit or woven fabric",
-    "whether any braid is incorporated"
-   ],
-   "question": "What is the fiber content by weight of the cap's fabric (e.g., cotton, wool, synthetic), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric cut from upcycled garments falls in heading 6505 as headgear made up from textile fabric in the piece. Fiber content and construction are not stated. Assuming woven cotton (typical of Taylor Stitch chino/garment fabric), the line would be 6505.00.20.60 for headwear of cotton; 6505.00.25.90 is a placeholder only if the fabric is flax, so the line must be confirmed."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-96-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headwear, chapter 65)",
-     "quote": "Hypeadelic Cap"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Has a leather trim, which does not change the heading",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Men's adult one size, not for babies",
-     "quote": "MENS"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether any braid is incorporated (if man-made fiber)"
-   ],
-   "question": "What is the fiber content by weight of the fabric used in this cap (e.g., 100% cotton), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from textile fabric (upcycled garment material) falls in heading 6505 as headwear made up from textile fabric in the piece. Assuming the upcycled garment fabric is woven cotton (typical of Taylor Stitch chinos), the line would be 6505.00.20.60, but the text states neither the fiber nor the construction."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-97-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Article is a cap (headgear, chapter 65)",
-     "quote": "Cap v2.47"
-    },
-    {
-     "fact": "Made from textile fabric taken from garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's sizing, not for babies",
-     "quote": "MENS"
-    },
-    {
-     "fact": "Leather trim only on the adjustment strap",
-     "quote": "Leather slide adjustment on back"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven construction of the fabric",
-    "whether the cap covers the crown (full cap vs. visor)"
-   ],
-   "question": "What is the fiber content by weight of the fabric used for this cap (e.g., cotton, wool, synthetic), and is that fabric woven or knitted?",
-   "reasoning": "A cap made up from upcycled garment textile fabric falls in heading 6505 as headgear made up from textile fabric in the piece. The fabric is not stated, but Taylor Stitch garments are commonly woven cotton (chino, oxford, canvas), so the provisional line is 6505.00.20.60, non-knitted cotton headwear, other than for babies, pending confirmation of fiber and construction."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-98-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear)",
-     "quote": "Cap v2.48"
-    },
-    {
-     "fact": "Made from upcycled textile garments",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Adult men's one-size item, not for babies",
-     "quote": "Size: One Size"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether the cap is wholly or in part of braid"
-   ],
-   "question": "What is the fiber content by weight of the fabric used in this cap (e.g., cotton, wool, polyester), and is that fabric knitted or woven?",
-   "reasoning": "A cap made up from upcycled textile garments is headgear of heading 6505 (textile fabric, in the piece). Fiber and construction are not stated; assuming a woven cotton (chino-type) fabric it falls in 6505.00.20.60, but it would move to the wool, man-made-fiber or knitted lines if the fabric differs."
-  },
-  "mens-apparel:taylor-stitch-x-hypeadelic-cap-v-99-2601": {
-   "confidence": "low",
-   "facts_used": [
-    {
-     "fact": "Product is a cap (headgear, chapter 65)",
-     "quote": "Hypeadelic Cap v2.49"
-    },
-    {
-     "fact": "Made from textile garment materials",
-     "quote": "using upcycled materials from archival Taylor Stitch garments"
-    },
-    {
-     "fact": "Leather trim does not change textile classification",
-     "quote": "Leather slide adjustment on back"
-    },
-    {
-     "fact": "Covers crown (cap, not visor)",
-     "quote": "Each cap in this collection"
-    }
-   ],
-   "hts10": "6505.00.20.60",
-   "missing_facts": [
-    "fiber content by weight of the cap fabric",
-    "knit or woven fabric",
-    "whether any part is of braid"
-   ],
-   "question": "What is the fiber content by weight of the cap's outer fabric, and is that fabric knit or woven?",
-   "reasoning": "A cap made up from textile fabric taken from upcycled garments falls in heading 6505. Fiber content and knit/woven construction are not stated, so 6505.00.20.60 (not knitted, of cotton, other) is a provisional line only."
+   "question": "Is the cotton reverse sateen fabric made with compact (compact-spun) yarns?",
+   "reasoning": "Men's shorts of 100% cotton reverse sateen (a woven satin-weave fabric) fall in heading 6203 as men's woven shorts, subheading 6203.42 of cotton. They are not recreational performance outerwear, so the line is 6203.42.45.51 for men's shorts, assuming no compact yarns."
   },
   "mens-apparel:tiller-half-zip-in-greyscale-hemp-jaspe-2609": {
    "confidence": "medium",
@@ -18534,6 +18444,31 @@
    ],
    "question": "Is the Tiller Half Zip a lightweight shirt worn as a top layer, or is it designed as an outer jacket/anorak worn over other garments?",
    "reasoning": "This is a men's woven shirt-style top (button chest pockets, button cuffs, half zip), so it falls in heading 6205. Hemp (55%) predominates by weight over cotton, so it goes to 6205.90 'of other textile materials', line 6205.90.40, and the statistical suffix .40 'Other (840)' applies because hemp is a vegetable fiber not subject to cotton restraints."
+  },
+  "mens-apparel:topsail-sweater-in-dark-navy-2602": {
+   "confidence": "high",
+   "facts_used": [
+    {
+     "fact": "Fiber content is all cotton",
+     "quote": "100% BCI cotton tape yarn."
+    },
+    {
+     "fact": "Knitted construction, stated as a gauge and rib knit",
+     "quote": "3 gauge."
+    },
+    {
+     "fact": "Garment is a sweater",
+     "quote": "Category: Sweaters"
+    },
+    {
+     "fact": "Men's garment in adult sizes",
+     "quote": "MENS"
+    }
+   ],
+   "hts10": "6110.20.20.10",
+   "missing_facts": [],
+   "question": "",
+   "reasoning": "A 3-gauge knitted cotton sweater falls in heading 6110 (knitted sweaters and pullovers), subheading 6110.20 because it is 100% cotton, and 6110.20.20 because it contains no flax. The statistical line is 6110.20.20.10 because the garment is tagged men's and sized 36-46, which are adult chest sizes."
   },
   "mens-apparel:tour-belt-in-washed-saddle-2606": {
    "confidence": "high",
@@ -18623,6 +18558,33 @@
    "question": "",
    "reasoning": "This is a men's woven shirt of cotton (98% cotton by weight), so it falls in heading 6205 and subheading 6205.20. It is a utility shirt rather than a dress shirt and is made of corduroy, which puts it on the statistical line for men's corduroy shirts, 6205.20.20.36."
   },
+  "mens-apparel:valencia-sweater-polo-in-heather-coal-rib-2602": {
+   "confidence": "medium",
+   "facts_used": [
+    {
+     "fact": "Knitted construction",
+     "quote": "Full milano rib knit placket and collar."
+    },
+    {
+     "fact": "Cotton predominates by weight",
+     "quote": "85% BCI cotton, 15% linen."
+    },
+    {
+     "fact": "Men's garment",
+     "quote": "MENS"
+    },
+    {
+     "fact": "Short sleeve polo with collar and placket",
+     "quote": "short sleeve"
+    }
+   ],
+   "hts10": "6105.10.00.10",
+   "missing_facts": [
+    "stitch count per 2 cm (horizontal and vertical) of the body fabric, to confirm a shirt under 6105 versus a sweater under 6110"
+   ],
+   "question": "What is the stitch count of the body fabric, in stitches per 2 cm measured horizontally and vertically?",
+   "reasoning": "This is a men's knitted short-sleeve polo-style shirt with a rib knit placket and collar, 85% cotton, so it falls in heading 6105 (men's knitted shirts) rather than 6110 unless the 12-gauge drop-stitch fabric makes it a sweater under the chapter 61 stitch-count rule (more than 9 stitches per 2 cm in either direction). With cotton predominating, the line is 6105.10.00.10 (men's); if the stitch count shows it is a sweater-type garment, the alternative is 6110.20.20.10."
+  },
   "mens-apparel:yosemite-shirt-in-buckeye-plaid-2610": {
    "confidence": "medium",
    "facts_used": [
@@ -18652,10 +18614,11 @@
    "reasoning": "Heading 6205 applies because this is a men's woven shirt (\"Woven Tops\") and it is 100% cotton, which puts it in 6205.20.20. A buckeye plaid chamois flannel is normally yarn-dyed (two or more colors in warp/filling) and napped, so it falls in the non-dress \"Other\" branch at 6205.20.20.47 (napped)."
   }
  },
+ "reused_items": 549,
  "usage": {
-  "cache_creation_input_tokens": 1353,
-  "cache_read_input_tokens": 810447,
-  "input_tokens": 1437832,
-  "output_tokens": 278657
+  "cache_creation_input_tokens": 2706,
+  "cache_read_input_tokens": 878097,
+  "input_tokens": 1577146,
+  "output_tokens": 302617
  }
 }
