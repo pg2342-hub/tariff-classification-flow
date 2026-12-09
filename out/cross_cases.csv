@@ -1,0 +1,85 @@
+run,id,category,item,ruling_code,model_code,match,route,reasons
+1,N361396-1,footwear,unisex house slipper,6405.20.9015,6405.20.90.15,10,auto,
+1,N360629-1,footwear,women's cycling shoe,6404.11.9050,6404.11.90.00,6,review,6404.11.90.00 is not a 10-digit line in 2026HTSRev24
+1,N363548-1,footwear,women's garden clog,6401.99.9000,6402.99.31.65,0,review,"missing: confirmation that the women's statistical suffix under 6402.99.31 is 65 (taken from memory of the schedule, not checked against the current HTSUS); whether the textile collar trim is a minor accessory or a significant part of the upper's external surface area | confidence medium"
+1,N361892-1,footwear,unisex athletic shoe (style 1),6402.99.9005,6402.99.31.65,6,review,missing: percentage of upper external surface area that is rubber/plastics (whether over 90%); size range (men's vs other persons statistical reporting) | confidence medium
+1,N361892-2,footwear,men's athletic shoe (style 2),6402.99.9005,6402.99.90.31,6,review,6402.99.90.31 is not a 10-digit line in 2026HTSRev24
+1,N361820-1,footwear,women's casual flat shoe,6402.99.3165,6402.99.31.65,10,review,missing: whether the toe or heel is open (open toes or heels could change the statistical breakout) | confidence medium
+1,N359996-1,footwear,men's golf shoe,6402.19.9031,6402.19.15.20,6,auto,
+1,N358788-1,footwear,men's waterproof boot,6405.90.9060,6405.90.90.00,6,review,6405.90.90.00 is not a 10-digit line in 2026HTSRev24 | missing: whether the leather flocking is durable enough to count as the outer sole material in contact with the ground under CBP practice | confidence medium
+1,N358104-1,footwear,men's cupsole sneaker,6404.11.9020,6404.11.90.20,10,review,"rate line depends on customs value per unit, which a listing never gives"
+1,N361081-1,footwear,child's athletic-style shoe,6404.11.8590,6404.11.80.00,6,review,6404.11.80.00 is not a 10-digit line in 2026HTSRev24 | missing: confirmation that the upper's external surface is predominantly textile rather than polyurethane coating; whether the shoe qualifies as sports/athletic footwear for 6404.11 versus 6404.19; exact customs value per pair (whether it is exactly $6.50 or $12) | confidence medium
+1,N355778-1,footwear,wading boot,6402.91.9035,6402.91.90.10,6,review,"missing: men's, women's or children's sizing | confidence medium | rate line depends on customs value per unit, which a listing never gives"
+1,N356615-1,footwear,men's slip-on dress shoe,6402.99.3145,6402.99.31.65,6,review,"missing: confirmation that the shoe is not protective footwear against water, oil, cold or inclement weather; current statistical suffix structure under 6402.99.31 should be verified | confidence medium"
+1,N359450-1,footwear,women's loafer,6404.19.3760,6405.90.90.00,0,review,6405.90.90.00 is not a 10-digit line in 2026HTSRev24
+1,N359450-2,footwear,women's casual cotton eyelet shoe,6404.19.9060,6405.20.30.00,0,review,6405.20.30.00 is not a 10-digit line in 2026HTSRev24 | missing: whether CBP treats this fiber coating as a textile outer sole rather than an accessory to a rubber/plastics sole | confidence medium
+1,N361358-1,footwear,men's baseball cleat,6402.19.9031,6402.19.15.20,6,review,confidence medium
+1,N362034-1,apparel,men's performance polo,6105.20.2010,6105.20.20.10,10,auto,
+1,N362034-2,apparel,men's performance tee,6110.30.3053,6110.30.30.53,10,review,confidence medium
+1,N361742-1,apparel,women's knit and woven blouse,6206.40.3035,6206.40.30.10,6,review,"missing: relative weight and surface area of the knit and woven components, to confirm essential character | confidence medium"
+1,N362589-1,apparel,men's knit and woven jacket,6201.40.7511,6201.40.75.11,10,review,"missing: whether the woven fabric meets the water-resistance test of additional U.S. note 2 to chapter 62; whether the garment qualifies as recreational performance outerwear; down content, if any | confidence medium"
+1,N361038-1,apparel,girls' long-sleeve rash guard,6110.30.3059,6110.30.30.53,6,review,confidence medium
+1,N361038-2,apparel,men's crew sweatshirt,6110.20.2041,6110.20.20.41,10,review,confidence medium
+1,N361038-3,apparel,men's hooded pullover (loose bottom band),6110.20.2069,6110.20.20.79,6,review,confidence medium
+1,N361038-4,apparel,men's hooded pullover with woven chest overlay,6110.20.2069,6110.20.20.20,6,auto,
+1,N361038-5,apparel,men's flocked woven jacket,6210.20.9049,6210.40.50.31,4,review,6210.40.50.31 is not a 10-digit line in 2026HTSRev24 | missing: fiber content by weight of the complete flocked fabric (base fabric plus flock) | confidence medium
+1,N361819-1,apparel,men's fleece jacket with woven overlay,6101.30.2010,6101.30.20.10,10,review,"missing: relative surface area and weight of the woven overlay versus the knit fleece, to confirm essential character | confidence medium"
+1,N361819-2,apparel,women's fleece jacket with woven overlay,6102.30.2010,6102.30.20.10,10,auto,
+1,N351214-1,apparel,men's bonded sleeveless jacket,6101.30.2010,6201.40.20.10,0,review,"6201.40.20.10 is not a 10-digit line in 2026HTSRev24 | missing: whether the garment meets the recreational performance outerwear criteria (water-resistant treatment, taped seams, other qualifying features) | confidence medium"
+1,N360338-1,apparel,women's knit zip bomber-style top,6110.20.2079,6102.20.00.10,0,review,confidence medium
+1,N361618-1,apparel,women's cotton skort,6204.52.2030,6204.62.40.56,4,review,6204.62.40.56 is not a 10-digit line in 2026HTSRev24
+1,N359582-1,apparel,men's cotton shorts,6203.42.4551,6203.42.40.60,6,review,6203.42.40.60 is not a 10-digit line in 2026HTSRev24
+1,N357052-1,apparel,women's cotton trousers,6204.62.8018,6204.62.40.11,6,review,6204.62.40.11 is not a 10-digit line in 2026HTSRev24 | missing: whether the fabric is blue denim (or other denim/corduroy); whether the trousers are of women's or girls' sizes (adult) | confidence medium
+1,N355847-1,apparel,men's flannel shirt (adaptive),6205.20.2047,6205.20.20.26,6,review,missing: whether the yarn-dyed fabric has two or more colors in the warp and/or filling | confidence medium
+1,N348145-1,apparel,women's metallic-yarn sweater,6110.30.3020,6110.30.15.20,6,review,confidence medium
+1,N351060-1,apparel,women's sleeveless multi-fiber sweater,6110.90.9030,6110.30.30.51,4,review,missing: confirmation of the sweater vs. vest statistical treatment for this sleeveless garment | confidence medium
+1,N348144-1,apparel,women's sequined multi-fiber sweater,6110.90.9026,6110.20.20.20,4,auto,
+1,N362503-1,apparel,women's knit blazer-style jacket,6104.33.2000,6104.33.20.00,10,review,"missing: garment length (whether it extends to mid-thigh, which would make it a coat of 6102); whether it is worn as an outerwear coat or as a blazer/jacket | confidence medium"
+1,N363384-1,apparel,men's faux leather jacket,3926.20.9050,3926.20.90.50,10,auto,
+1,N362517-1,apparel,women's modal top with shelf bra,6114.30.1020,6109.90.10.60,0,review,confidence medium
+1,N362517-2,apparel,women's modal knit shorts,6104.69.2060,6104.63.20.30,4,review,confidence medium
+1,N356534-1,apparel,women's rib knit blouse,6106.10.0010,6106.10.00.10,10,auto,
+1,N356534-2,apparel,women's knit and woven dress,6204.42.3050,6204.42.00.30,6,review,6204.42.00.30 is not a 10-digit line in 2026HTSRev24 | missing: whether the dress is a certified hand-loomed or folklore product (very unlikely) | confidence medium
+1,N355880-1,apparel,women's rayon-blend blouse (from a set),6206.40.3035,6204.29.40.34,0,review,missing: whether the blouse and shorts are put up together for retail sale as one set; confirmation of the statistical suffix for the blouse component of the ensemble | confidence medium
+1,N355880-2,apparel,women's rayon-blend shorts (from a set),6204.69.2840,6204.69.25.30,6,review,"6204.69.25.30 is not a 10-digit line in 2026HTSRev24 | missing: whether the shorts and blouse are of corresponding style, color and composition, in compatible sizes, and put up together for retail sale (ensemble under Chapter 62 Note 3(b)); the 10-digit statistical suffix for shorts under 6204.69.25, which should be confirmed in the current schedule | confidence low"
+1,N355880-3,apparel,women's off-the-shoulder rayon top (from a set),6211.43.1062,6204.29.40.22,0,review,missing: confirmation the set is sold together at retail as an ensemble (sizes/colors matching); exact statistical suffix for top within 6204.29.40 | confidence medium
+1,N355880-4,apparel,women's rayon trousers (from a set),6204.69.2810,6204.69.90.44,6,review,6204.69.90.44 is not a 10-digit line in 2026HTSRev24 | missing: whether the top and trousers are put up together for retail sale in corresponding sizes (ensemble under note 3); whether the top is knit or woven | confidence medium
+1,N356781-1,apparel,girls' cotton gauze peplum top,6206.30.3061,6206.30.30.51,6,review,confidence medium
+1,N363378-1,home,printed kitchen towel,6302.93.2000,6302.93.20.00,10,auto,
+1,N363378-2,home,dishcloth set,6307.10.2028,6307.10.10.90,6,auto,
+1,N363378-3,home,dish drying mat,6304.93.0000,6307.90.98.91,0,auto,
+1,N352117-1,home,printed cotton duvet cover,6302.21.9050,6302.21.90.20,6,auto,
+1,N352117-2,home,knit fitted sheet,6302.10.0008,6302.10.00.20,6,auto,
+1,N352117-3,home,jacquard cotton dish towels,6302.91.0035,6302.91.00.25,6,auto,
+1,N360755-1,home,woven polyester throw blanket,6301.40.0010,6301.40.00.20,6,auto,
+1,N360755-2,home,plush knit throw blanket,6301.40.0020,6301.40.00.20,10,auto,
+1,N352005-1,home,striped fleece blanket,6301.40.0020,6301.40.00.20,10,auto,
+1,N352005-2,home,fringed plaid woven blanket,6301.40.0010,6301.40.00.10,10,auto,
+1,N353868-1,apparel,holiday motif knit socks,6115.96.9020,6115.96.90.20,10,review,missing: whether the socks are footless/ankle styles or contain lace or net trim affecting the statistical suffix | confidence medium
+1,N350749-1,apparel,foot drop support sock,6115.96.6020,9021.10.00.50,0,review,confidence medium
+1,N355201-1,footwear,textile workout foot wraps,6405.20.9060,6405.20.90.60,10,review,"missing: men's, women's or unisex sizing; surface area of the outer sole covered by silicone dots | confidence medium"
+1,N362902-1,accessories,novelty phone wallet,4202.32.9300,4202.32.95.00,6,review,4202.32.95.00 is not a 10-digit line in 2026HTSRev24 | missing: whether the textile outer surface is of pile or tufted construction | confidence medium
+1,N355452-1,accessories,passport wallet,4202.32.1000,4202.32.10.00,10,auto,
+1,N351542-1,accessories,structured clutch handbag,4202.22.1500,4202.22.15.00,10,review,"missing: substrate/base material under the plastic coating (textile, leather, or plastic sheeting) | confidence medium"
+1,N354818-1,accessories,plastic ID card case with wrist strap,4202.32.1000,4202.32.20.00,6,auto,
+1,N349467-1,accessories,magnetic leather card holder,4202.31.6000,4202.31.60.00,10,review,missing: confirmation that the leather covers the entire outer surface (no exposed polycarbonate areas forming the outer surface) | confidence medium
+1,N359114-1,accessories,wool felt sauna hat,6505.00.4090,6505.00.08.00,6,review,confidence medium
+1,N358163-1,accessories,novelty fish headpiece,6505.00.6090,6505.00.30.60,6,review,6505.00.30.60 is not a 10-digit line in 2026HTSRev24 | missing: Confirmation that the item is not in part of braid; Current statistical suffix breakdown under 6505.00.30 | confidence medium
+1,N347492-1,accessories,split leather belt,4203.30.0000,4203.30.00.00,10,auto,
+1,N347492-2,accessories,woven polyester-rubber belt,6217.10.9530,6217.10.95.30,10,review,confidence medium
+1,N357844-1,apparel,woven bib apron,6211.43.1092,6211.43.00.91,6,review,6211.43.00.91 is not a 10-digit line in 2026HTSRev24 | confidence medium
+1,N357844-2,accessories,woven chef-style hat,6505.00.6090,6505.00.90.90,6,review,"6505.00.90.90 is not a 10-digit line in 2026HTSRev24 | missing: whether the hat contains any braid; statistical breakout under 6505.00.90 (for example, use as part of a uniform or certified ensemble) | confidence medium"
+1,N356079-1,apparel,women's knit puff-sleeve top,6106.10.0010,6106.10.00.10,10,auto,
+1,N356079-2,apparel,women's knit mock-neck pullover,6110.20.2079,6110.20.20.69,6,review,"missing: whether the garment has sweatshirt features (e.g., brushed or napped inner surface) | confidence medium"
+1,N356079-3,apparel,women's knit sleeveless top,6106.20.2010,6106.20.20.30,6,review,"missing: armhole depth and neckline depth, which decide whether it is a tank top under 6109 | confidence medium"
+1,N351110-1,home,children's hooded bath towel,6302.60.0020,6302.60.00.10,6,auto,
+1,N362359-1,home,unfinished cotton exfoliating cloth,6302.91.0060,6307.90.98.91,0,review,missing: whether the cheesecloth is a gauze/terry or other weave that might support 6302 toilet linen classification | confidence medium
+1,N358469-1,apparel,women's knit sleeveless blouse,6106.10.0010,6106.10.00.10,10,auto,
+1,N358469-2,apparel,women's knit shelf-bra tank,6114.30.1020,6109.90.10.65,0,auto,
+1,N351827-1,apparel,men's coated woven outer jacket,6210.20.5029,6210.40.50.31,4,review,6210.40.50.31 is not a 10-digit line in 2026HTSRev24 | missing: whether the garment meets the water-resistance test of Additional U.S. Note 2 to Chapter 62 | confidence medium
+1,N351827-2,apparel,men's bonded pile-knit inner jacket,6101.30.2010,6201.40.75.11,0,review,"missing: whether the garment meets the HTSUS water-resistance test (Additional U.S. Note 2, chapter 62) | confidence medium"
+1,N360460-1,apparel,women's knit pull-on pants,6104.63.2006,6104.63.20.30,6,auto,
+1,N360460-2,apparel,women's knit pull-on shorts,6104.63.2030,6104.63.20.30,10,auto,
+1,N360460-3,apparel,women's knit henley top,6106.20.2010,6106.20.20.10,10,auto,
+1,N360460-4,apparel,women's knit tank top,6109.90.1065,6109.90.10.70,6,auto,
+1,N360460-5,apparel,women's knit shirred strap top,6114.30.1020,6109.90.10.50,0,review,missing: Whether 6109.90.1050 is the correct women's tank top statistical suffix in the current HTSUS | confidence medium

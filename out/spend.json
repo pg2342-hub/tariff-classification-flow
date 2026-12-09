@@ -1,4 +1,15 @@
 {
- "files": [],
- "total_usd": 0.0
+ "files": [
+  {
+   "cost_usd": 0.716,
+   "file": "runs/cross/run1.json",
+   "usage": {
+    "cache_creation_input_tokens": 1279,
+    "cache_read_input_tokens": 106157,
+    "input_tokens": 13536,
+    "output_tokens": 67514
+   }
+  }
+ ],
+ "total_usd": 0.72
 }
