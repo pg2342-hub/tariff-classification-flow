@@ -1,0 +1,85 @@
+run,id,category,item,ruling_code,model_code,match,route,reasons
+1,N361396-1,footwear,unisex house slipper,6405.20.9015,6404.19.37.15,0,review,missing: percentage by weight of rubber or plastics in the whole slipper (under 10% would move it to 6404.19.30); whether the embedded textile threads make textile the predominant ground-contact material | confidence medium
+1,N360629-1,footwear,women's cycling shoe,6404.11.9050,6404.11.90.50,10,review,"rate line depends on customs value per unit, which a listing never gives"
+1,N363548-1,footwear,women's garden clog,6401.99.9000,6402.99.90.65,0,review,"missing: customs value per pair; material of the foxing-like band (whether wholly or almost wholly rubber/plastics) | confidence medium | rate line depends on customs value per unit, which a listing never gives"
+1,N361892-1,footwear,unisex athletic shoe (style 1),6402.99.9005,6402.99.90.05,10,review,"missing: whether the shoe has a protective metal toe-cap; whether the 3D printed overlays count as upper material or as accessories/reinforcements under note 4(a) | confidence medium | rate line depends on customs value per unit, which a listing never gives"
+1,N361892-2,footwear,men's athletic shoe (style 2),6402.99.9005,6402.99.90.05,10,review,"rate line depends on customs value per unit, which a listing never gives"
+1,N361820-1,footwear,women's casual flat shoe,6402.99.3165,6402.99.31.65,10,auto,
+1,N359996-1,footwear,men's golf shoe,6402.19.9031,6402.19.90.31,10,review,"rate line depends on customs value per unit, which a listing never gives"
+1,N358788-1,footwear,men's waterproof boot,6405.90.9060,6405.90.90.60,10,review,"missing: confirmation that the leather flocking is durable and not a temporary or removable surface treatment, which decides whether it counts as the outer sole material | confidence medium"
+1,N358104-1,footwear,men's cupsole sneaker,6404.11.9020,6404.11.90.20,10,review,"rate line depends on customs value per unit, which a listing never gives"
+1,N361081-1,footwear,child's athletic-style shoe,6404.11.8590,6404.11.89.90,6,review,"missing: whether the shoe qualifies as sports/athletic footwear (6404.11) or other footwear (6404.19); customs value per pair confirmed as over $6.50 (not exactly $6.50); whether the polyurethane is a coating on the textile, so the upper counts as textile | confidence medium | rate line depends on customs value per unit, which a listing never gives"
+1,N355778-1,footwear,wading boot,6402.91.9035,6402.91.90.35,10,review,"missing: men's, women's or unisex sizing; whether it is work footwear | confidence medium | rate line depends on customs value per unit, which a listing never gives"
+1,N356615-1,footwear,men's slip-on dress shoe,6402.99.3145,6402.99.31.45,10,review,missing: whether it incorporates a protective metal toe-cap; whether it is made on a wood or cork base or platform | confidence medium
+1,N359450-1,footwear,women's loafer,6404.19.3760,6402.99.41.00,0,auto,
+1,N359450-2,footwear,women's casual cotton eyelet shoe,6404.19.9060,6404.19.36.60,6,review,missing: whether the lace is functional (holds the shoe to the foot) or only decorative | confidence medium
+1,N361358-1,footwear,men's baseball cleat,6402.19.9031,6402.19.90.31,10,review,"rate line depends on customs value per unit, which a listing never gives"
+1,N362034-1,apparel,men's performance polo,6105.20.2010,6105.20.20.10,10,auto,
+1,N362034-2,apparel,men's performance tee,6110.30.3053,6109.90.10.07,0,auto,
+1,N361742-1,apparel,women's knit and woven blouse,6206.40.3035,6206.40.30.35,10,review,"missing: whether the woven fabric has two or more colors in the warp and/or filling; confirmation that the front panel imparts essential character (relative weight, value and visibility of the knit and woven components) | confidence medium"
+1,N362589-1,apparel,men's knit and woven jacket,6201.40.7511,6201.40.75.11,10,review,"missing: whether the garment is water resistant (would move it to 6201.40.70.00); whether it qualifies as recreational performance outerwear (taped seams, water-resistant treatment, other listed features) | confidence medium"
+1,N361038-1,apparel,girls' long-sleeve rash guard,6110.30.3059,6110.30.30.59,10,review,confidence medium
+1,N361038-2,apparel,men's crew sweatshirt,6110.20.2041,6110.20.20.41,10,auto,
+1,N361038-3,apparel,men's hooded pullover (loose bottom band),6110.20.2069,6110.20.20.41,6,auto,
+1,N361038-4,apparel,men's hooded pullover with woven chest overlay,6110.20.2069,6110.20.20.41,6,auto,
+1,N361038-5,apparel,men's flocked woven jacket,6210.20.9049,6210.20.90.00,6,review,"6210.20.90.00 is not a 10-digit line in 2026HTSRev24 | missing: fiber content by weight of the complete garment fabric, including the viscose flock; whether cotton or man-made fiber predominates by weight overall | confidence medium"
+1,N361819-1,apparel,men's fleece jacket with woven overlay,6101.30.2010,6101.30.20.10,10,review,missing: relative surface area/weight of knit fleece versus woven overlay (essential character) | confidence medium
+1,N361819-2,apparel,women's fleece jacket with woven overlay,6102.30.2010,6102.30.20.10,10,review,missing: surface area or weight share of the woven yoke overlays relative to the knit fleece | confidence medium
+1,N351214-1,apparel,men's bonded sleeveless jacket,6101.30.2010,6201.40.75.11,0,review,missing: whether the garment meets the water resistant test of Additional U.S. Note 2 (6201.40.70.00); whether it qualifies as recreational performance outerwear; whether CBP treats the laminate as heading 5903 fabric (6210.20) | confidence low
+1,N360338-1,apparel,women's knit zip bomber-style top,6110.20.2079,6110.20.20.79,10,review,missing: whether the garment is knit to shape under statistical note 6 | confidence medium
+1,N361618-1,apparel,women's cotton skort,6204.52.2030,6204.52.20.70,6,review,missing: whether the fabric is corduroy or blue denim; whether the skirt panel fully covers the shorts front and back (skirt versus shorts treatment) | confidence medium
+1,N359582-1,apparel,men's cotton shorts,6203.42.4551,6203.42.45.51,10,review,missing: whether the fabric contains compact yarns of the 5205 statistical numbers listed (which would move the line to 6203.42.45.03) | confidence medium
+1,N357052-1,apparel,women's cotton trousers,6204.62.8018,6204.62.80.18,10,review,missing: whether the fabric is corduroy or blue denim; whether the fabric contains compact yarns | confidence medium
+1,N355847-1,apparel,men's flannel shirt (adaptive),6205.20.2047,6205.20.20.47,10,review,"missing: whether the fabric has two or more colors in the warp and/or filling (e.g., plaid or check versus a solid color); whether the fabric contains compact yarns | confidence medium"
+1,N348145-1,apparel,women's metallic-yarn sweater,6110.30.3020,6110.30.30.20,10,review,"missing: whether the composite yarn would be treated as chenille or other yarn of heading 5606 rather than man-made filament yarn, which could move the sweater to 6110.90 | confidence medium"
+1,N351060-1,apparel,women's sleeveless multi-fiber sweater,6110.90.9030,6110.30.30.20,4,auto,
+1,N348144-1,apparel,women's sequined multi-fiber sweater,6110.90.9026,6110.30.30.20,4,review,confidence medium
+1,N362503-1,apparel,women's knit blazer-style jacket,6104.33.2000,6104.33.20.00,10,review,missing: whether the garment is designed for wear over other clothing for protection from the weather (heading 6102) rather than as a tailored suit-type jacket | confidence medium
+1,N363384-1,apparel,men's faux leather jacket,3926.20.9050,3926.20.90.50,10,auto,
+1,N362517-1,apparel,women's modal top with shelf bra,6114.30.1020,6109.90.10.65,0,auto,
+1,N362517-2,apparel,women's modal knit shorts,6104.69.2060,6104.69.20.30,6,review,confidence medium
+1,N356534-1,apparel,women's rib knit blouse,6106.10.0010,6106.10.00.10,10,auto,
+1,N356534-2,apparel,women's knit and woven dress,6204.42.3050,6204.42.30.50,10,review,"missing: whether the woven fabric is corduroy; whether the woven fabric has two or more colors in the warp and/or filling (yarn-dyed); fiber content by weight of the whole garment, to confirm cotton predominates | confidence medium"
+1,N355880-1,apparel,women's rayon-blend blouse (from a set),6206.40.3035,6204.29.20.40,0,review,missing: whether the fabric has two or more colors in the warp and/or filling (yarn-dyed); whether blouse and shorts are of corresponding sizes and put up together for retail sale | confidence medium
+1,N355880-2,apparel,women's rayon-blend shorts (from a set),6204.69.2840,6204.29.20.25,4,review,missing: whether the shorts and blouse are imported and put up together for retail sale in corresponding sizes (ensemble conditions) | confidence medium
+1,N355880-3,apparel,women's off-the-shoulder rayon top (from a set),6211.43.1062,6204.29.20.50,0,review,"missing: whether the top and trousers are put up together for retail sale in corresponding sizes, which the ensemble definition requires; whether the fabric has two or more colors in the warp and/or filling, if the top were treated as a blouse | confidence medium"
+1,N355880-4,apparel,women's rayon trousers (from a set),6204.69.2810,6204.29.20.20,4,review,"missing: whether the top and trousers are of the same style, colour and corresponding size and put up together for retail sale (ensemble criteria) | confidence medium"
+1,N356781-1,apparel,girls' cotton gauze peplum top,6206.30.3061,6206.30.30.61,10,review,missing: whether fabric has two or more colors in the warp and/or filling (yarn-dyed); whether imported as part of a playsuit; whether it contains compact yarns | confidence medium
+1,N363378-1,home,printed kitchen towel,6302.93.2000,6302.93.20.00,10,auto,
+1,N363378-2,home,dishcloth set,6307.10.2028,6307.10.20.28,10,auto,
+1,N363378-3,home,dish drying mat,6304.93.0000,6307.90.98.91,0,review,confidence medium
+1,N352117-1,home,printed cotton duvet cover,6302.21.9050,6302.21.90.50,10,auto,
+1,N352117-2,home,knit fitted sheet,6302.10.0008,6302.10.00.08,10,auto,
+1,N352117-3,home,jacquard cotton dish towels,6302.91.0035,6302.91.00.35,10,auto,
+1,N360755-1,home,woven polyester throw blanket,6301.40.0010,6301.40.00.10,10,auto,
+1,N360755-2,home,plush knit throw blanket,6301.40.0020,6301.40.00.20,10,auto,
+1,N352005-1,home,striped fleece blanket,6301.40.0020,6301.40.00.20,10,auto,
+1,N352005-2,home,fringed plaid woven blanket,6301.40.0010,6301.40.00.10,10,auto,
+1,N353868-1,apparel,holiday motif knit socks,6115.96.9020,6115.96.90.20,10,review,missing: whether the socks contain lace or net | confidence medium
+1,N350749-1,apparel,foot drop support sock,6115.96.6020,9021.10.00.90,0,auto,
+1,N355201-1,footwear,textile workout foot wraps,6405.20.9060,6405.20.90.30,6,review,"missing: men's, women's or unisex sizing; whether the silicone dots make up the majority of the sole surface in contact with the ground | confidence medium"
+1,N362902-1,accessories,novelty phone wallet,4202.32.9300,4202.32.93.00,10,auto,
+1,N355452-1,accessories,passport wallet,4202.32.1000,4202.32.10.00,10,auto,
+1,N351542-1,accessories,structured clutch handbag,4202.22.1500,4202.22.15.00,10,review,"missing: substrate material under the plastics coating (e.g. textile fabric, paperboard); whether the plastics coating is visible to the naked eye | confidence medium"
+1,N354818-1,accessories,plastic ID card case with wrist strap,4202.32.1000,4202.32.10.00,10,auto,
+1,N349467-1,accessories,magnetic leather card holder,4202.31.6000,4202.31.60.00,10,auto,
+1,N359114-1,accessories,wool felt sauna hat,6505.00.4090,6505.00.08.00,6,review,missing: whether the hat was felted directly into a hood or cone shape (heading 6501 hat body) or cut and made up from flat felt fabric in the piece | confidence medium
+1,N358163-1,accessories,novelty fish headpiece,6505.00.6090,6505.00.60.90,10,review,missing: whether any part is made of braid | confidence medium
+1,N347492-1,accessories,split leather belt,4203.30.0000,4203.30.00.00,10,auto,
+1,N347492-2,accessories,woven polyester-rubber belt,6217.10.9530,6217.10.95.30,10,auto,
+1,N357844-1,apparel,woven bib apron,6211.43.1092,6211.43.10.92,10,review,missing: men's or women's (gender of the intended wearer) | confidence medium
+1,N357844-2,accessories,woven chef-style hat,6505.00.6090,6505.00.80.90,6,review,missing: whether any part is made of braid; whether sized for babies | confidence medium
+1,N356079-1,apparel,women's knit puff-sleeve top,6106.10.0010,6106.10.00.10,10,review,missing: confirmation that the banded hem does not tighten the garment at the bottom | confidence medium
+1,N356079-2,apparel,women's knit mock-neck pullover,6110.20.2079,6110.20.20.79,10,review,missing: whether the major panels are knit to shape (statistical note 6); whether the inner surface is brushed or napped (sweatshirt) | confidence medium
+1,N356079-3,apparel,women's knit sleeveless top,6106.20.2010,6114.30.10.20,0,auto,
+1,N351110-1,home,children's hooded bath towel,6302.60.0020,6302.60.00.20,10,auto,
+1,N362359-1,home,unfinished cotton exfoliating cloth,6302.91.0060,6307.90.98.91,0,auto,
+1,N358469-1,apparel,women's knit sleeveless blouse,6106.10.0010,6109.10.00.60,0,review,confidence medium
+1,N358469-2,apparel,women's knit shelf-bra tank,6114.30.1020,6109.90.10.65,0,auto,
+1,N351827-1,apparel,men's coated woven outer jacket,6210.20.5029,6210.20.50.00,6,review,6210.20.50.00 is not a 10-digit line in 2026HTSRev24 | missing: whether the jacket qualifies as recreational performance outerwear (U.S. Note 2 to Chapter 62 features); confirmation of the 10-digit statistical suffix under 6210.20.50 | confidence medium
+1,N351827-2,apparel,men's bonded pile-knit inner jacket,6101.30.2010,6201.40.75.11,0,review,missing: which fabric layer imparts essential character (woven vs knit pile) under GRI 3(b); whether the jacket meets recreational performance outerwear criteria; whether the fabric is water resistant per Additional U.S. Note 2 | confidence medium
+1,N360460-1,apparel,women's knit pull-on pants,6104.63.2006,6104.63.20.06,10,review,missing: confirmation that the 5 percent spandex is by weight of elastomeric yarn | confidence medium
+1,N360460-2,apparel,women's knit pull-on shorts,6104.63.2030,6104.63.20.30,10,auto,
+1,N360460-3,apparel,women's knit henley top,6106.20.2010,6110.30.30.59,0,review,missing: whether the garment is knit to shape (statistical note 6) | confidence medium
+1,N360460-4,apparel,women's knit tank top,6109.90.1065,6109.90.10.65,10,auto,
+1,N360460-5,apparel,women's knit shirred strap top,6114.30.1020,6109.90.10.65,0,auto,

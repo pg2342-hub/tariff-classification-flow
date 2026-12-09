@@ -1,13 +1,38 @@
 {
- "by_category": {},
+ "by_category": {
+  "accessories": {
+   "agree_10": 80.0,
+   "agree_4": 100.0,
+   "agree_6": 100.0,
+   "cases_x_runs": 10
+  },
+  "apparel": {
+   "agree_10": 52.2,
+   "agree_4": 73.9,
+   "agree_6": 65.2,
+   "cases_x_runs": 46
+  },
+  "footwear": {
+   "agree_10": 62.5,
+   "agree_4": 81.2,
+   "agree_6": 81.2,
+   "cases_x_runs": 16
+  },
+  "home": {
+   "agree_10": 83.3,
+   "agree_4": 83.3,
+   "agree_6": 83.3,
+   "cases_x_runs": 12
+  }
+ },
  "cases": 84,
  "effort": "low",
  "hts_release": "2026HTSRev24",
  "hts_release_start": "12/07/2026",
  "mean": {
-  "agree_10": 0.0,
-  "agree_4": 0.0,
-  "agree_6": 0.0
+  "agree_10": 61.9,
+  "agree_4": 79.8,
+  "agree_6": 75.0
  },
  "memory_only_baseline": {
   "by_category": {
@@ -58,6 +83,19 @@
  },
  "model": "claude-opus-5-5",
  "rulings": 55,
- "runs": [],
+ "runs": [
+  {
+   "agree_10": 61.9,
+   "agree_4": 79.8,
+   "agree_6": 75.0,
+   "auto": 34,
+   "auto_right_10": 23,
+   "cases": 84,
+   "invalid_codes": 2,
+   "run": 1,
+   "wrong_10": 32,
+   "wrong_caught": 21
+  }
+ ],
  "same_code_all_runs": 0
 }
