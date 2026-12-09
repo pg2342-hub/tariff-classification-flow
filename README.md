@@ -16,11 +16,28 @@ Demo page: https://pranavgudise.dev/tariff-classification-flow/
 | 4. Exceptions | Code routes to a person: a code that is not a line in the release, a quote that is not in the listing, a missing fact, confidence below high, two possible subheadings named in the first pass, or a rate line that depends on customs value | `flow/classify.py` |
 | 5. Output | Per-SKU table, per-catalog summary, exception queue, validation score, spend | `scripts/assemble.py`, `out/` |
 
+## Results
+
+Validation, 84 products from 55 CBP New York ruling letters (Apr 2025 to Aug 2026), three runs:
+
+| | Heading (4 digits) | Subheading (6 digits) | Full code (10 digits) |
+| --- | --- | --- | --- |
+| From memory (one run) | 83.3% | 76.2% | 32.1% |
+| Reading the schedule (mean of three runs) | 81.7% | 76.6% | 63.9% |
+
+- From memory, 19 of 84 codes were not a line in the schedule at all; reading the schedule, 5 across three runs.
+- The exception rules sent 80 of the 91 wrong full codes (three runs) to a person. Of the 55 answers coded with no person, 44 match CBP to all 10 digits.
+- The same code came back on all three runs for 67 of 84 cases.
+
+Catalogs, 600 products: 63 coded with no person (men's apparel 41, footwear and leather goods 18, home textiles 4, men's and women's apparel 0). The rest go to a person, most because the listing does not state fiber content, knit or woven construction, or the material of the upper and sole. Median column 1 rate on the lines chosen: 16.5% (both apparel catalogs), 8.5% (footwear and leather goods), 6.7% (home textiles).
+
+Claude calls for everything in `runs/` cost $10.06 (`out/spend.json`).
+
 ## Data
 
 - Catalogs: public `/products.json` feeds of four mid-market direct-to-consumer brands (men's apparel, men's and women's apparel, footwear and leather goods, home textiles), fetched 2026-12-09. Domains are in `flow/config.py`.
 - Tariff schedule: 2026 HTS Revision 24 (effective 2026-12-07), all chapters exported from the USITC HTS REST API on 2026-12-09.
-- Validation: 84 products described in 2025 and 2026 New York ruling letters from CBP's Customs Rulings Online Search System, transcribed by hand to the product facts only (no codes, no reasoning, no importer names). `data/cross/cases.jsonl`.
+- Validation: 84 products described in 55 New York ruling letters dated April 2025 to August 2026 from CBP's Customs Rulings Online Search System, transcribed by hand to the product facts only (no codes, no reasoning, no importer names). `data/cross/cases.jsonl`.
 
 ## Scope
 
