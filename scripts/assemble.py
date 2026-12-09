@@ -36,9 +36,9 @@ def pct(x, n):
     return round(100 * x / n, 1) if n else 0.0
 
 
-def score_cross():
+def score_cross(which="cross"):
     cases = load_cases()
-    rs = runs("cross")
+    rs = runs(which)
     per_run, rows = [], []
     for k, r in enumerate(rs, 1):
         recs = [(c, K.check(r["results"].get(c["id"]), K.case_text(c))) for c in cases]
@@ -182,6 +182,7 @@ def spend():
 
 def write_csv(path, rows):
     if not rows:
+        path.unlink(missing_ok=True)
         return
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
@@ -193,6 +194,8 @@ def write_csv(path, rows):
 def main():
     OUT.mkdir(exist_ok=True)
     score, rows = score_cross()
+    base, base_rows = score_cross("cross_memory")
+    score["memory_only_baseline"] = {"runs": base["runs"], "mean": base["mean"], "by_category": base["by_category"]}
     summary, skus, exc = catalog()
     meta = {
         "hts_release": hts.load()["release"],
@@ -202,6 +205,7 @@ def main():
     }
     (OUT / "cross_score.json").write_text(json.dumps({**meta, **score}, indent=1, sort_keys=True) + "\n")
     write_csv(OUT / "cross_cases.csv", rows)
+    write_csv(OUT / "cross_memory_cases.csv", base_rows)
     if summary is not None:
         (OUT / "catalog_summary.json").write_text(
             json.dumps({**meta, "catalogs": summary}, indent=1, sort_keys=True) + "\n"

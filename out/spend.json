@@ -2,7 +2,7 @@
  "files": [
   {
    "cost_usd": 0.716,
-   "file": "runs/cross/run1.json",
+   "file": "runs/cross_memory/run1.json",
    "usage": {
     "cache_creation_input_tokens": 1279,
     "cache_read_input_tokens": 106157,

@@ -9,14 +9,32 @@ import re
 
 from flow import config as C, hts
 
+FIRST_PASS = """You classify consumer products for U.S. import under the Harmonized Tariff Schedule of the United States (HTSUS). This is the first of two passes: name the 6-digit subheading (dddd.dd) that most likely applies, by the General Rules of Interpretation, using only facts stated in the product text. If a second subheading is a real possibility (for example knit or woven is not stated, or the garment could be a tank top or another knit top), name it too. Give at most two, most likely first. Answer with the subheadings only."""
+
+
+def first_schema():
+    return {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["subheadings"],
+        "properties": {"subheadings": {"type": "array", "items": {"type": "string"}}},
+    }
+
+
+def with_schedule(text, subheadings):
+    """The second-pass input: the product text, then the schedule lines a person would read."""
+    out = hts.outline(subheadings[:2])
+    return f"{text}\n\nTARIFF SCHEDULE LINES ({hts.load()['release_title']}) for the subheadings proposed in the first pass:\n{out or '(none of the proposed subheadings exist)'}"
+
+
 INSTRUCTIONS = """You classify consumer products for U.S. import under the Harmonized Tariff Schedule of the United States (HTSUS). A licensed customs broker reviews anything you are not sure of, so say plainly when the facts are not enough.
 
 For the product you are given:
 
 1. Apply the General Rules of Interpretation in order: heading first (GRI 1, with section and chapter notes), then subheading. Use only facts stated in the product text. Do not assume a fiber content, a construction (knit or woven), a gender, an outer sole material, or a value that the text does not give.
-2. Give hts10: the full 10-digit statistical line, formatted dddd.dd.dd.dd. Give your best line even when a fact is missing, and list that fact in missing_facts.
-3. reasoning: two to four plain sentences naming the heading and why, then the subheading choice.
-4. facts_used: each product fact that decided the code, with quote copied exactly, character for character, from the product text (a short phrase is enough). Never quote words that are not in the text.
+2. Give hts10: the full 10-digit statistical line, formatted dddd.dd.dd.dd. The schedule lines for the subheadings proposed in a first pass follow the product text; pick hts10 from the 10-digit lines shown there when one fits. If none fits, give your best line, set confidence low, and say which subheading you would check instead. Give your best line even when a fact is missing, and list that fact in missing_facts.
+3. reasoning: at most two plain sentences: the heading and why, then the line.
+4. facts_used: up to four product facts that decided the code, with quote copied exactly, character for character, from the product text (a short phrase is enough). Never quote words that are not in the text.
 5. missing_facts: each fact a broker would need that the text does not state and that could change the 10-digit line (for example "fiber content by weight", "knit or woven", "men's or women's", "outer sole material", "upper material by surface area", "customs value per pair"). Empty when nothing is missing.
 6. confidence: high only when the stated facts settle every digit; medium when a statistical suffix or one fact is uncertain; low when the heading itself is uncertain.
 7. question: when anything is missing or uncertain, the one question to send the supplier or merchandiser that would settle it. Empty when confidence is high.

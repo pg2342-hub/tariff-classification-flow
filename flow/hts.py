@@ -25,7 +25,7 @@ def dotted(d):
 @lru_cache(maxsize=1)
 def load(path=None):
     data = json.loads(Path(path or ROOT / "data/hts.json").read_text())
-    rows, stack, by = data["rows"], [], {}
+    rows, stack, by, order = data["rows"], [], {}, []
     for r in rows:
         ind = int(r["indent"] or 0)
         while stack and stack[-1][0] >= ind:
@@ -34,7 +34,9 @@ def load(path=None):
         if r["htsno"]:
             d = digits(r["htsno"])
             by[d] = {**r, "digits": d, "path": [s for _, s in stack]}
+        order.append((digits(r["htsno"]), ind, r["description"].strip(), r["general"]))
     return {
+        "order": order,
         "release": data["release"],
         "release_title": data.get("release_title", ""),
         "release_start": data.get("release_start", ""),
@@ -107,3 +109,26 @@ def stat_lines(code8):
     d = digits(code8)[:8]
     by = load()["by"]
     return [(dotted(k), v["path"][-1]) for k, v in sorted(by.items()) if len(k) == 10 and k.startswith(d)]
+
+
+def outline(subheadings):
+    """The schedule text a person would read to pick the line: every 8-digit line of each proposed
+    heading with its rate, and the 10-digit lines under the proposed 6-digit subheadings."""
+    subs = {digits(x)[:6] for x in subheadings if len(digits(x)) >= 6}
+    heads = sorted({x[:4] for x in subs})
+    order = load()["order"]
+    out = []
+    for h in heads:
+        pending = []
+        for i, (d, ind, desc, gen) in enumerate(order):
+            if not d:
+                pending.append((ind, desc))
+                continue
+            keep = d.startswith(h) and (len(d) <= 8 or d[:6] in subs)
+            if keep:
+                for pind, pdesc in pending:
+                    out.append(f"{'':13} {'  ' * pind}{pdesc}")
+                rate = f" [{gen}]" if gen else ""
+                out.append(f"{dotted(d):13} {'  ' * ind}{desc}{rate}")
+            pending = []
+    return "\n".join(out)
